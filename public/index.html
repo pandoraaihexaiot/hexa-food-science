@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>HEXA Food Science</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Literata:opsz,wght@7..72,500;7..72,600;7..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="#/">HEXA Food Science</a>
+      <button class="btn ghost" id="menuBtn" aria-controls="sidebar" aria-expanded="false">Modules</button>
+    </header>
+
+    <nav class="sidebar" id="sidebar" aria-label="Study navigation">
+      <a class="brand" href="#/">HEXA Food Science<small>Ingredient study for the R&amp;D team</small></a>
+      <form class="search" id="searchForm" role="search">
+        <label class="skip-link" for="q">Search the study</label>
+        <input id="q" name="q" type="search" placeholder="Search, e.g. TBHQ" autocomplete="off">
+        <button type="submit">Search</button>
+      </form>
+      <div class="module-nav"><ol id="moduleNav"></ol></div>
+      <div class="side-links">
+        <a href="#/verify">Points to verify</a>
+        <a href="#/about">How to use this study</a>
+        <a href="/__logout">Log out</a>
+      </div>
+      <p class="side-foot" id="sideFoot"></p>
+    </nav>
+
+    <main id="main" tabindex="-1">
+      <p class="loading">Loading the study…</p>
+    </main>
+  </div>
+
+  <script src="/vendor/marked.umd.js"></script>
+  <script src="/vendor/purify.min.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

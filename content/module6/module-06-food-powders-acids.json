@@ -1,0 +1,359 @@
+{
+  "modules": [
+    {
+      "id": "food-powders-acids",
+      "number": 6,
+      "title": "Module 6: Food Powders and Acids",
+      "version": "2026-12-01",
+      "intro_markdown": "**Scope:** dried food ingredients that give a seasoning its dairy, creamy, fatty, eggy, tomato or vinegar character, and the food acids that give sourness. This covers:\n\n- **Powders:** cheese and enzyme-modified cheese (EMC) powders; milk, cream and whey powders; fat powders and non-dairy creamers; coconut milk powder; egg yolk powder; tomato powder; vinegar powder.\n- **Acids:** citric, malic, lactic and acetic acids, and sodium diacetate.\n\nSmoke, yeast extract and savoury extract powders are covered in Modules 3–5; carriers and anticaking agents in Module 8; oils and fats in Module 11.\n\n**What you will be able to do after this module:**\n\n- Explain how each powder is made and what that means for its flavour, flow and shelf life.\n- Read specifications for dairy, fat, coconut, egg, tomato and vinegar powders, and for food acids.\n- Prevent caking, browning, rancidity and acid problems in seasonings and sauce mixes.\n- Choose and dose acids for sourness, and calculate acetic acid from vinegar powder and sodium diacetate.\n- Apply the Malaysian standards, allergen rules and halal checks (rennet, enzymes, emulsifiers) for these ingredients.\n\n**Before you start:** Module 0 (especially water activity, caking and mixing) and Module 8. **Verify in trial** marks figures you must confirm by testing or with the supplier.",
+      "sections": [
+        {
+          "key": "A",
+          "heading": "What it is",
+          "markdown": "#### A1. The powders at a glance\n\n| Powder | What it is | Main functions in seasonings and sauces | Main risks |\n|---|---|---|---|\n| **Cheese powder** | Real cheese melted with water and emulsifying salts, then spray-dried, often with whey or maltodextrin [3] | Cheese taste, saltiness, creaminess, colour | Caking (fat and lactose); browning; oxidation; cost |\n| **Enzyme-modified cheese (EMC)** | Young cheese or curd treated with proteases and lipases to make a very concentrated cheese flavour, then heat-treated and often dried [3, 4] | Strong cheese impact at low dose | Harsh or soapy notes if overdosed; halal status of the enzymes |\n| **Milk, cream and whey powders** | Spray-dried milk, cream or whey | Dairy body, sweetness (lactose), creaminess, bulk | Lactose stickiness and browning; whole milk and cream powders oxidise |\n| **Fat powders and non-dairy creamers** | Fat emulsified with a protein (often sodium caseinate) and a carbohydrate (such as glucose syrup solids or maltodextrin), then spray-dried [5] | Fatty mouthfeel, creaminess; carries fat into a dry blend | Free fat on the surface causes caking and oxidation; \"non-dairy\" products can contain milk protein |\n| **Coconut milk powder** | Spray-dried coconut milk, usually with maltodextrin and sometimes sodium caseinate or plant emulsifiers [6] | Coconut flavour and creaminess (laksa, curry, rendang profiles) | High fat (often 60–70%): rancidity, caking; possible milk protein |\n| **Egg yolk powder** | Pasteurised liquid yolk, spray-dried | Emulsifying (sauces), richness, colour | Salmonella if poorly controlled; egg allergen |\n| **Tomato powder** | Tomato paste or pulp, spray-dried (usually with a carrier) or otherwise dried [7] | Tomato taste, sweetness, acidity, colour, umami | Very hygroscopic and sticky; colour loss |\n| **Vinegar powder** | Vinegar dried onto a carrier such as maltodextrin, or partly neutralised vinegar dried to a powder [8] | Acetic sourness and vinegar aroma (salt and vinegar) | Loss of acetic acid; caking |\n\n#### A2. The acids at a glance\n\n| Acid | Form for dry blends | Sourness character | Notes |\n|---|---|---|---|\n| **Citric acid** | Anhydrous or monohydrate crystals | Sharp, fast, fresh | In one sensory study of acids in water at equal amounts, citric gave the strongest sourness and puckering [9] |\n| **Malic acid** | Crystalline powder (usually the DL form, made synthetically) [9] | Smooth, mellow, lingering | Described as less hygroscopic than citric or tartaric acid, and used to boost cheese and chilli notes in snack coatings [9] |\n| **Lactic acid** | Liquid (usually about 80–90%) or a powder on a carrier such as calcium lactate | Mild, dairy-like; the least sour and puckering in the same study [9] | Lactic acid powders are designed for low moisture uptake [9] |\n| **Acetic acid** | Supplied in dry blends as vinegar powder or sodium diacetate | Pungent, vinegary aroma and sourness | The volatile acid gives the \"salt and vinegar\" smell |\n| **Sodium diacetate** | White, hygroscopic crystalline solid with an acetic odour; a compound of sodium acetate and acetic acid [2] | Vinegar sourness without liquid | JECFA specification: 39–41% free acetic acid and 58–60% sodium acetate [2]; also used as an antimould agent [2] |\n\n**Comparing acid strength.** One industry reference gives about 0.36–0.41 kg of malic acid as equivalent in tartness to 0.45 kg of citric acid [9]. Sourness also depends on the food, the pH, salt and sugar, so always compare acids by tasting in your product. **Verify in trial.**\n\n#### A3. Why these ingredients behave as they do in dry blends\n\n| Component | Effect |\n|---|---|\n| **Amorphous lactose** (in whey, milk, cheese powders) | Spray drying leaves lactose in a glassy (amorphous) state. When it picks up moisture or gets warm, it passes its glass transition, becomes sticky and can crystallise; this causes caking (Module 0, C) |\n| **Fructose and glucose** (in tomato powder) | Low-molecular-weight sugars give a low glass transition temperature, so tomato powder is very hygroscopic and sticky [7] |\n| **Surface or free fat** (cheese, cream, fat, coconut powders) | Fat on the particle surface bridges particles (caking) and oxidises faster (rancidity) [5] |\n| **Protein plus reducing sugars** (dairy and tomato powders) | Maillard browning in storage, especially when warm and moist |\n| **Hygroscopic acids and salts** (sodium diacetate, citric acid) | Draw moisture into the blend; can cause caking and stickiness [2] |"
+        },
+        {
+          "key": "B",
+          "heading": "How it is made",
+          "markdown": "#### B1. Cheese powder\n\n1. **Select and grind cheese.** Usually aged cheddar or other hard cheeses, sometimes blended with younger cheese for cost and with EMC for impact [3].\n2. **Make a cheese slurry.** Mix the ground cheese with water and **emulsifying salts** (for example sodium phosphates or citrates), which bind calcium and help the cheese proteins hold fat in an emulsion [3]. Dairy ingredients such as whey powder, and carriers such as maltodextrin, may be added [3].\n3. **Heat and homogenise.** This pasteurises the slurry and forms a stable emulsion.\n4. **Spray-dry.** The emulsion is atomised into hot air and dried to a powder [3].\n\n**Trade-offs.** Emulsifying salts are usually sodium based and raise the powder's sodium [3]. Adding whey dilutes the cheese and needs more water before drying, which raises energy cost [3]. The cheese content varies widely between \"cheese powders\" and \"cheese-flavoured seasonings\": ask for the cheese percentage.\n\n#### B2. Enzyme-modified cheese (EMC)\n\n1. Young cheese or curd is mixed into a slurry. An emulsifying salt (for example sodium hexametaphosphate at up to about 2% of solids) may be added to the slurry before incubation, to stop the fat separating (\"oiling off\") [3].\n2. Proteases and peptidases (which break down protein) and lipases (which release fatty acids) are added, and the slurry is held warm. This raises free amino acids and free fatty acids, giving intense cheese flavour [4].\n3. Enzymes are inactivated by heat.\n4. The product is sold as a paste or homogenised and spray-dried, sometimes with a carrier [3].\n\n#### B3. Milk, cream and whey powders\n\nMilk, cream or whey is concentrated by evaporation and spray-dried. Skimmed milk powder keeps well because it has little fat; whole milk and cream powders contain more fat and oxidise faster. Whey powder is a by-product of cheese-making, so its halal status depends on the cheese-making enzymes (section H).\n\n#### B4. Fat powders and non-dairy creamers\n\n1. Melt the fat (for example palm-based or coconut fat).\n2. Make an oil-in-water emulsion with a protein (often sodium caseinate) and a carbohydrate (glucose syrup solids or maltodextrin), with emulsifiers [5].\n3. Homogenise to small fat droplets, then spray-dry so the carbohydrate–protein matrix wraps the fat [5].\n\n**Key quality point: free fat.** If the fat content is raised without increasing the wall materials, the protective layer becomes thinner and more fat ends up on the surface [5]. Surface fat drives caking and oxidation [5]. In one study of encapsulated milk-fat powders, free fat was lowest at a fat : caseinate : lactose ratio of 70 : 10 : 20 [5].\n\n#### B5. Coconut milk powder\n\nCoconut milk (or cream) is mixed with maltodextrin and, depending on the supplier, sodium caseinate or plant-based emulsifiers, then homogenised and spray-dried [6]. Supplier examples include coconut milk with maltodextrin and modified starch, and coconut milk with maltodextrin and sodium caseinate [6]. **Read the ingredient list:** sodium caseinate is a milk protein.\n\n#### B6. Egg yolk powder\n\nLiquid yolk is pasteurised, then spray-dried. In Malaysia, liquid egg yolk must be held at not lower than 60 °C for at least 3.5 minutes and then cooled to 7 °C or below before sale or use in manufacture [1]. Buy egg powders with a specification for *Salmonella* (not detected in a defined sample size).\n\n#### B7. Tomato powder\n\nTomato paste or pulp is dried, usually by spray drying. Because tomato is rich in glucose and fructose, which have a low glass transition temperature, spray drying is difficult: the powder sticks to the dryer wall and to itself [7]. Carriers such as maltodextrin raise the glass transition temperature and reduce stickiness; in one study, adding maltodextrin improved hygroscopicity, caking and solubility of tomato powder [7]. Lycopene (the red colour) is not very stable during storage of the dried product [7]. In one storage study, added maltodextrin actually **increased** the rate of lycopene loss, and both plain and maltodextrin tomato powders were most stable at a water activity of about 0.3 [7]. So a carrier helps handling but not colour: specify water activity and run colour shelf-life tests.\n\n#### B8. Vinegar powder and sodium diacetate\n\nTwo main routes make vinegar into a powder [8]:\n\n| Route | How | Result |\n|---|---|---|\n| **Carrier-dried vinegar** | Vinegar is spray-dried or absorbed onto maltodextrin, gums or dextrin | Free acetic acid held in a carrier; strong vinegar aroma; some acid can be lost in storage |\n| **Partly neutralised vinegar** | Vinegar acid is partly neutralised (for example with sodium or potassium hydroxide) and dried, giving acetate salts plus some free acid [8] | Higher acid stability; adds sodium or potassium |\n\n**Sodium diacetate** is made by combining acetic acid and sodium acetate; it contains about 40% free acetic acid [2]. A 1975 US patent describes a dry imitation vinegar made from sodium diacetate, sodium acetate and DL-malic acid, packed with a desiccant [8].\n\n#### B9. Food acids\n\n- **Citric acid** is made industrially by fermentation (mainly with the mould *Aspergillus niger*), then purified and crystallised as anhydrous or monohydrate forms.\n- **Lactic acid** is made by fermenting sugars with lactic acid bacteria; it is sold as a liquid or as a powder on a carrier.\n- **Malic acid** for food is usually the DL form, made synthetically [9].\n- **Acetic acid** comes from fermentation (vinegar) or synthesis."
+        },
+        {
+          "key": "C",
+          "heading": "Specifications and quality",
+          "markdown": "#### C1. Key specification items\n\n| Ingredient | Composition items | Physical and stability items | Safety items |\n|---|---|---|---|\n| Cheese powder | Cheese content (%), fat, protein, salt, moisture, emulsifying salts | Colour, flavour against reference, flow, solubility | Microbiology; halal (rennet, enzymes) |\n| EMC powder | Flavour strength against reference; fat; salt | Flavour stability | Halal (lipases, proteases) |\n| Milk and whey powders | Fat, protein, lactose, moisture | Solubility, scorched particles | Microbiology |\n| Fat powder or creamer | Fat content and type, **free (surface) fat**, protein (caseinate?), carbohydrate | Peroxide value, flow | Allergens (milk protein); halal (emulsifiers) |\n| Coconut milk powder | Fat (supplier examples: 60–70%), moisture (for example ≤2.5%), free fatty acids (for example ≤0.15% as oleic), free oil (for example ≤3%) [6] | Colour, rancidity, solubility | Microbiology; allergens (caseinate) |\n| Egg yolk powder | Moisture, fat, protein | Emulsifying performance | *Salmonella* not detected; Enterobacteriaceae |\n| Tomato powder | Tomato solids or carrier content; acidity; colour (lycopene or colour value) | Hygroscopicity, flow, solubility | Mould count; pesticide residues |\n| Vinegar powder | Acetic acid content (titratable acidity), carrier | Odour strength, flow | Source of the vinegar (H) |\n| Acids | Assay against JECFA or supplier specification (for example sodium diacetate: 39–41% free acetic acid, 58–60% sodium acetate) [2] | Particle size, moisture | Heavy metals |\n\n#### C2. Malaysian compositional standards that apply to some of these powders\n\n| Product | Regulation | Requirements (summary) [1] |\n|---|---|---|\n| Full cream milk powder | 90 | Water not more than 5%; milk fat not less than 26% |\n| Skimmed milk powder | 91 | Water not more than 5%; milk fat not more than 1.5% |\n| Filled milk powder | 97A | Milk fat replaced wholly or partly by vegetable oil or fat; vitamin A at least 670 IU per 100 g |\n| Cheese | 106 | Milk fat not less than 40% on a water-free basis |\n| Processed cheese | 109 | Not less than 51% dry matter derived from cheese |\n| Cheese powder (dried cheese) | 112 | Water not more than 8%; may contain permitted preservative and up to 4% emulsifier |\n| Sweetened creamer (a 2025 public consultation proposed revisions to Regs 134A–134C; check the current text) | 134B | Powder: fat not less than 12%; non-sugar solids not less than 30%; moisture not more than 5% |\n| Non-dairy creamer | 134C | Made from vegetable fat and carbohydrate; powder: fat not less than 30%; moisture not more than 5% |\n| Dried egg, dried egg yolk, dried egg white | 175 | Water not more than 5% |\n| Tomato paste | 216 | Not less than 25% tomato solids |\n| Coconut milk; coconut cream | 253; 254 | Coconut milk: total solids 12.7–25.3%, fat not less than 10%; coconut cream: total solids 25.4–37.3%, fat not less than 20% |\n| Coconut cream powder | 255 | Made from coconut cream; water not more than 3%; ash not more than 2.5%; fat not less than 50%; coconut protein not less than 5% |\n| Vinegar | 334–338 | Vinegar: acetic acid not less than 4% w/v, no mineral acid; artificial (synthetic) vinegar: 4–12.5% acetic acid, labelled \"artificial\" or \"synthetic\"; source of the vinegar must be named |\n\n**Why this matters:** if you buy or sell an ingredient under one of these names, it should meet the standard. Regulation 112 covers \"dried cheese\" or \"powdered cheese\" made by drying cheese; it may contain only permitted preservative and up to 4% emulsifier, and must be labelled with one of those names [1]. Many commercial \"cheese powders\" contain whey, maltodextrin or EMC (A1, B1), so they would not meet Regulation 112 and should be named, for example, as a cheese-flavoured seasoning or cheese powder blend. **Verify** naming with your regulatory team.\n\n#### C3. Incoming QC checks\n\n| Ingredient | Every lot | Periodically |\n|---|---|---|\n| Dairy and cheese powders | Appearance, colour, odour and taste against reference, flow, moisture | Fat, salt, microbiology, peroxide value for high-fat grades |\n| Fat and coconut milk powders | Odour (rancidity), flow, appearance | Free fat, peroxide value, free fatty acids, microbiology |\n| Egg yolk powder | Appearance, odour, moisture | *Salmonella* certificate for each lot; Enterobacteriaceae |\n| Tomato powder | Colour, flow, lumps, taste | Moisture, mould count, acidity |\n| Vinegar powder, sodium diacetate | Odour strength, flow, lumps | Titratable acidity (acetic acid) |\n| Citric, malic, lactic acid powders | Appearance, flow, lumps | Assay, moisture |"
+        },
+        {
+          "key": "D",
+          "heading": "Storage and handling",
+          "markdown": "#### D1. Storage rules by ingredient\n\n| Ingredient | Main storage risk | Control |\n|---|---|---|\n| Cheese, EMC and whey powders | Caking (lactose, fat); browning; staling of flavour | Cool, dry storage; sealed bags; first-expired, first-out |\n| Whole milk, cream and fat powders | Rancidity (fat oxidation); fat bridging in heat | Store cool; keep away from light and heat sources; check odour before use |\n| Coconut milk powder | Rancidity; caking; softening in warm stores | Store cool and dry; supplier advice varies (for example 0–15 °C or 15–21 °C) [6]; reseal; use opened bags quickly. **Verify with supplier.** |\n| Egg yolk powder | Oxidation; moisture uptake; microbiology after opening | Sealed, cool, dry; hygienic scooping |\n| Tomato powder | Very hygroscopic; cakes into hard lumps quickly [7] | Keep sealed; weigh in low humidity; short open-bag time |\n| Vinegar powder | Loss of acetic acid (volatile); caking | Keep tightly sealed; check odour strength |\n| Sodium diacetate | Hygroscopic [2] | Sealed; dry; low-humidity weighing |\n| Citric acid | Moisture uptake and caking | Sealed; dry; choose particle size for the blend |\n| Malic and lactic acid powders | Generally lower moisture uptake [9], but still keep sealed | Sealed; dry |\n\n#### D2. Interactions inside the blend\n\n| Interaction | What happens | Prevention |\n|---|---|---|\n| **Acids with hygroscopic powders** | Acids and acid salts attract moisture; with sugars and dairy powders, the blend can become sticky | Keep total hygroscopic load in check; use low-hygroscopicity acid forms (for example malic or coated acids); good packaging (Module 0) |\n| **Acids with sodium bicarbonate** (if present, for example in some batters) | Acid and bicarbonate react when moisture is present, releasing carbon dioxide | Avoid combining them in the same powder unless intended |\n| **Fat powders with other powders** | Surface fat softens in warm conditions and bridges particles | Choose low-free-fat grades; keep stores cool |\n| **Lactose and protein with heat** | Browning and stale flavour | Cool storage; limit shelf life |\n| **Acids with colours** | Some natural colours shift with pH (Module 9) | Check colour in the acidic blend |\n\n#### D3. Hygiene, allergens and halal segregation\n\n- Dairy powders (cheese, milk, whey, caseinate in fat or coconut powders) and egg yolk powder are declarable allergens (section H). Store, label and schedule them as allergens.\n- Keep halal certificates for each dairy, enzyme-derived and egg ingredient (section H).\n- Egg and dairy powders support microbial growth if they get wet. Use clean, dry scoops and keep bags closed."
+        },
+        {
+          "key": "E",
+          "heading": "Application in dry seasonings, premixes and sauces",
+          "markdown": "#### E1. Snack dusting\n\n| Profile | Key ingredients | Tips |\n|---|---|---|\n| **Cheese** | Cheese powder, EMC for impact, whey or milk powder for body, lactic or citric acid for \"cheesy tang\", salt, MSG, colour (annatto or paprika) | Use EMC to boost impact rather than raising cheese powder; acids lift cheese flavour [9]; watch caking in humid conditions |\n| **Sour cream and onion** | Sour cream or buttermilk powder, milk powder, onion and chive, lactic and citric acids | Lactic acid gives a dairy-like sourness [9] |\n| **Salt and vinegar** | Sodium diacetate, vinegar powder, malic or citric acid, salt | Very hygroscopic; needs good packaging and humidity control (I1) |\n| **Tomato or ketchup** | Tomato powder, sugar, vinegar powder or acids, onion, garlic | Tomato powder is very sticky; limit its level or use carrier-dried grades (which handle better but may lose colour faster) |\n| **Creamy coconut, curry or \"lemak\"** | Coconut milk powder, spices, salt, sugar | High fat: check flow and rancidity |\n\n#### E2. Instant noodle seasoning\n\n- **Creamy broths** (laksa, curry, tom yam with milk or coconut, \"cheese ramen\") use coconut milk powder, milk powder, creamer or cheese powder.\n- Check **dissolving in hot water**: high-fat powders should disperse without oil slicks or lumps. Fat powders with good emulsifier systems disperse better.\n- **Fat per bowl:** a powder with 60–70% fat brings a lot of fat into a small sachet (I3). This affects mouthfeel, nutrition labelling and rancidity risk.\n\n#### E3. Instant sauces: dry mix and liquid or paste\n\n| Topic | Dry sauce mix | Liquid or paste sauce |\n|---|---|---|\n| Cheese sauce | Cheese powder plus milk powder, starch and emulsifying salts dissolve into a sauce when heated with water or milk | Use cheese, EMC and emulsifying salts; control heat to avoid separation |\n| Creamy sauces | Fat or creamer powders give body after reconstitution | Use cream, coconut milk or emulsified fats; egg yolk helps emulsify |\n| Egg yolk powder | Gives richness and emulsifies fat when the sauce is cooked | In cold emulsified sauces (mayonnaise-type), use pasteurised yolk and validated acidity. **Verify** safety with QA (Module 10). |\n| Tomato | Tomato powder rehydrates to give a tomato base | Tomato paste is cheaper and fresher-tasting; powder is used when water must be low |\n| Acids | Citric or malic acid dry; vinegar powder for acetic notes | Vinegar or liquid acids; acids are part of the safety design (pH) (Module 10) |\n\n#### E4. Useful calculations\n\n**1. Acetic acid from vinegar powder.** One supplier states that mixing 1 part vinegar powder with 1 part water by weight gives about the acid strength of 5% vinegar [8]. That means the powder holds roughly 10% acetic acid by weight (1 g of powder in 2 g of mix gives 5%). Use your supplier's titratable acidity figure.\n\n> Acetic acid supplied (%) = vinegar powder dose (%) × acetic acid content of the powder (as a fraction)\n\n**2. Free acetic acid from sodium diacetate.** Sodium diacetate contains about 40% free acetic acid (39–41%) [2].\n\n> Free acetic acid (%) = sodium diacetate dose (%) × 0.40\n\nThe remaining sodium acetate (58–60%) is not sour; it buffers and adds sodium (sodium diacetate is about 16% sodium by formula weight) and a salty, vinegary note.\n\n**3. Replacing citric acid with malic acid.** About 0.36–0.41 kg of malic acid gives the tartness of 0.45 kg of citric acid [9], so start malic at about 80–90% of the citric weight, then adjust by taste. **Verify in trial.**\n\n**4. Tomato powder versus tomato paste (solids basis).** If a tomato powder has about 90% tomato solids and a paste has 28% solids:\n\n> 1 kg powder ≈ 0.90 ÷ 0.28 ≈ 3.2 kg paste (on a solids basis)\n\nFlavour and colour do not convert exactly, because drying changes them. **Verify in trial.**\n\n**5. Fat contributed by a powder.**\n\n> Fat supplied (%) = powder dose (%) × fat content of the powder (as a fraction)\n\nExample: 28% coconut milk powder at 65% fat supplies 18.2% fat to the seasoning from that ingredient alone (I3).\n\n#### E5. Starting points\n\nThese depend on the product, other ingredients and the target profile. They are starting points for trials, not limits. **Verify in trial.**\n\n| Ingredient | Use it to… | How to set the level |\n|---|---|---|\n| Cheese powder | Build the main cheese taste | Ladder trial; balance with salt, acid and EMC |\n| EMC | Boost cheese impact | Supplier guidance; small additions have a large effect |\n| Coconut milk powder | Creamy coconut body | Ladder trial in the prepared bowl or sauce; one supplier suggests 5–15% of the finished product in general food uses [6] |\n| Acids | Sourness and flavour lift | Small steps; taste on the finished product (chip, bowl or sauce) |\n| Vinegar powder and sodium diacetate | Salt and vinegar character | Calculate acetic acid (E4), then ladder trial |"
+        },
+        {
+          "key": "F",
+          "heading": "Choosing the right ingredient",
+          "markdown": "#### F1. Choosing an acid\n\n| Need | Best choice | Why | Watch out |\n|---|---|---|---|\n| Fast, sharp, fresh sourness | Citric acid | Strong, clean sourness [9] | Hygroscopic in humid conditions |\n| Smooth, lingering sourness; humid conditions | Malic acid | Mellow and lingering; lower hygroscopicity than citric [9] | Different taste curve; adjust dose |\n| Mild, dairy-like tang (cheese, sour cream) | Lactic acid powder | Least sour and puckering; dairy note [9] | Powders are usually on a carrier; check the acid content |\n| Vinegar aroma and sourness in a dry blend | Sodium diacetate and/or vinegar powder | Acetic acid in powder form [2, 8] | Hygroscopic; status of sodium diacetate in Malaysia (H) |\n| \"Vinegar\" in the ingredient list | Vinegar powder | Vinegar-derived acidity | Ingredient naming needs regulatory review (Regulations 334 and 338(4)) (H) |\n\n#### F2. Questions to ask before choosing a powder\n\n1. **What does the label need to say?** \"Cheese\", \"milk\", \"coconut milk\" or only \"flavour\"? This decides whether real food powders are needed.\n2. **What are the allergen consequences?** Milk protein hides in creamers and coconut milk powders; egg in egg yolk powder.\n3. **How humid is the storage and packing environment?** Choose low-hygroscopicity forms or improve packaging.\n4. **How much fat can the blend carry** before it stops flowing or turns rancid?\n5. **What is the halal evidence** for cheese (rennet), EMC (enzymes), whey, emulsifiers and lactic acid (fermentation media)?\n\n#### Decision table\n\n| Situation | Choose | Why | Watch out |\n|---|---|---|---|\n| Strong cheese taste on puffs or chips at reasonable cost | Cheese powder plus a little EMC, whey for body, lactic acid for tang | EMC gives impact cheaply; acid lifts cheese | Milk allergen; halal rennet and enzymes; caking |\n| Salt and vinegar chips | Sodium diacetate plus vinegar powder plus malic acid | Strong acetic character; malic adds lingering sourness | Hygroscopic; sodium diacetate status in Malaysia; packaging |\n| Creamy coconut noodle broth | Coconut milk powder | Real coconut flavour and body | High fat; caseinate (milk) in some grades; rancidity |\n| Creamy texture without dairy on the label | Vegetable fat powder made with plant protein or emulsifiers | Creaminess without milk | Many \"non-dairy\" creamers contain sodium caseinate (milk) |\n| Cheese sauce dry mix | Cheese powder, milk powder, starch, emulsifying salts | Smooth melted-cheese sauce on reconstitution | Halal; sodium from emulsifying salts |\n| Tomato flavour in a dry seasoning | Carrier-dried tomato powder | Easier handling than pure tomato powder | Very hygroscopic; colour can fade faster with maltodextrin; specify water activity |\n| Emulsified creamy sauce | Pasteurised egg yolk powder | Natural emulsifier and richness | Egg allergen; *Salmonella* control |\n| Sour note in a humid plant | Malic acid or a low-hygroscopicity lactic or malic acid powder | Less moisture uptake [9] | Taste differs from citric |\n| Dairy richness at low cost | Whey powder or skimmed milk powder | Cheaper than cheese or cream powder | Lactose browning and caking; halal of whey |"
+        },
+        {
+          "key": "G",
+          "heading": "Troubleshooting",
+          "markdown": "Use this table to diagnose problems with food powders and acids. Change one thing at a time and confirm by testing.\n\n#### Troubleshooting\n\n| Symptom | Likely cause | Fix |\n|---|---|---|\n| Cheese seasoning cakes in the bag | Amorphous lactose and surface fat absorbing moisture; warm storage | Reduce whey; add anticaking agent; better packaging; cooler storage |\n| Cheese seasoning turns brown and stale | Maillard browning between lactose and protein | Cooler storage; lower moisture; shorter shelf life; lower whey |\n| Rancid, \"crayon\" or soapy note in creamy seasonings | Oxidation of fat in cheese, cream, fat or coconut powders; lipase activity | Check peroxide value and free fatty acids; choose low-free-fat grades; cool storage; antioxidant-protected grades |\n| Oily patches or poor flow in a high-fat blend | Free fat on powder surfaces; warm conditions | Choose powders with lower free fat; reduce fat powder level; keep cool |\n| Oil slick on noodle broth | Fat powder not dispersing; poor emulsifier system | Use a better-emulsified grade; test dispersion in hot water |\n| Salt and vinegar seasoning loses its \"vinegar\" smell | Acetic acid evaporating from vinegar powder; poor seal | Better barrier packaging; check acetic acid content; add sodium diacetate |\n| Salt and vinegar seasoning lumps quickly | Sodium diacetate, acids and salt absorbing moisture | Low-humidity packing; anticaking agent; moisture-barrier film |\n| Tomato powder sets into hard lumps | Low glass transition sugars absorbing moisture [7] | Carrier-dried grade; keep sealed; limit level; weigh in dry conditions |\n| Tomato seasoning fades from red to orange-brown | Lycopene degradation in storage [7] | Light- and oxygen-barrier packaging; cooler storage |\n| Sourness too harsh or too quick | Citric acid alone | Blend in malic or lactic acid for a rounder profile |\n| Cheese taste weak despite high cheese powder level | Mild cheese powder; low salt or acid; no EMC | Add a little EMC; add lactic acid; check salt and MSG |\n| Customer with milk allergy reacts to \"non-dairy\" product | Sodium caseinate in creamer or coconut milk powder | Check every ingredient list; declare milk; source caseinate-free grades |\n| Egg yolk powder fails *Salmonella* test | Poor pasteurisation or post-process contamination | Reject lot; audit supplier; require certificate of analysis for each lot |\n| Halal query on cheese or whey | Rennet or enzyme source not documented | Obtain halal certificates covering rennet, lipases and the whey source |"
+        },
+        {
+          "key": "H",
+          "heading": "Regulatory (Malaysia, halal, Codex and JECFA)",
+          "markdown": "> This section summarises the rules for training purposes. Always check the current consolidated Food Regulations 1985 and confirm decisions with your regulatory and halal teams. Items marked **Verify** need confirmation.\n\n#### H1. Malaysia\n\n- **Product standards.** The milk powder, cheese, cheese powder, creamer, dried egg, tomato paste, coconut and vinegar standards are summarised in C2 [1]. Where an ingredient or product is sold under one of these names, it should meet the standard. Foods without a standard fall under Regulation 395 (food not elsewhere standardised) [1].\n- **Acids (acidity regulators).** The Eleventh Schedule lists as acidity regulators [1]:\n  - acetic, citric, fumaric, lactic, malic and tartaric acids, and their sodium, potassium and calcium salts;\n  - adipic acid; carbonates and bicarbonates; glucono delta-lactone; hydroxides; phosphoric acid and its salts; sodium aluminium phosphate; and vinegar.\n\n  The Eleventh Schedule sets no numerical limits for these, but food conditioners may be used only where the food's standard (or Regulation 395) permits them, at good manufacturing practice [1]. Trisodium citrate and calcium lactate are listed under stabilisers.\n- **Sodium diacetate.** In the schedule text reviewed, sodium diacetate was not named, either as an acidity regulator or as a preservative [1]. Regulation 19 allows only permitted food additives. Whether the Eleventh Schedule entry for the sodium salts of acetic acid covers sodium diacetate (INS 262(ii), one of the \"sodium acetates\") is a question for FSQD. If it is used as a preservative (JECFA lists it as an antimould agent), preservatives in foods not elsewhere standardised need the Director's prior approval (Regulation 395(3A)) [1, 2]. Do not use it until your regulatory team has confirmed its status and declaration. **Verify.**\n- **Emulsifying salts.** Phosphate salts used to make cheese powder are in the Eleventh Schedule's emulsifier list. A cheese powder made to Regulation 112 may contain up to 4% emulsifier [1].\n- **Egg.** Liquid egg yolk must be pasteurised at not lower than 60 °C for at least 3.5 minutes [1]. Dried egg products must contain not more than 5% water (Regulation 175) [1].\n- **Labelling.**\n  - Additives are declared by functional class followed by the name or INS number, for example \"acidity regulator (citric acid)\" or \"acidity regulator (330)\" (P.U.(A) 209/2020; Module 0, H5) [1].\n  - Regulation 334 defines vinegar as a liquid product, and Regulation 338 requires packages of vinegar to name its source and says the word \"vinegar\" shall not be joined with any other word unless provided for [1]. \"Vinegar powder\" has no standard of its own, so its ingredient name needs regulatory review; naming the vinegar source is good practice. **Verify** the format with your regulatory team.\n- **Allergens (Regulation 11(5))** [1]:\n  - **Milk and milk products, including lactose:** cheese, EMC, milk, cream, butter, whey and buttermilk powders, and **sodium caseinate in creamers and coconut milk powders**.\n  - **Egg and egg products:** egg yolk powder.\n  - **Fish and fish products:** includes crustaceans and molluscs, so dried shrimp in a curry seasoning counts (Regulation 156; Module 3).\n  - **Coconut:** Regulation 11(5) lists \"nut and nut product including peanut and soybean\". It does not say whether coconut counts. Name coconut clearly in the ingredient list and follow your company's allergen policy. **Verify.**\n\n#### H2. Halal\n\n| Ingredient | What to check | Why |\n|---|---|---|\n| **Cheese and cheese powder** | Rennet source; other enzymes | Microbial rennet is halal; animal rennet is halal only if the animal was slaughtered according to Islamic rites; pork-derived rennet is not halal [10]. MS 1500 treats micro-organisms (bacteria, algae and fungi) as halal sources, but products from genetic modification using genetic material from non-halal animals are not halal [10]. Treat fermentation-produced chymosin as acceptable only when the enzyme itself holds a recognised halal certificate (check gene source, production strain and media). |\n| **Whey and whey powders** | The cheese-making process that produced the whey | Whey is a by-product of cheese-making, so it carries the status of the rennet used |\n| **EMC** | Lipases and proteases (some lipases are of animal origin) | Enzyme source decides halal status |\n| **Fat powders, creamers, cheese powders** | Emulsifiers such as mono- and diglycerides | Fatty acids can be animal-derived |\n| **Lactic acid and lactates** | Fermentation media and processing aids | The whole process matters (Module 4, H4) |\n| **Vinegar powder** | Source of the vinegar (for example wine-based vinegar) | Get a halal assessment for vinegar made from alcoholic drinks. **Verify.** |\n| **Egg yolk, coconut milk, tomato powders** | Certificate for the processing plant | Usually low risk, but certificates are still needed |\n\nRely on a valid JAKIM or JAKIM-recognised halal certificate covering the exact product and site [10].\n\n#### H3. Codex and JECFA\n\n- **JECFA ADIs** [2]:\n  - Citric acid and its calcium, potassium, sodium and ammonium salts: group ADI \"not limited\" (1973).\n  - Lactic acid: ADI \"not limited\" (1973); JECFA noted that neither D(–)-lactic acid nor DL-lactic acid should be used in infant foods.\n  - Acetic acid and its potassium and sodium salts: group ADI \"not limited\" (1973), maintained in 1997.\n  - Sodium diacetate: ADI 0–15 mg/kg body weight (1973).\n- **Codex GSFA.** Acetic, citric, lactic and malic acids are GSFA Table 3 additives, permitted under good manufacturing practice in most food categories. Sodium diacetate has category-specific maximum levels, for example 1,000 mg/kg in snacks (category 15.1) and 500 mg/kg in soups and broths (12.5), with no entry for seasonings (12.2) [11]. Check the current GSFA online database for the category you need. **Verify.**\n- **Codex commodity standards** used internationally as references: CXS 207-1999 (milk powders and cream powder), CXS 283-1978 (general standard for cheese), CXS 240-2003 (aqueous coconut products) and CXS 57-1981 (processed tomato concentrates) [11]. In Malaysia, the national standards in C2 apply."
+        },
+        {
+          "key": "I",
+          "heading": "Worked examples",
+          "markdown": "> These formulas are illustrative teaching examples, not tested products. All levels need confirming in trials, and each ingredient needs a specification, a halal certificate and an allergen statement.\n\n#### I1. Salt and vinegar seasoning for potato chips\n\n**Brief:** sharp salt and vinegar seasoning applied at 7% on fried potato chips.\n\n| Ingredient | % |\n|---|---|\n| Salt | 30.0 |\n| Vinegar powder (about 10% acetic acid) | 30.0 |\n| Maltodextrin | 22.5 |\n| Sugar | 4.0 |\n| MSG (fine) | 4.0 |\n| Malic acid | 4.0 |\n| Citric acid (anhydrous) | 2.0 |\n| Sodium diacetate | 1.4 |\n| Onion powder | 1.0 |\n| Silicon dioxide | 1.0 |\n| I+G | 0.1 |\n| **Total** | **100.0** |\n\n**Acetic acid calculation (E4):**\n\n- Sodium diacetate: 1.4% × 0.40 = 0.56% free acetic acid.\n- Vinegar powder: 30% × 0.10 = 3.0% acetic acid.\n- Total free acetic acid in the seasoning: about 3.6%. On the chip at 7%: 3.56% × 7% ≈ 0.25%.\n\n**Why sodium diacetate is kept low.** Sodium diacetate on the chip is 1.4% × 7% ≈ 0.098%, or about 980 mg/kg. The Codex GSFA limit for sodium diacetate in snacks (category 15.1) is 1,000 mg/kg [11], so the formula sits just inside that international reference. A much higher level (for example 14% in the seasoning, about 9,800 mg/kg on the chip) would exceed it nearly tenfold, so the extra sourness here comes from vinegar powder, malic acid and citric acid instead. Sodium diacetate's status in Malaysia must still be confirmed before use (H1). **Verify.**\n\n**Key risks and controls:**\n\n1. **Caking:** sodium diacetate, citric acid and salt all attract moisture. Pack in a low-humidity room, use moisture-barrier packaging for both the seasoning and the chips, and run a humidity challenge test (Module 0). **Verify in trial.**\n2. **Vinegar aroma loss:** acetic acid is volatile. Check aroma after storage.\n3. **Sourness profile:** malic acid gives a lingering sourness; citric gives a sharp start. Adjust the ratio by taste.\n4. **Label:** declare the acids and sodium diacetate by functional class and name or INS, and have the vinegar powder's ingredient name reviewed (H1).\n\n#### I2. Cheese seasoning for puffed corn snacks\n\n**Brief:** rich cheddar-style seasoning applied at 12% on puffed corn snacks with an oil spray.\n\n| Ingredient | % |\n|---|---|\n| Cheddar cheese powder | 30.0 |\n| Maltodextrin | 20.1 |\n| Sweet whey powder | 15.0 |\n| Salt | 10.0 |\n| Skimmed milk powder | 8.0 |\n| Vegetable fat powder (creamer type) | 5.0 |\n| MSG (fine) | 4.0 |\n| Enzyme-modified cheese powder | 2.0 |\n| Onion powder | 2.0 |\n| Garlic powder | 1.0 |\n| Lactic acid powder | 1.0 |\n| Silicon dioxide | 1.0 |\n| Citric acid | 0.5 |\n| Paprika extract or annatto (colour) | 0.3 |\n| I+G | 0.1 |\n| **Total** | **100.0** |\n\n**Checks on the numbers:**\n\n- Cheese powder on the snack: 30% × 12% = 3.6%. If the brief or a claim mentions \"cheese\", record the real cheese content of the cheese powder from the supplier and calculate the cheese content of the snack.\n- I+G is 0.1 ÷ 4.0 = 2.5% of the MSG (Module 4).\n\n**Key risks and controls:**\n\n1. **Allergens:** milk (cheese, whey, milk powder, EMC; and check the fat powder for caseinate).\n2. **Halal:** rennet and enzyme sources for the cheese powder, EMC and whey (H2).\n3. **Caking and browning:** whey and milk powders bring amorphous lactose. Keep storage cool and dry; consider an anticaking agent and lower whey if caking appears.\n4. **Flavour:** lactic acid gives a dairy tang and lifts cheese flavour; EMC adds impact. Do a ladder trial on EMC (for example 1%, 2% and 3%) and taste on the snack.\n5. **Colour:** confirm the colour's status and label name (Module 9; for paprika, Module 2, H2).\n\n#### I3. Creamy coconut curry (laksa-style) noodle seasoning\n\n**Brief:** a 25 g seasoning sachet for a creamy curry noodle soup in about 400 mL of water.\n\n| Ingredient | % |\n|---|---|\n| Coconut milk powder (about 65% fat) | 28.0 |\n| Salt | 20.0 |\n| Maltodextrin | 11.35 |\n| Sugar | 8.0 |\n| Curry powder | 8.0 |\n| MSG (fine) | 7.0 |\n| Dried shrimp powder | 4.0 |\n| Chilli powder | 3.0 |\n| Shallot powder | 3.0 |\n| Lemongrass powder | 2.0 |\n| Garlic powder | 2.0 |\n| Tamarind powder | 1.5 |\n| Turmeric powder | 1.0 |\n| Silicon dioxide | 1.0 |\n| I+G | 0.15 |\n| **Total** | **100.0** |\n\n**Fat calculation (E4):** 28% × 0.65 = 18.2% fat from the coconut milk powder; per 25 g sachet, about 4.55 g of fat from that source (the shrimp and curry powder add a little more).\n\n**Key risks and controls:**\n\n1. **Flow and caking:** 18% fat makes the powder soft and prone to bridging. Choose a coconut milk powder with low free oil (for example ≤3%) [6], add the silicon dioxide early, and check flow in the filling machine.\n2. **Rancidity:** check free fatty acids and peroxide value of the coconut milk powder, store it cool, and run a shelf-life test with odour checks. Consider barrier packaging (Module 11).\n3. **Dispersion:** test in boiling water for oil slicks and lumps.\n4. **Allergens:** dried shrimp counts as fish under Malaysian rules (H1). Check whether the coconut milk powder contains sodium caseinate (milk). Name coconut clearly.\n5. **Nutrition:** the fat per serving affects the nutrition panel. Calculate it from the supplier's analysis."
+        },
+        {
+          "key": "J",
+          "heading": "Key takeaways and quiz",
+          "markdown": "#### Key takeaways\n\n1. Cheese powders are made from real cheese, emulsifying salts and often whey or carriers; EMC gives concentrated cheese flavour from enzyme action. Ask for the real cheese content.\n2. Dairy and tomato powders cake because of glassy sugars (amorphous lactose; glucose and fructose in tomato) and brown through Maillard reactions; keep them cool and dry.\n3. High-fat powders (cheese, cream, fat, coconut) cake and go rancid because of surface fat. Specify free fat, free fatty acids and peroxide value, and store cool.\n4. \"Non-dairy\" creamers and many coconut milk powders contain sodium caseinate, a milk protein. Read every ingredient list.\n5. Citric acid gives sharp sourness, malic a smooth lingering sourness with lower moisture uptake, and lactic a mild dairy tang. Start malic at about 80–90% of the citric weight.\n6. Vinegar powder and sodium diacetate supply acetic acid. Sodium diacetate contains about 40% free acetic acid; calculate acetic acid before tasting.\n7. Salt and vinegar and cheese seasonings are among the most caking-prone blends. Control humidity, use anticaking agents and barrier packaging, and test under humid conditions.\n8. Malaysia has standards for milk powders, cheese and cheese powder, creamers, dried egg, tomato paste, coconut products and vinegar. Use the right name for what you sell.\n9. Common acids are permitted acidity regulators in Malaysia without numerical limits, where the food's standard allows food conditioners; sodium diacetate was not named in the schedules reviewed, so confirm its status before use.\n10. Halal checks for this group centre on rennet and enzymes (cheese, whey, EMC), emulsifiers, fermentation media for lactic acid, and the vinegar source."
+        }
+      ],
+      "decision_table": [
+        {
+          "situation": "Strong cheese taste on puffs or chips at reasonable cost",
+          "choose": "Cheese powder plus a little EMC, whey for body, lactic acid for tang",
+          "why": "EMC gives impact cheaply; acid lifts cheese",
+          "watch_out": "Milk allergen; halal rennet and enzymes; caking"
+        },
+        {
+          "situation": "Salt and vinegar chips",
+          "choose": "Sodium diacetate plus vinegar powder plus malic acid",
+          "why": "Strong acetic character; malic adds lingering sourness",
+          "watch_out": "Hygroscopic; sodium diacetate status in Malaysia; packaging"
+        },
+        {
+          "situation": "Creamy coconut noodle broth",
+          "choose": "Coconut milk powder",
+          "why": "Real coconut flavour and body",
+          "watch_out": "High fat; caseinate (milk) in some grades; rancidity"
+        },
+        {
+          "situation": "Creamy texture without dairy on the label",
+          "choose": "Vegetable fat powder made with plant protein or emulsifiers",
+          "why": "Creaminess without milk",
+          "watch_out": "Many \"non-dairy\" creamers contain sodium caseinate (milk)"
+        },
+        {
+          "situation": "Cheese sauce dry mix",
+          "choose": "Cheese powder, milk powder, starch, emulsifying salts",
+          "why": "Smooth melted-cheese sauce on reconstitution",
+          "watch_out": "Halal; sodium from emulsifying salts"
+        },
+        {
+          "situation": "Tomato flavour in a dry seasoning",
+          "choose": "Carrier-dried tomato powder",
+          "why": "Easier handling than pure tomato powder",
+          "watch_out": "Very hygroscopic; colour can fade faster with maltodextrin; specify water activity"
+        },
+        {
+          "situation": "Emulsified creamy sauce",
+          "choose": "Pasteurised egg yolk powder",
+          "why": "Natural emulsifier and richness",
+          "watch_out": "Egg allergen; *Salmonella* control"
+        },
+        {
+          "situation": "Sour note in a humid plant",
+          "choose": "Malic acid or a low-hygroscopicity lactic or malic acid powder",
+          "why": "Less moisture uptake [9]",
+          "watch_out": "Taste differs from citric"
+        },
+        {
+          "situation": "Dairy richness at low cost",
+          "choose": "Whey powder or skimmed milk powder",
+          "why": "Cheaper than cheese or cream powder",
+          "watch_out": "Lactose browning and caking; halal of whey"
+        }
+      ],
+      "troubleshooting": [
+        {
+          "symptom": "Cheese seasoning cakes in the bag",
+          "likely_cause": "Amorphous lactose and surface fat absorbing moisture; warm storage",
+          "fix": "Reduce whey; add anticaking agent; better packaging; cooler storage"
+        },
+        {
+          "symptom": "Cheese seasoning turns brown and stale",
+          "likely_cause": "Maillard browning between lactose and protein",
+          "fix": "Cooler storage; lower moisture; shorter shelf life; lower whey"
+        },
+        {
+          "symptom": "Rancid, \"crayon\" or soapy note in creamy seasonings",
+          "likely_cause": "Oxidation of fat in cheese, cream, fat or coconut powders; lipase activity",
+          "fix": "Check peroxide value and free fatty acids; choose low-free-fat grades; cool storage; antioxidant-protected grades"
+        },
+        {
+          "symptom": "Oily patches or poor flow in a high-fat blend",
+          "likely_cause": "Free fat on powder surfaces; warm conditions",
+          "fix": "Choose powders with lower free fat; reduce fat powder level; keep cool"
+        },
+        {
+          "symptom": "Oil slick on noodle broth",
+          "likely_cause": "Fat powder not dispersing; poor emulsifier system",
+          "fix": "Use a better-emulsified grade; test dispersion in hot water"
+        },
+        {
+          "symptom": "Salt and vinegar seasoning loses its \"vinegar\" smell",
+          "likely_cause": "Acetic acid evaporating from vinegar powder; poor seal",
+          "fix": "Better barrier packaging; check acetic acid content; add sodium diacetate"
+        },
+        {
+          "symptom": "Salt and vinegar seasoning lumps quickly",
+          "likely_cause": "Sodium diacetate, acids and salt absorbing moisture",
+          "fix": "Low-humidity packing; anticaking agent; moisture-barrier film"
+        },
+        {
+          "symptom": "Tomato powder sets into hard lumps",
+          "likely_cause": "Low glass transition sugars absorbing moisture [7]",
+          "fix": "Carrier-dried grade; keep sealed; limit level; weigh in dry conditions"
+        },
+        {
+          "symptom": "Tomato seasoning fades from red to orange-brown",
+          "likely_cause": "Lycopene degradation in storage [7]",
+          "fix": "Light- and oxygen-barrier packaging; cooler storage"
+        },
+        {
+          "symptom": "Sourness too harsh or too quick",
+          "likely_cause": "Citric acid alone",
+          "fix": "Blend in malic or lactic acid for a rounder profile"
+        },
+        {
+          "symptom": "Cheese taste weak despite high cheese powder level",
+          "likely_cause": "Mild cheese powder; low salt or acid; no EMC",
+          "fix": "Add a little EMC; add lactic acid; check salt and MSG"
+        },
+        {
+          "symptom": "Customer with milk allergy reacts to \"non-dairy\" product",
+          "likely_cause": "Sodium caseinate in creamer or coconut milk powder",
+          "fix": "Check every ingredient list; declare milk; source caseinate-free grades"
+        },
+        {
+          "symptom": "Egg yolk powder fails *Salmonella* test",
+          "likely_cause": "Poor pasteurisation or post-process contamination",
+          "fix": "Reject lot; audit supplier; require certificate of analysis for each lot"
+        },
+        {
+          "symptom": "Halal query on cheese or whey",
+          "likely_cause": "Rennet or enzyme source not documented",
+          "fix": "Obtain halal certificates covering rennet, lipases and the whey source"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A cheese seasoning with a lot of whey powder cakes in humid storage. What is the main cause?",
+          "options": [
+            "The sodium diacetate",
+            "The black pepper",
+            "Amorphous lactose absorbing moisture and becoming sticky",
+            "The MSG"
+          ],
+          "answer": "Amorphous lactose absorbing moisture and becoming sticky",
+          "answer_index": 2,
+          "explanation": "Spray-dried dairy powders contain lactose in a glassy state. When it absorbs moisture or warms up, it becomes sticky and can crystallise, binding particles together."
+        },
+        {
+          "q": "A seasoning contains 1.0% sodium diacetate. About how much free acetic acid does this supply?",
+          "options": [
+            "0.4%",
+            "1.0%",
+            "0.6%",
+            "0.1%"
+          ],
+          "answer": "0.4%",
+          "answer_index": 0,
+          "explanation": "Sodium diacetate contains about 40% free acetic acid (39–41%), so 1.0% × 0.40 = 0.4%. Keep sodium diacetate levels low: Codex limits it to 1,000 mg/kg in snacks, and its status in Malaysia must be confirmed."
+        },
+        {
+          "q": "Which acid gives the mildest, most dairy-like sourness, suited to sour cream and cheese profiles?",
+          "options": [
+            "Citric acid",
+            "Lactic acid",
+            "Acetic acid",
+            "Fumaric acid"
+          ],
+          "answer": "Lactic acid",
+          "answer_index": 1,
+          "explanation": "In a sensory comparison, lactic acid gave the least sourness and puckering of the acids tested; its mild, dairy-like tang suits dairy profiles."
+        },
+        {
+          "q": "A supplier offers a \"non-dairy creamer\" for a vegan-style noodle broth. What should you check first?",
+          "options": [
+            "Nothing, because \"non-dairy\" means milk-free",
+            "Whether it contains egg",
+            "Whether it contains soy only",
+            "Whether it contains sodium caseinate, a milk protein"
+          ],
+          "answer": "Whether it contains sodium caseinate, a milk protein",
+          "answer_index": 3,
+          "explanation": "Many non-dairy creamers and coconut milk powders use sodium caseinate as an emulsifier. It is a milk protein and must be declared as milk."
+        },
+        {
+          "q": "What is the main halal question for cheese powder?",
+          "options": [
+            "The source of the rennet and other enzymes used to make the cheese",
+            "The colour of the cheese",
+            "The salt level",
+            "The particle size"
+          ],
+          "answer": "The source of the rennet and other enzymes used to make the cheese",
+          "answer_index": 0,
+          "explanation": "Rennet and enzymes must come from halal sources: microbial or fermentation-produced, or from animals slaughtered according to Islamic rules. Porcine sources are prohibited."
+        },
+        {
+          "q": "Under Malaysian Regulation 112, what is the maximum water content of dried (powdered) cheese?",
+          "options": [
+            "5%",
+            "3%",
+            "8%",
+            "12%"
+          ],
+          "answer": "8%",
+          "answer_index": 2,
+          "explanation": "Regulation 112 sets water at not more than 8% and allows up to 4% emulsifier and permitted preservative."
+        },
+        {
+          "q": "Why is tomato powder so sticky and hygroscopic?",
+          "options": [
+            "It is high in fat",
+            "It is high in protein",
+            "It is high in salt",
+            "Its low-molecular-weight sugars give a low glass transition temperature"
+          ],
+          "answer": "Its low-molecular-weight sugars give a low glass transition temperature",
+          "answer_index": 3,
+          "explanation": "Glucose and fructose lower the glass transition temperature, so the powder becomes sticky at modest moisture and temperature. Carriers such as maltodextrin help."
+        },
+        {
+          "q": "A seasoning contains 28% coconut milk powder with 65% fat. How much fat does the coconut milk powder add to the seasoning?",
+          "options": [
+            "6.5%",
+            "18.2%",
+            "28%",
+            "43%"
+          ],
+          "answer": "18.2%",
+          "answer_index": 1,
+          "explanation": "28% × 0.65 = 18.2%. High fat levels affect flow, rancidity and nutrition labelling."
+        },
+        {
+          "q": "You want to replace 1.0% citric acid with malic acid. What is a sensible starting level?",
+          "options": [
+            "About 0.8–0.9%",
+            "2.0%",
+            "0.3%",
+            "1.5%"
+          ],
+          "answer": "About 0.8–0.9%",
+          "answer_index": 0,
+          "explanation": "About 0.36–0.41 kg of malic acid matches the tartness of 0.45 kg of citric acid, so start at about 80–90% of the citric weight and adjust by taste."
+        },
+        {
+          "q": "A supplier says 1 part vinegar powder plus 1 part water gives about the strength of 5% vinegar. Roughly how much acetic acid is in the powder?",
+          "options": [
+            "5%",
+            "2.5%",
+            "About 10%",
+            "50%"
+          ],
+          "answer": "About 10%",
+          "answer_index": 2,
+          "explanation": "1 g of powder in 2 g of mixture gives 5% acetic acid, so the powder holds about 0.1 g of acetic acid per gram, or about 10%."
+        }
+      ],
+      "references": [
+        {
+          "n": 1,
+          "text": "Malaysia. Food Regulations 1985 [P.U.(A) 437/85], as amended: Regulations 11, 19, 25, 90, 91, 97A, 106, 109, 112, 134B, 134C, 156, 172–175, 216, 253–255, 334–338 and 395 (including 395(3A)); Ministry of Health Online Public Consultation No. 2/2025 (proposed revision of Regs 134A–134C); Sixth and Eleventh Schedules; Food (Amendment) (No. 4) Regulations 2020, P.U.(A) 209/2020. Regulations read from the WTO-hosted consolidation to January 2014 (https://www.importlicensing.wto.org/sites/default/files/members/91/Regulation%20No.437%20-%20Food%201985_01.01.2014.pdf); schedules from a consolidated 2020 text (unofficial mirror: https://www.doa.go.th/psco/wp-content/uploads/2022/06/SCHEDULE-2020.pdf). Confirm against the official Ministry of Health (FSQD) text."
+        },
+        {
+          "n": 2,
+          "text": "JECFA. Evaluation summaries and specifications: citric acid (group ADI not limited, 1973); lactic acid (ADI not limited, 1973; not D- or DL-lactic acid in infant foods); acetic acid and sodium acetate (group ADI not limited, 1973, maintained 1997); sodium diacetate (ADI 0–15 mg/kg bw, 17th JECFA, 1973; specification: 39–41% free acetic acid, 58–60% sodium acetate; white, hygroscopic crystalline solid; antimould and antirope agent, sequestrant), https://www.fao.org/fileadmin/user_upload/jecfa_additives/docs/Monograph1/Additive-400.pdf; WHO JECFA database, https://apps.who.int/food-additives-contaminants-jecfa-database/."
+        },
+        {
+          "n": 3,
+          "text": "Cheese powder and EMC processes: Deshwal G.K., Akshit F., Altay I., Huppertz T. (2024) A Review on the Production and Characteristics of Cheese Powders. *Foods* 13(14): 2204, doi:10.3390/foods13142204; US Patent 4,826,693 (Smith & Geals, 1989; manufacture of cheese flavour powder; conventional process; sodium emulsifying salts; whey addition needing more water before drying); US Patents 4,853,232 and 4,898,739 (non-bitter enzyme-modified cheese flavouring; sodium hexametaphosphate up to about 2% of solids added before incubation to prevent oiling off; homogenisation and spray drying)."
+        },
+        {
+          "n": 4,
+          "text": "Ali B., Khan K.Y., Majeed H., Xu L., Bakry A.M., Raza H., Shoaib M., Wu F., Xu X. (2019) Production of ingredient type flavoured white enzyme modified cheese. *Journal of Food Science and Technology* 56(4): 1683–1695, doi:10.1007/s13197-018-3526-y (proteolysis and lipolysis raising free amino acids and free fatty acids; spray-dried powders)."
+        },
+        {
+          "n": 5,
+          "text": "Fat powders: Keogh M.K., O'Kennedy B.T., Neville D.P., Kennedy B., Gorry C. (1998) Development of a Range of Encapsulated Milk Fat Products. Teagasc End of Project Report, Armis No. 4428, https://t-stor.teagasc.ie/handle/11019/1304 (high-fat milk-fat powders with sodium caseinate and lactose; free fat, surface fat and oxidation); Adhikari S., Bhattarai R.R., Al-Salami H., Dhungana P. (2025) Innovative formulations using spray-drying technology for plant-based high-oil powders. *Sustainable Food Technology*, article D5FB00251F (fat powders prone to oxidation and caking; thinner wall layer at higher fat raising free fat); EP 0 012 499 (dried non-dairy composition: fat encapsulated in a carbohydrate matrix, homogenised and spray-dried)."
+        },
+        {
+          "n": 6,
+          "text": "Coconut milk powder supplier specifications (examples, accessed 2026): GFWA coconut milk powder CMP15P (coconut milk 90%, maltodextrin 8%, modified starch 2%; fat 60–70%; moisture ≤2.5%; free fatty acids ≤0.15%; free oil ≤3%); OliveNation coconut milk powder blend (coconut milk, maltodextrin, sodium caseinate; contains milk); Superior Food Services coconut milk powder VCMP1C (specification file TCMP1_1.pdf; storage 0–15 °C; fat 60–70%); GFWA CMP15P also recommends 15–21 °C storage; Meilleur du Chef coconut milk powder (dosage 5–15% of finished product)."
+        },
+        {
+          "n": 7,
+          "text": "Tomato powder: Goula A.M., Adamopoulos K.G. (2008) Effect of maltodextrin addition during spray drying of tomato pulp in dehumidified air: II. Powder properties. *Drying Technology* 26(6): 726–737; Anisuzzaman S.M., Joseph C.G., Nga J.L.H., Ismail F.N. (2022) Effect of carrier agents and operational parameters on the physical quality of spray-dried tomato powder. *ASEAN Journal of Chemical Engineering* 22(2): 228–247; Malomar R.T., Garcia C., Gleize B., Jury V., Korbel E., Fayolle F. (2024) Impact of sugar reduction on the glass transition temperature and sorption isotherm of freeze-dried tomato powder. *Journal of Food Engineering* 380: 112137; Sri Harsha P.S.C., Lavelli V. (2019) Effects of maltodextrins on the kinetics of lycopene and chlorogenic acid degradation in dried tomato. *Molecules* 24(6): 1042."
+        },
+        {
+          "n": 8,
+          "text": "Vinegar powder and sodium diacetate: US Patent 10,752,871 and EP 3 115 448 (powdered vinegar from partly neutralised vinegar plus free acid); US Patent Application 2021/0301236 (current techniques: neutralising vinegar to sodium diacetate, or spray drying with carriers); US Patent 3,898,344 (US Army, 1975; dry imitation vinegar from sodium diacetate, sodium acetate and DL-malic acid); OliveNation White Vinegar Powder 132 (1 part powder to 1 part water ≈ 5% acetic acid)."
+        },
+        {
+          "n": 9,
+          "text": "Acid properties and sensory: D'Andrea A.E., Hayes J.E., Hopfer H. (2026) Consumer segmentation for sourness: exploring perception, liking, personality, and intake. *Food Quality and Preference* 137: 105811 (with Penn State University news summary: citric strongest sourness and puckering; lactic least); BAKERpedia, Malic acid (0.362–0.408 kg malic acid ≈ 0.453 kg citric acid in tartness); malic acid supplier literature via chemicalstore.com (DL form by synthesis; lower hygroscopicity than citric or tartaric; mellow, lingering sourness; boosts cheese and hot pepper notes in snack coatings); Corbion, PURAC® Powder range (lactic acid-based powders with low moisture absorption; malic acid-based powder for humid climates)."
+        },
+        {
+          "n": 10,
+          "text": "Halal: Department of Standards Malaysia, MS 1500:2019; JAKIM, Manual Procedure for Malaysia Halal Certification (Domestic) 2020; MS 1500 (clauses on micro-organisms as halal sources and on genetically modified products); MUIS (Singapore), \"Is rennet used in the making of cheese Halal?\" (Ask.gov.sg)."
+        },
+        {
+          "n": 11,
+          "text": "Codex Alimentarius Commission. GSFA Online, sodium diacetate (INS 262(ii)) food additive details (snacks 15.1: 1,000 mg/kg; soups and broths 12.5: 500 mg/kg); CXS 207-1999 Standard for Milk Powders and Cream Powder; CXS 283-1978 General Standard for Cheese; CXS 240-2003 Standard for Aqueous Coconut Products; CXS 57-1981 Standard for Processed Tomato Concentrates."
+        }
+      ]
+    }
+  ]
+}

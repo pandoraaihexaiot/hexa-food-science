@@ -1,0 +1,9 @@
+{
+  "name": "hexa-food-science",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HEXA Food Science: R&D ingredient study for seasonings, instant noodles and instant sauces.",
+  "scripts": {
+    "build-content": "python3 content/scripts/build_study.py && cp content/study.json public/study.json"
+  }
+}

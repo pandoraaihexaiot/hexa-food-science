@@ -1,0 +1,347 @@
+{
+  "modules": [
+    {
+      "id": "dehydrated-veg",
+      "number": 7,
+      "title": "Module 7: Dehydrated Vegetables and Garnish",
+      "version": "2026-12-01",
+      "intro_markdown": "**Scope:** dried vegetable pieces and powders, and the visible garnishes used in seasonings, instant noodle packs and instant sauces. This covers:\n\n- **Dehydrated vegetables:** cabbage, carrot, corn, peas, spring onion, chives, leafy herbs, mushrooms and seaweed.\n- **Onion and garlic products:** flakes, granules and powders.\n- **Fried garnishes:** fried shallot and fried garlic.\n- **Other garnish pieces:** chilli flakes, sesame seeds, textured soy protein, egg flakes, and dried shrimp and other seafood or meat pieces.\n\nGround spices and oleoresins are covered in Module 2, and tomato powder in Module 6.\n\n**What you will be able to do after this module:**\n\n- Explain the main drying methods (air drying, freeze drying, drum drying and frying) and how they change colour, texture, rehydration and cost.\n- Read a specification for dehydrated vegetables and garnish, including moisture, rehydration, microbiology, foreign matter and sulphite.\n- Design garnish packs that rehydrate in the time the consumer cooks, and that look good in the bowl.\n- Manage the main risks: microbial load (especially in onion and garlic powders), rancidity of fried garnishes, colour loss, breakage and foreign matter.\n- Apply the Malaysian rules for dried vegetables, sulphur dioxide, allergens and halal.\n\n**Before you start:** Module 0 (water activity, microbiology, packaging) and Module 2 (ground spice as baseline). **Verify in trial** marks figures you must confirm by testing or with the supplier.",
+      "sections": [
+        {
+          "key": "A",
+          "heading": "What it is",
+          "markdown": "#### A1. Definitions\n\n- **Dehydrated (dried) vegetable:** the edible part of a vegetable with most of its water removed, naturally or artificially. In Malaysia, dried or dehydrated vegetable must contain not more than 8% moisture (Regulation 211) [1].\n- **Garnish:** visible pieces added for appearance, texture and a burst of flavour, for example spring onion rings in a noodle cup or crispy shallot on a dusted snack.\n- **Rehydration ratio:** the weight after soaking or cooking divided by the dry weight. It shows how much water a piece takes back up [2, 3].\n\n#### A2. Main product groups\n\n| Group | Examples | Main roles | Typical forms |\n|---|---|---|---|\n| **Leafy and green vegetables** | Cabbage, bok choy, spinach, spring onion, chives, coriander, parsley | Colour, \"freshness\", volume in the bowl | Air-dried or freeze-dried flakes, rings, pieces |\n| **Root and fruit vegetables** | Carrot, corn, peas, bell pepper, tomato pieces | Colour contrast, sweetness, bite | Dice, kernels, flakes |\n| **Mushrooms and seaweed** | Shiitake, wood ear, wakame, nori | Umami, texture, identity (ramen, miso) | Slices, strips, flakes |\n| **Onion and garlic products** | Onion flakes, minced onion, granules, powder; garlic flakes, granules, powder | Savoury base flavour; texture in larger cuts | Air-dried pieces and powders |\n| **Fried garnishes** | Fried shallot, fried garlic, fried onion | Crunch, roasted aroma, \"home-cooked\" character | Crispy flakes, often with oil content |\n| **Protein garnishes** | Textured soy protein (TVP), egg flakes, dried shrimp, fish cake, meat pieces | Identity, chew, perceived value | Freeze-dried or air-dried pieces |\n| **Seeds and spice pieces** | Chilli flakes, sesame seeds, black pepper cracks | Heat, specks, crunch | Flakes, whole seeds, coarse cuts |\n\n#### A3. How the drying method changes the product\n\n| Method | How it works | Strengths | Limits |\n|---|---|---|---|\n| **Hot-air drying** (belt, tray or cabinet dryers) | Warm air removes water from cut, often blanched, pieces | Low cost; robust pieces | Shrinkage; slower and less complete rehydration; some colour and aroma loss |\n| **Freeze drying** | Frozen pieces dried under vacuum, so ice turns directly to vapour | Best shape, colour and fast rehydration | High cost; fragile, light pieces; very hygroscopic |\n| **Drum drying** | Purée dried as a thin film on a heated drum | Good for powders and flakes from purées | Cooked flavour; not for pieces |\n| **Frying** | Pieces fried in oil until crisp (fried shallot and garlic) | Crisp texture, roasted aroma | Oil content: rancidity; browning control |\n| **Infusion before drying** | Pieces soaked in salt, sugar or other solutes, then dried [3] | Faster cooking and better texture after rehydration [3] | Adds salt or sugar; the patents cited make intermediate-moisture products (about 6–25% moisture), which would not meet Malaysia's 8% limit for dried vegetables |\n\n**Rehydration depends on how the piece was treated.** Pre-treatments such as blanching, the drying method and the rehydration conditions all change how well a piece recovers [2]. Typical rehydration ratios reported in the literature and patents (conditions vary) include about 7 for blanched, air-dried cabbage [2], and 6:1 for spinach, 4.2:1 for diced carrot and 2.7:1 for corn kernels in one compacted-vegetable process [3]. Treat these as illustrations; measure your own materials under your own cooking conditions. **Verify in trial.**\n\n#### A4. Onion and garlic: why they are special\n\n- Garlic and onion are usually dried **without blanching**, so that much of their flavour-forming enzyme activity survives; hot-air drying still destroys part of it [4]. The Codex standard for dried or dehydrated garlic (CXS 347-2019) defines it as made by drying cloves without any blanching or precooking [5]. Their pungency develops when the dried product is rehydrated and the remaining enzymes act again.\n- Because they are not blanched or cooked, onion and garlic powders can carry high microbial loads. Counts in spices, including dehydrated onion and garlic, vary widely and can exceed 10⁶ cfu per gram. The US FDA's risk profile reports *Salmonella* in garlic and *Bacillus* species including *B. cereus* in garlic and onion; in one FDA retail survey, *Salmonella* was found in 3 of 615 samples of ground dehydrated garlic (about 0.5%) [4]. Dehydrated onion products have been reported to carry spore-formers such as *B. cereus* and moulds such as *Aspergillus* [4].\n- These powders are used at relatively high levels in seasonings, so their microbial quality strongly affects the finished seasoning (worked example I3).\n\n#### A5. Fried garnishes\n\nFried shallot and fried garlic are made by frying thin slices in oil until golden and crisp. They bring crunch and a roasted, sweet allium aroma that dehydrated onion cannot match. Their main weaknesses are oil oxidation (rancidity), loss of crispness when they absorb moisture, and bitterness if over-fried. In one storage study, both peroxide and thiobarbituric acid values of deep-fried shallot rose during storage [6]."
+        },
+        {
+          "key": "B",
+          "heading": "How it is made",
+          "markdown": "#### B1. Air-dried vegetables\n\n| Step | What happens | Why it matters |\n|---|---|---|\n| **1. Receive and sort** | Remove damaged, diseased or foreign material | Quality and safety start here |\n| **2. Wash, trim, peel** | Remove soil and inedible parts [3] | Lowers microbial load and foreign matter |\n| **3. Cut** | Dice, slice, shred or ring | Size decides drying time and rehydration speed |\n| **4. Blanch** (most vegetables, not onion or garlic) | Short steam or hot-water treatment, for example from 2.5 minutes in steam for green beans to 7 minutes for carrots in one patented process, or 5 minutes in water at about 96 °C in another [3] | Inactivates enzymes that cause browning and off-flavours; sets colour; lowers microbes |\n| **5. Optional pre-treatment** | Infuse salt, sugar or sulphite solution [3] | Faster rehydration; colour protection (sulphite) |\n| **6. Dry** | Hot air (for example around 60–70 °C in published examples) [2, 3], freeze drying or other methods | Final moisture typically about 5–8% for storage stability (for example about 5–6% in published dehydration processes; Malaysia's limit is 8%) [1, 3] |\n| **7. Sort and grade** | Sieve fines; remove discoloured pieces; optical sorting; magnets and metal detection | Appearance; foreign matter control |\n| **8. Pack** | Moisture-barrier packaging | Prevents moisture pickup and caking |\n\n#### B2. Freeze-dried garnish\n\nPieces (often cooked or blanched first) are frozen, then dried under vacuum. Freeze-dried blocks for cup noodles may combine vegetables, egg and meat or seafood pieces in a moulded block. The result rehydrates quickly and looks close to fresh, but is expensive and fragile.\n\n#### B3. Onion and garlic products\n\n1. Peel, slice and wash the bulbs (garlic is usually not blanched [5]).\n2. Dry with hot air to low moisture.\n3. Mill and sieve into grades: sliced, chopped, minced, granulated and powdered.\n4. Optional **microbial reduction**, for example steam treatment or other validated methods, to make low-count grades [4].\n5. Pack in moisture-barrier bags. Moisture pickup in transit can let spores germinate and cause spoilage [4].\n\n#### B4. Fried shallot and garlic\n\n1. Peel and slice evenly and thinly; uneven slices burn or stay soft.\n2. Some processes soak slices in a salt solution before frying [6].\n3. Fry in oil until golden; drain and cool quickly.\n4. Remove excess oil (centrifuging or draining) and pack quickly, preferably with low oxygen (for example nitrogen flushing) and barrier packaging.\n\nThe frying oil's quality and its antioxidant content strongly affect shelf life. A classic study on fried instant noodles is reported to have found that adding TBHQ to the frying oil roughly tripled shelf life, and that rancidity developed most slowly at a water activity of about 0.3 [6]. The original paper was not re-read for this module. **Verify.** Use only antioxidants permitted for the oil in Malaysia (Module 11)."
+        },
+        {
+          "key": "C",
+          "heading": "Specifications and quality",
+          "markdown": "#### C1. Key specification items\n\n| Item | Why it matters | Notes |\n|---|---|---|\n| **Moisture or water activity** | Stability, crispness, caking | Malaysia: dried vegetables not more than 8% moisture [1]. Codex dried garlic (CXS 347-2019; values from the text reviewed): not more than 5% for powder and 8% for other forms [5]. |\n| **Particle size or cut** | Appearance, rehydration, dosing | Specify cut size and a maximum for fines |\n| **Colour** | Appearance | Visual against standard; colorimeter for powders |\n| **Rehydration ratio and time** | Performance in the bowl or sauce | Specify the test: water temperature, time, draining |\n| **Flavour and odour** | Freshness; absence of hay-like, burnt or rancid notes | Taste after rehydration |\n| **Sulphite (as SO₂)** | Preservative limit and labelling | Malaysia: up to 2,000 mg/kg in dried, salted and pickled vegetables (Sixth Schedule) [1] |\n| **Microbiology** | Safety | Aerobic plate count, yeasts and moulds, coliforms or Enterobacteriaceae, *E. coli*, *Salmonella* not detected, *B. cereus* (onion and garlic) [4] |\n| **Foreign and extraneous matter** | Safety and complaints | Stones, wood, metal, plastic, insects and hair; sieving, magnets, metal detection and sorting |\n| **Pesticide residues, mycotoxins, heavy metals** | Safety | Especially chilli flakes (mycotoxins) and seaweed (metals). Malaysian limits are summarised in H1 [1]. |\n| **Oil content, peroxide value, free fatty acids** | Fried garnishes | Rancidity control |\n| **Allergen and halal status** | Labelling and certification | Section H |\n\n#### C2. Simple rehydration test (in-house method)\n\n1. Weigh 5.0 g of the dried vegetable (W₁).\n2. Add to 300 mL of boiling water in a beaker or noodle cup, or use your product's real cooking method.\n3. Cover and hold for the consumer cooking time (for example 3 minutes).\n4. Drain through a sieve for 1 minute; blot the outside of the sieve.\n5. Weigh the drained pieces (W₂).\n6. Rehydration ratio = W₂ ÷ W₁. Also record texture (tender, chewy, hard centre), colour and shape.\n\nRun the test on every new supplier sample and periodically on incoming lots.\n\n#### C3. Incoming QC checks\n\n| Ingredient | Every lot | Periodically |\n|---|---|---|\n| Dried vegetable pieces | Appearance, colour, cut size, foreign matter, odour, moisture | Rehydration test, microbiology, sulphite |\n| Onion and garlic powders and granules | Odour, colour, particle size, moisture | Microbiology (including *B. cereus* and *Salmonella*), volatile flavour strength |\n| Freeze-dried pieces | Appearance, breakage, moisture | Rehydration, microbiology |\n| Fried shallot and garlic | Colour, crispness, odour (rancidity), oil content | Peroxide value, free fatty acids, microbiology |\n| Chilli flakes, sesame | Appearance, foreign matter, moisture | Mycotoxins (chilli), microbiology, *Salmonella* |\n| Seafood, meat and egg pieces | Appearance, odour, moisture | Microbiology; halal certificate per lot |"
+        },
+        {
+          "key": "D",
+          "heading": "Storage and handling",
+          "markdown": "| Risk | Cause | Control |\n|---|---|---|\n| **Moisture pickup and caking** | Dried vegetables, especially freeze-dried pieces and onion and garlic powders, are hygroscopic | Sealed moisture-barrier packaging; low-humidity weighing; reseal opened bags |\n| **Microbial growth** | Moisture pickup can let spores germinate and cause spoilage [4] | Keep dry; do not store near wet areas; first-expired, first-out |\n| **Browning and colour loss** | Non-enzymatic browning and pigment breakdown during warm storage; green colour turning olive | Cool, dark storage; oxygen and light barrier; sulphite where permitted and acceptable |\n| **Rancidity** | Oil in fried garnishes, sesame and some protein pieces oxidises | Nitrogen-flushed barrier packs; cool storage; short stock rotation |\n| **Loss of crispness** | Fried garnishes absorb moisture | Barrier packaging; keep sealed; check texture before use |\n| **Breakage and fines** | Fragile freeze-dried pieces, flakes and rings break in handling | Gentle handling; avoid high drops; specify maximum fines |\n| **Aroma loss or transfer** | Onion and garlic aroma can pass into other materials | Sealed storage away from neutral materials |\n| **Pests** | Dried plant products attract stored-product insects | Pest control; sealed containers; inspection |\n\n**Handling rules for garnish production**\n\n1. Weigh garnish components separately and accurately; small packs have little margin for error.\n2. Use low-shear mixing or no mixing for fragile pieces. Many garnish packs are filled by multihead weighers or volumetric cups from separate hoppers, then combined.\n3. Sieve or screen out fines that would make the pack look dusty.\n4. Pass garnish through metal detection; dried plant products can carry stones, wire or other foreign bodies."
+        },
+        {
+          "key": "E",
+          "heading": "Application in dry seasonings, premixes and sauces",
+          "markdown": "#### E1. Design rules for garnish packs\n\n1. **Match rehydration to cooking time.** If the consumer cooks for 3 minutes, every piece must be tender in 3 minutes. Thin cuts and freeze-dried pieces rehydrate fastest. Test with C2.\n2. **Design for the bowl, not the bag.** Judge appearance after rehydration: colour, size and how many pieces float on top.\n3. **Contrast:** green (spring onion, chives), orange (carrot), yellow (corn, egg), red (chilli), brown (mushroom, fried shallot).\n4. **Cost per visible piece:** freeze-dried pieces cost more per gram but are light and look large after rehydration.\n5. **Water balance:** dried pieces absorb water; in sauces, this thickens the product and lowers the free water. Allow for it in the instructions or formula.\n\n#### E2. Snack dusting\n\n- Large garnish pieces do not stick well to chips; use powders or fine flakes (for example fine chive or parsley flakes) for specks.\n- Onion and garlic powders are major flavour components of savoury dustings. Their microbial quality matters, because dusted snacks are not cooked after seasoning (I3).\n- Fried shallot or garlic bits can be used on extruded or baked snacks with an oil coating for adhesion; check rancidity in the shelf-life study.\n\n#### E3. Instant noodles\n\n| Format | Typical garnish | Notes |\n|---|---|---|\n| Bag noodles (boiled 3–5 minutes) | Air-dried cabbage, carrot, spring onion | Air-dried pieces have time to rehydrate |\n| Cup noodles (hot water, about 3 minutes, no boiling) | Freeze-dried vegetables, egg, corn, TVP, seafood pieces, often as blocks | Need fast rehydration; freeze-dried preferred |\n| Dry (mi goreng) noodles | Fried shallot sachet, chilli flakes | Crunch on top; no rehydration needed |\n\n#### E4. Instant sauces: dry mix and liquid or paste\n\n| Topic | Dry sauce mix | Liquid or paste sauce |\n|---|---|---|\n| Visible pieces | Dried vegetables and onion flakes rehydrate during cooking | Fresh, frozen or rehydrated vegetables are usual; dried pieces can be used but absorb water |\n| Water absorption | Allow for the water taken up by the pieces in the cooking instructions | Allow for thickening over shelf life as pieces absorb water |\n| Onion and garlic | Powders and granules for flavour; flakes for texture | Fresh paste or dehydrated forms; dehydrated forms are lower in microbial risk only if the grade is controlled |\n| Microbial safety | Cooking by the consumer reduces vegetative bacteria but not all spores | The process (cooking, hot-fill, pH) must control spores and pathogens (Module 10) |\n\n#### E5. Useful calculations\n\n**1. Rehydrated weight.**\n\n> Rehydrated weight ≈ dry weight × rehydration ratio\n\nExample: 1.2 g of air-dried cabbage with a rehydration ratio of about 7 gives about 8.4 g of rehydrated cabbage (I1).\n\n**2. Microbial contribution of an ingredient to a blend.**\n\n> Count contributed (cfu/g of blend) = ingredient count (cfu/g) × ingredient fraction in the blend\n\nExample: garlic powder at 1 × 10⁵ cfu/g used at 4% contributes about 4,000 cfu/g to the seasoning. This is a simple dilution estimate; it ignores growth and die-off (I3)."
+        },
+        {
+          "key": "F",
+          "heading": "Choosing the right garnish",
+          "markdown": "#### F1. Comparison of drying methods for garnish\n\n| Feature | Air-dried | Freeze-dried | Fried |\n|---|---|---|---|\n| Cost | Low | High | Medium |\n| Rehydration speed | Slower; better with thin cuts and boiling | Fast, even in hot water without boiling | Not intended to rehydrate (crunch) |\n| Appearance after rehydration | Smaller, sometimes wrinkled | Close to fresh | Crisp, golden |\n| Fragility | Robust | Fragile | Medium |\n| Shelf-life limit | Colour and browning; moisture | Moisture pickup; colour | Rancidity; loss of crispness |\n\n#### F2. Questions to ask before choosing\n\n1. **How will the consumer cook the product?** Boiling or just hot water, and for how long?\n2. **What should the bowl look like?** Colour, size and number of visible pieces.\n3. **Is the product cooked after the garnish is added?** If not (dusted snacks, sprinkled toppings), insist on low-microbial grades.\n4. **What allergens and halal issues does each garnish bring?** Shrimp (fish), egg, soy (TVP), wheat (some coated pieces), sesame, meat (halal slaughter).\n5. **What is the shelf-life limit?** Colour, crispness or rancidity.\n\n#### Decision table\n\n| Situation | Choose | Why | Watch out |\n|---|---|---|---|\n| Bag noodles boiled for 3–5 minutes | Air-dried cabbage, carrot and spring onion | Low cost; enough time to rehydrate | Smaller, wrinkled appearance; colour fading |\n| Cup noodles with hot water only | Freeze-dried vegetables, egg and protein pieces or blocks | Fast rehydration; near-fresh look | Cost; fragility; moisture pickup |\n| Crunchy topping for dry noodles | Fried shallot and fried garlic | Crunch and roasted aroma | Rancidity; crispness loss; frying oil halal status |\n| Savoury snack dusting | Low-microbial onion and garlic powders | Major flavour components; product is not cooked after seasoning | Microbial load (*B. cereus*, *Salmonella*); caking |\n| Visible specks on chips | Fine chive, parsley or chilli flakes | Adhere well and show colour | Colour fading; mycotoxins in chilli |\n| Sauce with \"chunky\" appearance | Air-dried onion flakes or vegetable dice | Rehydrate during cooking | Water absorption thickens sauce |\n| Seafood identity in a noodle pack | Freeze-dried shrimp or fish cake pieces | Identity and perceived value | Fish allergen (includes shrimp); halal; cost |\n| Premium ramen look | Freeze-dried egg, nori, wood ear, spring onion | Authentic toppings | Cost; nori loses crispness; seaweed metals and iodine |\n| Long shelf life in humid conditions | Air-dried pieces in high-barrier packs | More robust than freeze-dried | Still check moisture pickup |"
+        },
+        {
+          "key": "G",
+          "heading": "Troubleshooting",
+          "markdown": "Use this table to diagnose common problems with dehydrated vegetables and garnish. Change one thing at a time and confirm by testing.\n\n#### Troubleshooting\n\n| Symptom | Likely cause | Fix |\n|---|---|---|\n| Vegetable pieces still hard after cooking | Cut too thick; air-dried pieces in a hot-water-only product; case hardening | Thinner cuts; freeze-dried pieces; supplier process change; test with C2 |\n| Pieces mushy or disintegrated | Over-blanching; very thin cuts; long holding | Change cut or blanching; specify texture after rehydration |\n| Green garnish looks olive or brown | Chlorophyll breakdown from heat, acid or storage; old stock | Fresher stock; cool, dark storage; better barrier packaging |\n| Carrot or corn pale | Carotenoid oxidation in storage | Oxygen and light barrier; shorter storage |\n| Garnish turns brown in the pack | Non-enzymatic browning with moisture and warmth | Lower moisture; cooler storage; sulphite-treated grades if acceptable |\n| Fried shallot tastes rancid | Oil oxidation | Fresher oil; permitted antioxidant in frying oil; nitrogen flushing; barrier packs |\n| Fried garnish soft, not crisp | Moisture pickup | Barrier packaging; keep sealed; check water activity |\n| Fried garlic bitter | Over-frying | Tighter frying control; even slicing |\n| Seasoning fails aerobic plate count or *B. cereus* limit | High-count onion or garlic powder or other plant powders | Use steam-treated or low-count grades; tighten specifications; calculate contributions (I3) |\n| Customer complaint about stone, wire or plastic | Foreign matter in dried plant material | Supplier audit; sieving, magnets, metal detection, optical sorting |\n| Dusty garnish pack, broken pieces | Fragile freeze-dried pieces; rough handling | Gentle conveying; lower drop heights; specify maximum fines |\n| Garnish pieces stick together in clumps | Moisture pickup; sugar or salt infused pieces | Barrier packaging; humidity control; anticaking for powders |\n| Sauce thickens during shelf life | Dried pieces absorbing water | Allow for water uptake; pre-hydrate; adjust thickener |\n| Unexpected allergen in garnish | Shrimp, egg, soy, wheat or sesame in a mixed garnish | Full allergen declaration from suppliers; allergen matrix review |"
+        },
+        {
+          "key": "H",
+          "heading": "Regulatory (Malaysia, halal, Codex and JECFA)",
+          "markdown": "> This section summarises the rules for training purposes. Always check the current consolidated Food Regulations 1985 and confirm decisions with your regulatory and halal teams. Items marked **Verify** need confirmation.\n\n#### H1. Malaysia\n\n- **Dried or dehydrated vegetable (Regulation 211):** the edible part of a vegetable, dehydrated naturally or artificially; moisture not more than 8%; may contain permitted preservative and permitted colouring substance [1].\n- **Dried salted vegetable (Regulation 215):** salted, then dried; moisture not more than 8%; may contain permitted preservative, food conditioner and flavour enhancer [1].\n- **Chilli products:** Regulation 297 defines chilli, and chilli powder must contain not more than 12% water (Regulation 298) [1]. Chilli flakes have no separate standard. The spice definition (Regulation 286) covers leaves, flowers, buds, fruits, seeds, barks or rhizomes but not bulbs, so dehydrated onion and garlic most likely count as dried vegetables under Regulation 211 [1]. **Verify.**\n- **Sulphur dioxide (Sixth Schedule):** up to 2,000 mg/kg in dried, salted, pickled, dried salted and dried pickled vegetables, and in dried fruit; not permitted in chilli slurry [1]. The schedule text reviewed had no separate entries for dehydrated garlic, onion or seaweed [1]; if onion and garlic count as dried vegetables, the 2,000 mg/kg entry applies. Confirm with your regulatory team. **Verify.**\n- **Labelling of sulphite:**\n  - declare it as a preservative by functional class and name or INS number, for example \"preservative (sodium metabisulphite)\" (Regulation 11(1)(g)) [1];\n  - where sulphite or sulphur dioxide has been added as a permitted preservative at more than 10 mg/kg, the label must also carry the words \"contains sulphur dioxide\" (Regulation 20(6)) [1];\n  - sulphite carried into a seasoning from a garnish is governed by the carry-over rule (Regulation 19(5)), and a preservative limit in a mixed food scales with the share of the ingredient that may contain it (Regulation 20(5)) [1]. **Verify** how these apply to your product.\n- **Garnish mixes** without their own standard are unstandardised foods (Regulation 395); preservatives may be used in them only with the Director's prior approval (Regulation 395(3A)), so sulphited pieces in a garnish mix should rely on the carry-over rule, confirmed with FSQD [1].\n- **Allergens (Regulation 11(5))** [1]:\n  - **fish and fish products**, which include crustaceans and molluscs (Regulation 156): dried shrimp, seafood pieces and fish cake;\n  - **egg:** egg flakes;\n  - **nut and nut product including peanut and soybean:** textured soy protein (TVP);\n  - **cereals containing gluten:** wheat in fish cake, coated or fried pieces;\n  - **milk:** some coated or flavoured pieces.\n\n  Sesame is not on the Malaysian list; follow your company's allergen policy. **Verify.**\n- **Contaminants** [1]:\n  - **Metals (Regulation 38; Fourteenth Schedule):** \"spice other than curry powder\": arsenic 5, lead 2, mercury 0.05, cadmium 1 and antimony 1 mg/kg; seaweed: inorganic arsenic 1, lead 2 and cadmium 1 mg/kg.\n  - **Mycotoxins (Regulation 39(4); Fifteenth Schedule, Table II):** no separate entry for spices or chilli; the \"others\" entry sets total aflatoxins (B1, B2, G1 and G2) at 5 µg/kg. No ochratoxin A limit for spices was found.\n  - **Pesticide residues (Regulation 41(3)):** the Sixteenth Schedule maximum residue limit applies; if there is none, the Codex limit applies; if neither exists, 0.01 mg/kg.\n  - **Pathogens:** Regulation 39(2) prohibits pathogens in ready-to-eat food, which matters for dusted snacks.\n  - Require supplier test data for these, especially for chilli flakes and seaweed.\n\n#### H2. Halal\n\n| Garnish | What to check |\n|---|---|\n| Plain dried vegetables, onion, garlic, chilli | Usually low risk; still need a certificate for the processing plant |\n| Fried shallot and garlic | Frying oil must be halal; fryers must not be shared with non-halal products (for example lard) |\n| Meat and chicken pieces | Halal slaughter; plants approved by JAKIM and the Department of Veterinary Services (Module 3) |\n| Seafood pieces, fish cake | Certificate covering the product; check binders and flavourings |\n| Egg flakes | Certificate covering the processing plant |\n| Coated, flavoured or seasoned pieces | All coating ingredients, emulsifiers and flavourings |\n\nRely on a valid JAKIM or JAKIM-recognised halal certificate covering the exact product and site (MS 1500:2019; Malaysian halal certification manual) [7].\n\n#### H3. Codex and JECFA\n\n- **Hygiene:** Codex CXC 42-1995 (revised 2014), the Code of Hygienic Practice for Spices and Dried Aromatic Plants, covers bulbs (for example dried garlic), plant tops (for example dried chives) and fruits (for example dried chilli); Codex CXC 75-2015, the Code of Hygienic Practice for Low-Moisture Foods, applies more generally [5].\n- **Product standards:** Codex has a standard for dried edible fungi (CXS 39-1981) and a Standard for Dried or Dehydrated Garlic (CXS 347-2019). The text reviewed for this module sets moisture at not more than 5% for powder and 8% for other forms, total ash at not more than 5.5% and acid-insoluble ash at not more than 0.5% on a dry basis [5]. Check the current adopted version, which may have been amended. **Verify.**\n- **Sulphites:** JECFA's group ADI for sulphur dioxide and sulphites is 0–0.7 mg/kg body weight, expressed as sulphur dioxide [8]. The Codex labelling standard (CXS 1-1985) lists sulphite at 10 mg/kg or more among the ingredients known to cause hypersensitivity; Codex revised its allergen-labelling clauses in 2023–24, so check the current wording [5]."
+        },
+        {
+          "key": "I",
+          "heading": "Worked examples",
+          "markdown": "> These formulas are illustrative teaching examples, not tested products. All levels need confirming in trials, and each ingredient needs a specification, a halal certificate and an allergen statement.\n\n#### I1. Garnish pack for a cup noodle\n\n**Brief:** a 3.3 g garnish pack for a cup noodle prepared with about 300 mL of boiling water and a 3-minute wait (no boiling).\n\n| Garnish | g per cup | Form | Notes |\n|---|---|---|---|\n| Cabbage | 1.2 | Air-dried flakes, thin cut | Bulk; check that it softens in 3 minutes without boiling |\n| Carrot dice | 0.6 | Air-dried, small dice | Colour contrast |\n| Sweet corn | 0.5 | Freeze-dried | Fast rehydration |\n| Textured soy protein pieces | 0.5 | Pre-cooked, dried | Meat-like chew; soy allergen |\n| Egg flakes | 0.3 | Freeze-dried | Colour; egg allergen |\n| Spring onion | 0.2 | Freeze-dried rings | Green colour |\n| **Total** | **3.3** | | |\n\n**Rehydrated weights (using the ratios in A3, as estimates):**\n\n- Cabbage: 1.2 g × about 7 ≈ 8.4 g\n- Carrot: 0.6 g × 4.2 ≈ 2.5 g\n- Corn: 0.5 g × 2.7 ≈ 1.4 g\n\nThese three alone give about 12 g of rehydrated vegetables. Those ratios came from different processes and conditions: the cabbage figure was measured after soaking at 25 °C, and the corn figure is for air-dried, compressed corn, not freeze-dried corn. Measure your own garnish with the C2 test using the real cup, water volume and 3-minute wait. **Verify in trial.**\n\n**Checks:**\n\n1. **Rehydration in the cup:** air-dried carrot dice may stay hard without boiling; if so, switch to thinner cuts or freeze-dried carrot.\n2. **Appearance:** photograph the cup after 3 minutes; count the visible green, orange and yellow pieces against the design target.\n3. **Allergens:** soy (TVP) and egg; add fish if shrimp is used.\n4. **Moisture:** freeze-dried pieces are very hygroscopic; use a barrier sachet or put them in the cup with a sealed lid.\n\n#### I2. Crispy shallot–garlic topping for dry noodles\n\n**Brief:** a 3 g crispy topping sachet for dry-tossed noodles.\n\n| Ingredient | % |\n|---|---|\n| Fried shallot | 45.0 |\n| Fried garlic | 30.0 |\n| Chilli flakes | 10.0 |\n| Salt | 6.0 |\n| Sugar | 4.0 |\n| MSG (fine) | 3.0 |\n| Toasted sesame seeds | 2.0 |\n| **Total** | **100.0** |\n\n**Key risks and controls:**\n\n1. **Rancidity:** the fried shallot and garlic carry frying oil. Specify peroxide value and free fatty acids on receipt; require a permitted antioxidant in the supplier's frying oil (Module 11); pack with nitrogen flushing in a barrier sachet [6].\n2. **Crispness and rancidity:** check water activity. Fat oxidation is usually slowest at a low-to-moderate water activity (about 0.2–0.4; in one study on fried noodles, rancidity developed most slowly at about 0.3) and can speed up again if the product is over-dried [6]. Keep the sachet sealed and barrier-protected.\n3. **Halal:** the frying oil and fryer must be halal (H2).\n4. **Allergens:** sesame is not on the Malaysian list but is a common allergen; follow company policy. **Verify.**\n5. **Mycotoxins in chilli flakes:** require test data (H1).\n6. **Shelf-life test:** taste for rancidity and check crispness at intervals; set the shelf life on the first failure.\n\n#### I3. Microbial load from onion and garlic powders in a snack dusting\n\n**Brief:** a savoury dusting applied at 8% on potato chips contains 4% garlic powder and 6% onion powder. The chips are not cooked after seasoning, so the seasoning's microbial load goes straight onto the snack.\n\n**Step 1: contributions using a standard grade (illustrative counts).**\n\n| Ingredient | Count (cfu/g) | Fraction in seasoning | Contribution to seasoning (cfu/g) |\n|---|---|---|---|\n| Garlic powder | 1 × 10⁵ | 0.04 | 4,000 |\n| Onion powder | 5 × 10⁴ | 0.06 | 3,000 |\n| **Total from these two** | | | **7,000** |\n\nOn the chip: 7,000 × 8% ≈ 560 cfu/g from these two ingredients alone.\n\n**Step 2: using steam-treated grades at 1 × 10³ cfu/g:**\n\n- Garlic: 1,000 × 0.04 = 40 cfu/g; onion: 1,000 × 0.06 = 60 cfu/g; total 100 cfu/g in the seasoning, or about 8 cfu/g on the chip.\n\n**Lessons:**\n\n1. A few high-count plant powders can dominate the microbial load of a seasoning.\n2. Simple dilution estimates show which ingredient to target first.\n3. Total counts are only part of the picture. Specify pathogens (*Salmonella* not detected) and spore-formers (*B. cereus*) as well, because spores survive many treatments and the product is not cooked after seasoning [4].\n4. Agree specifications that match the end use: tighter limits for ingredients used on ready-to-eat snacks than for those used in products the consumer boils."
+        },
+        {
+          "key": "J",
+          "heading": "Key takeaways and quiz",
+          "markdown": "#### Key takeaways\n\n1. In Malaysia, dried or dehydrated vegetables must contain not more than 8% moisture, and may contain permitted preservatives (for example sulphur dioxide up to 2,000 mg/kg in dried vegetables) and colours.\n2. The drying method decides cost, look and rehydration: air-dried is cheap and robust; freeze-dried is costly, fragile and fast to rehydrate; fried garnishes give crunch but can go rancid.\n3. Match rehydration to the consumer's cooking method: cup noodles without boiling need thin or freeze-dried pieces. Test rehydration with the real cooking method.\n4. Most vegetables are blanched before drying to stop browning enzymes; onion and garlic are usually not blanched, so that much of their flavour-forming enzyme activity survives.\n5. Onion and garlic powders can carry very high microbial loads, including spore-formers such as *B. cereus*. Use low-count grades for products not cooked after seasoning, and calculate their contribution.\n6. Fried shallot and garlic need oil-quality controls: permitted antioxidants in the frying oil, water activity around 0.2–0.4 (not over-dried), nitrogen flushing and barrier packs.\n7. Dried garnish is hygroscopic: moisture pickup causes caking, browning, loss of crispness and spore germination.\n8. Foreign matter is a real risk in dried plant products: use sieving, magnets, metal detection and optical sorting.\n9. Garnishes bring allergens: shrimp and seafood (fish, including crustaceans and molluscs), egg, soy (TVP), wheat and sesame.\n10. Halal checks focus on frying oil and fryers, meat and seafood pieces, and coatings and flavourings on garnish pieces."
+        }
+      ],
+      "decision_table": [
+        {
+          "situation": "Bag noodles boiled for 3–5 minutes",
+          "choose": "Air-dried cabbage, carrot and spring onion",
+          "why": "Low cost; enough time to rehydrate",
+          "watch_out": "Smaller, wrinkled appearance; colour fading"
+        },
+        {
+          "situation": "Cup noodles with hot water only",
+          "choose": "Freeze-dried vegetables, egg and protein pieces or blocks",
+          "why": "Fast rehydration; near-fresh look",
+          "watch_out": "Cost; fragility; moisture pickup"
+        },
+        {
+          "situation": "Crunchy topping for dry noodles",
+          "choose": "Fried shallot and fried garlic",
+          "why": "Crunch and roasted aroma",
+          "watch_out": "Rancidity; crispness loss; frying oil halal status"
+        },
+        {
+          "situation": "Savoury snack dusting",
+          "choose": "Low-microbial onion and garlic powders",
+          "why": "Major flavour components; product is not cooked after seasoning",
+          "watch_out": "Microbial load (*B. cereus*, *Salmonella*); caking"
+        },
+        {
+          "situation": "Visible specks on chips",
+          "choose": "Fine chive, parsley or chilli flakes",
+          "why": "Adhere well and show colour",
+          "watch_out": "Colour fading; mycotoxins in chilli"
+        },
+        {
+          "situation": "Sauce with \"chunky\" appearance",
+          "choose": "Air-dried onion flakes or vegetable dice",
+          "why": "Rehydrate during cooking",
+          "watch_out": "Water absorption thickens sauce"
+        },
+        {
+          "situation": "Seafood identity in a noodle pack",
+          "choose": "Freeze-dried shrimp or fish cake pieces",
+          "why": "Identity and perceived value",
+          "watch_out": "Fish allergen (includes shrimp); halal; cost"
+        },
+        {
+          "situation": "Premium ramen look",
+          "choose": "Freeze-dried egg, nori, wood ear, spring onion",
+          "why": "Authentic toppings",
+          "watch_out": "Cost; nori loses crispness; seaweed metals and iodine"
+        },
+        {
+          "situation": "Long shelf life in humid conditions",
+          "choose": "Air-dried pieces in high-barrier packs",
+          "why": "More robust than freeze-dried",
+          "watch_out": "Still check moisture pickup"
+        }
+      ],
+      "troubleshooting": [
+        {
+          "symptom": "Vegetable pieces still hard after cooking",
+          "likely_cause": "Cut too thick; air-dried pieces in a hot-water-only product; case hardening",
+          "fix": "Thinner cuts; freeze-dried pieces; supplier process change; test with C2"
+        },
+        {
+          "symptom": "Pieces mushy or disintegrated",
+          "likely_cause": "Over-blanching; very thin cuts; long holding",
+          "fix": "Change cut or blanching; specify texture after rehydration"
+        },
+        {
+          "symptom": "Green garnish looks olive or brown",
+          "likely_cause": "Chlorophyll breakdown from heat, acid or storage; old stock",
+          "fix": "Fresher stock; cool, dark storage; better barrier packaging"
+        },
+        {
+          "symptom": "Carrot or corn pale",
+          "likely_cause": "Carotenoid oxidation in storage",
+          "fix": "Oxygen and light barrier; shorter storage"
+        },
+        {
+          "symptom": "Garnish turns brown in the pack",
+          "likely_cause": "Non-enzymatic browning with moisture and warmth",
+          "fix": "Lower moisture; cooler storage; sulphite-treated grades if acceptable"
+        },
+        {
+          "symptom": "Fried shallot tastes rancid",
+          "likely_cause": "Oil oxidation",
+          "fix": "Fresher oil; permitted antioxidant in frying oil; nitrogen flushing; barrier packs"
+        },
+        {
+          "symptom": "Fried garnish soft, not crisp",
+          "likely_cause": "Moisture pickup",
+          "fix": "Barrier packaging; keep sealed; check water activity"
+        },
+        {
+          "symptom": "Fried garlic bitter",
+          "likely_cause": "Over-frying",
+          "fix": "Tighter frying control; even slicing"
+        },
+        {
+          "symptom": "Seasoning fails aerobic plate count or *B. cereus* limit",
+          "likely_cause": "High-count onion or garlic powder or other plant powders",
+          "fix": "Use steam-treated or low-count grades; tighten specifications; calculate contributions (I3)"
+        },
+        {
+          "symptom": "Customer complaint about stone, wire or plastic",
+          "likely_cause": "Foreign matter in dried plant material",
+          "fix": "Supplier audit; sieving, magnets, metal detection, optical sorting"
+        },
+        {
+          "symptom": "Dusty garnish pack, broken pieces",
+          "likely_cause": "Fragile freeze-dried pieces; rough handling",
+          "fix": "Gentle conveying; lower drop heights; specify maximum fines"
+        },
+        {
+          "symptom": "Garnish pieces stick together in clumps",
+          "likely_cause": "Moisture pickup; sugar or salt infused pieces",
+          "fix": "Barrier packaging; humidity control; anticaking for powders"
+        },
+        {
+          "symptom": "Sauce thickens during shelf life",
+          "likely_cause": "Dried pieces absorbing water",
+          "fix": "Allow for water uptake; pre-hydrate; adjust thickener"
+        },
+        {
+          "symptom": "Unexpected allergen in garnish",
+          "likely_cause": "Shrimp, egg, soy, wheat or sesame in a mixed garnish",
+          "fix": "Full allergen declaration from suppliers; allergen matrix review"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is the maximum moisture for dried or dehydrated vegetables under Malaysian Regulation 211?",
+          "options": [
+            "5%",
+            "12%",
+            "8%",
+            "15%"
+          ],
+          "answer": "8%",
+          "answer_index": 2,
+          "explanation": "Regulation 211 sets moisture at not more than 8% for dried or dehydrated vegetables."
+        },
+        {
+          "q": "A cup noodle is prepared with hot water and a 3-minute wait, without boiling. Which garnish form will rehydrate best?",
+          "options": [
+            "Freeze-dried pieces",
+            "Thick air-dried carrot dice",
+            "Whole dried mushrooms",
+            "Coarse air-dried onion slices"
+          ],
+          "answer": "Freeze-dried pieces",
+          "answer_index": 0,
+          "explanation": "Freeze drying keeps an open, porous structure, so pieces take up water quickly even without boiling."
+        },
+        {
+          "q": "Why are onion and garlic usually dried without blanching?",
+          "options": [
+            "To raise the moisture content",
+            "To keep the enzymes that form their characteristic flavour",
+            "To lower the cost of sulphite",
+            "To make them more hygroscopic"
+          ],
+          "answer": "To keep the enzymes that form their characteristic flavour",
+          "answer_index": 1,
+          "explanation": "Blanching would destroy the enzymes that create pungent flavour compounds when the product is rehydrated. The trade-off is a higher microbial load."
+        },
+        {
+          "q": "Garlic powder with 1 × 10⁵ cfu/g is used at 5% in a seasoning. About how many cfu/g does it contribute to the seasoning?",
+          "options": [
+            "500",
+            "50,000",
+            "100,000",
+            "5,000"
+          ],
+          "answer": "5,000",
+          "answer_index": 3,
+          "explanation": "100,000 × 0.05 = 5,000 cfu/g. Simple dilution estimates show which ingredient dominates the load."
+        },
+        {
+          "q": "What is the maximum sulphur dioxide level for dried vegetables in Malaysia's Sixth Schedule?",
+          "options": [
+            "2,000 mg/kg",
+            "500 mg/kg",
+            "10 mg/kg",
+            "Not permitted"
+          ],
+          "answer": "2,000 mg/kg",
+          "answer_index": 0,
+          "explanation": "The Sixth Schedule allows up to 2,000 mg/kg of sulphur dioxide in dried, salted, pickled, dried salted and dried pickled vegetables. It is not permitted in chilli slurry."
+        },
+        {
+          "q": "Fried shallot in a noodle topping tastes rancid after two months. Which control is most relevant?",
+          "options": [
+            "Adding more chilli flakes",
+            "Using a coarser salt",
+            "Fresher frying oil with a permitted antioxidant, low water activity and nitrogen-flushed barrier packaging",
+            "Increasing the sugar"
+          ],
+          "answer": "Fresher frying oil with a permitted antioxidant, low water activity and nitrogen-flushed barrier packaging",
+          "answer_index": 2,
+          "explanation": "Rancidity comes from oxidation of the frying oil carried by the shallot. Antioxidants in the frying oil, a low-to-moderate water activity (about 0.2–0.4) and low-oxygen packaging slow it."
+        },
+        {
+          "q": "Air-dried cabbage has a rehydration ratio of about 7. How much rehydrated cabbage do you get from 1.0 g?",
+          "options": [
+            "About 0.7 g",
+            "About 17 g",
+            "About 3.5 g",
+            "About 7 g"
+          ],
+          "answer": "About 7 g",
+          "answer_index": 3,
+          "explanation": "Rehydrated weight ≈ dry weight × rehydration ratio = 1.0 × 7 = 7 g."
+        },
+        {
+          "q": "A garnish pack contains dried shrimp. How should it be treated for allergen labelling in Malaysia?",
+          "options": [
+            "It needs no declaration because crustaceans are not mentioned in Regulation 11(5)",
+            "As \"fish and fish product\", because Regulation 156 includes crustaceans in the definition of fish",
+            "As \"nuts and nut products\"",
+            "Only if the pack contains more than 10% shrimp"
+          ],
+          "answer": "As \"fish and fish product\", because Regulation 156 includes crustaceans in the definition of fish",
+          "answer_index": 1,
+          "explanation": "Regulation 156 defines fish to include crustaceans and molluscs, so shrimp is best treated as \"fish and fish product\" on the hypersensitivity list. This is a reading of the general definition rather than an express allergen rule, so confirm with your regulatory team."
+        },
+        {
+          "q": "Green garnish turns olive-brown during storage. What is the most likely cause?",
+          "options": [
+            "Breakdown of chlorophyll from heat, acid or long warm storage",
+            "Too little salt",
+            "Too much MSG",
+            "The pieces are too small"
+          ],
+          "answer": "Breakdown of chlorophyll from heat, acid or long warm storage",
+          "answer_index": 0,
+          "explanation": "Chlorophyll degrades to olive-coloured compounds with heat, acid and time. Use fresher stock, cool dark storage and barrier packaging."
+        },
+        {
+          "q": "Which safety point matters most for onion and garlic powders used in a snack dusting that is not cooked after seasoning?",
+          "options": [
+            "Colour value only",
+            "Particle size only",
+            "Microbial specification, including pathogens and spore-formers",
+            "Bulk density only"
+          ],
+          "answer": "Microbial specification, including pathogens and spore-formers",
+          "answer_index": 2,
+          "explanation": "Unblanched onion and garlic powders can carry high counts, *Salmonella* and *B. cereus*. Because the snack is not cooked afterwards, choose low-count grades and specify pathogens."
+        }
+      ],
+      "references": [
+        {
+          "n": 1,
+          "text": "Malaysia. Food Regulations 1985 [P.U.(A) 437/85], as amended: Regulations 11, 19(5), 20(5)–(6), 38, 39, 41(3), 156, 209–215, 286, 297–299 and 395 (including 395(3A)); Sixth Schedule (sulphur dioxide; last amended by P.U.(A) 318/12), Fourteenth, Fifteenth and Sixteenth Schedules; 2017 consolidation, https://faolex.fao.org/docs/pdf/mal27305.pdf; Food (Amendment) (No. 4) Regulations 2020, P.U.(A) 209/2020. Regulations read from the WTO-hosted consolidation to January 2014 (https://www.importlicensing.wto.org/sites/default/files/members/91/Regulation%20No.437%20-%20Food%201985_01.01.2014.pdf); schedules from a consolidated 2020 text (unofficial mirror: https://www.doa.go.th/psco/wp-content/uploads/2022/06/SCHEDULE-2020.pdf). Confirm against the official Ministry of Health (FSQD) text."
+        },
+        {
+          "n": 2,
+          "text": "Wang B., Jia Y., Li Y., Wang Z., Wen L., He Y., Xu X. (2023) Dehydration–rehydration vegetables: evaluation and future challenges. *Food Chemistry: X* 20: 100935, doi:10.1016/j.fochx.2023.100935 (table of rehydration ratios including blanched, hot-air-dried cabbage at about 7.1, citing Tao Y. et al. (2019) *Ultrasonics Sonochemistry* 53: 192–201)."
+        },
+        {
+          "n": 3,
+          "text": "Dehydrated vegetable patents: US 3,950,560 (Rahman & Schafer, US Army, 1976; compacted dehydrated vegetables; rehydration ratios spinach 6:1, diced carrots 4.2:1, corn 2.7:1; water blanching about 5 min at about 96 °C; about 5% moisture); US 4,889,734 (Shatila, Basic American Foods, 1989; quick-reconstituting foodstuffs; about 6% moisture; rehydration ratio 6.5 for potato dice after 8 minutes); US 4,683,141 (Lewis & Lewis, Byron Agricultural Co., 1987; intermediate-moisture vegetables for garnish; solute infusion; steam blanching 2.5 min for green beans and 7 min for carrots; cabinet drying at 70 °C); US 4,447,460 (Lewis & Lewis, 1984; processed vegetables; intermediate moisture; salt, sulphite and dextrose infusion in the green-bean example); US 3,973,047 (Linaberry & Frane, General Foods, 1976; conventional dehydration steps; humid-air pasteurisation to reduce microbial load; moisture below about 8%)."
+        },
+        {
+          "n": 4,
+          "text": "Onion and garlic microbiology: US FDA (2017) Risk Profile: Pathogens and Filth in Spices (including the 2013 draft), https://www.fda.gov/media/108126/download (*Salmonella* in garlic; *Bacillus* spp. including *B. cereus* in garlic and onion; *Salmonella* in 3 of 615 retail samples of ground dehydrated garlic); American Spice Trade Association, A Review of Garlic and Onion Powder Food Safety Risks, Microbial Detection, and Inactivation Methods (members' document); Savitha et al. (2024) Inactivation kinetics of *Bacillus cereus* and *Aspergillus niger* spores in dehydrated onion shreds after pulsed light and infrared treatments. *Food Production, Processing and Nutrition* 6: 70, doi:10.1186/s43014-024-00242-8 (spore-formers in dehydrated onion; loss of thiosulphinates on drying)."
+        },
+        {
+          "n": 5,
+          "text": "Codex Alimentarius Commission: CXC 42-1995 (revised 2014) Code of Hygienic Practice for Spices and Dried Aromatic Plants, https://www.fao.org/input/download/standards/27/CXP_042e_2014.pdf; CXC 75-2015 Code of Hygienic Practice for Low-Moisture Foods; CXS 39-1981 Standard for Dried Edible Fungi; CXS 347-2019 Standard for Dried or Dehydrated Garlic (adopted at CAC42 after CCSCH4, 2019; values checked against the proposed second draft text); CXS 1-1985 General Standard for the Labelling of Prepackaged Foods (sulphite at 10 mg/kg or more listed among ingredients known to cause hypersensitivity)."
+        },
+        {
+          "n": 6,
+          "text": "Fried garnishes and rancidity (findings as summarised in secondary sources; originals not re-read for this module): Rho K.L., Seib P.A., Chung O.K., et al. (1986) Retardation of rancidity in deep-fried instant noodles (ramyon). *Journal of the American Oil Chemists' Society* 63: 251–256; \"Storage stability of deep-fried shallot flavoring\" (peroxide and thiobarbituric acid values increased during storage); Atlantis Press conference paper on Dairi fried shallot (salt-solution soaking before frying; packaging)."
+        },
+        {
+          "n": 7,
+          "text": "Halal: Department of Standards Malaysia, MS 1500:2019; JAKIM, Manual Procedure for Malaysia Halal Certification (Domestic) 2020."
+        },
+        {
+          "n": 8,
+          "text": "JECFA. Sulphur dioxide and sulphites: group ADI 0–0.7 mg/kg bw expressed as sulphur dioxide (latest evaluation 1998), WHO JECFA database, https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/985."
+        }
+      ]
+    }
+  ]
+}

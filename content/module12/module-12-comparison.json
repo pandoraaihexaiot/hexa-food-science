@@ -1,0 +1,345 @@
+{
+  "modules": [
+    {
+      "id": "comparison",
+      "number": 12,
+      "title": "Module 12: Comparison and Selection",
+      "version": "2026-12-01",
+      "intro_markdown": "**Scope:** this module brings Modules 1–11 together. It compares each ingredient category with the traditional starting point, **ground spices and herbs**, and gives a method for choosing between them for:\n\n- dusting seasonings;\n- instant noodle seasonings (powder, oil and paste sachets);\n- instant sauces (dry mix, liquid and paste).\n\nIt adds no new ingredient categories. Details, sources and calculations for each category are in its own module; this module points to them.\n\n**What you will be able to do after this module:**\n\n- Explain what ground spice does well and badly, and what each alternative changes.\n- Convert a ground-spice formula into an oleoresin, extract or flavouring formula using equivalence, pungency or colour.\n- Choose the best form for each sachet or product format.\n- Compare options on cost-in-use, consistency, safety, labelling and halal risk, using a scoring matrix.\n- Diagnose the problems that commonly follow a switch away from ground spice.\n\n**Before you start:** Modules 0–11. **Verify in trial** marks figures you must confirm by testing or with the supplier. **Verify** marks regulatory points to confirm with your regulatory team.",
+      "sections": [
+        {
+          "key": "A",
+          "heading": "The baseline: ground spices and herbs",
+          "markdown": "#### A1. What ground spice is\n\n- **Legal meaning in Malaysia.** \"Spice\" covers aromatic plant parts: leaves, flowers, buds, fruits, seeds, barks or rhizomes. Bulbs are not included, so onion and garlic powders are treated as dried vegetables (Module 7) [1].\n- **Product standards.** Individual spices have their own standards. For example, chilli powder may contain not more than 12% water (Regulation 298) [1].\n- **Additives.** Ground spice may contain a permitted anticaking agent (Regulation 286(2)). The spice standards reviewed allow no added colour (Module 9) [1].\n- **Contaminant limits** (Module 7, H1) [1]:\n  - metals for \"spice other than curry powder\": arsenic 5, lead 2, mercury 0.05, cadmium 1 and antimony 1 mg/kg;\n  - total aflatoxins: 5 µg/kg under the \"others\" entry;\n  - pesticide residues: the Sixteenth Schedule limit; if none, the Codex limit; if neither, 0.01 mg/kg.\n\n#### A2. Strengths and weaknesses of ground spice\n\n| Strengths | Weaknesses |\n|---|---|\n| Whole flavour: aroma, heat, colour, bitterness and body together | Strength varies with origin, crop, season and storage |\n| Visible specks that consumers read as \"real spice\" | Volatile oil is lost after grinding and during storage |\n| Simple label: the spice is named in the ingredient list | High microbial load unless treated; *Salmonella* and *Bacillus cereus* have been found in spices [2] |\n| Familiar, simple to handle in a dry blend | Insoluble: sediment in broths and sauces |\n| Adds texture and some thickening in pastes and sauces | Raw, \"green\" taste if not cooked, for example in cup noodles made with hot water only |\n| Usually the lowest cost per kilogram | Risk of foreign matter, adulteration (for example illegal dyes in chilli; Module 9) and mycotoxins |\n| | Active lipase and other enzymes in some raw spices can cause soapy off-flavours with fats (Module 11) |\n| | Dust; chilli dust is an irritant |\n\n#### A3. The alternatives\n\n| Alternative | What it is | What it keeps from the spice | Module |\n|---|---|---|---|\n| **Essential oil** | Volatile aroma, separated by steam distillation | Aroma only; no heat, colour or body | 3 |\n| **Oleoresin** | Solvent extract: volatile oil plus pungent compounds, pigments and fixed oil | Aroma, heat and colour, concentrated and standardised | 2 |\n| **CO₂ extract** | Extract made with supercritical carbon dioxide | Similar to an oleoresin; depends on the conditions; no solvent residue | 3 |\n| **Plated or encapsulated oleoresin powder** | Oleoresin on a carrier such as salt, dextrose or maltodextrin, or spray-dried in a shell | Same as the oleoresin, in a form that mixes into dry blends | 1, 2, 8 |\n| **Flavouring** | Built from flavouring substances, natural flavouring complexes or reaction flavours | A designed profile, often aroma-led; can add notes the spice lacks | 1, 4 |\n| **Smoke flavouring** | Condensed, purified wood smoke | Smoky notes without smoking the product | 5 |\n| **Savoury extract powders and bases** | Soy sauce, fish, chicken, mushroom and yeast extracts | Not spices: they add savoury taste and depth that spices cannot | 3, 4 |\n| **Dehydrated vegetables** | Dried onion, garlic, chilli flakes, herbs and garnish | Real pieces, appearance and texture | 7 |\n| **Colours** | Turmeric, carotenoids, caramel, synthetic dyes and lakes | Colour only, at a controlled strength | 9 |\n| **Fat-based carriers** | Seasoning oils and fat powders | Carry fat-soluble flavour and colour; add richness | 11 |\n\n#### A4. The comparison criteria used in this module\n\n| Criterion | Question to ask |\n|---|---|\n| **Job** | Does it deliver the aroma, heat, colour, taste, body or appearance needed? |\n| **Phase fit** | Does it work in the phase it must go into: dry powder, oil or water? |\n| **Consistency** | Is the strength standardised, or does it vary from lot to lot? |\n| **Safety** | What are the microbial, contaminant and process risks? |\n| **Stability** | How does it hold up to heat, light, oxygen and moisture over the shelf life? |\n| **Cost-in-use** | What does it cost per kilogram of finished product at the dose needed (F2)? |\n| **Label and claims** | How must it be declared, and does it support the claims wanted? |\n| **Halal and allergens** | What are the risk points in its source and processing? |\n| **Handling** | Is it easy and safe to store, weigh and mix? |\n| **Supply** | Is it available from more than one approved source? |"
+        },
+        {
+          "key": "B",
+          "heading": "How each form is made, side by side",
+          "markdown": "| Form | Main process | What is kept | What is lost or changed | Process risks to check |\n|---|---|---|---|---|\n| **Ground spice** | Clean, dry, grind; often treated to reduce microbes | Everything in the plant part | Volatile oil lost by grinding heat and storage | Microbes, foreign matter, adulteration, mycotoxins |\n| **Treated ground spice** | Ground spice given a validated treatment (commonly steam) to reduce microbes [2, 3] | Most of the flavour | Some volatile loss; possible colour change | Ask for the treatment method and its validation |\n| **Essential oil** | Steam distillation | Volatile aroma compounds | Heat, colour, body | Oxidation; adulteration with cheaper oils |\n| **Oleoresin** | Solvent extraction, then solvent removal | Volatile and non-volatile flavour, heat and colour | Some top notes lost during solvent removal; fibre removed | Residual solvent; solvent halal status |\n| **CO₂ extract** | Extraction with supercritical CO₂ | Depends on pressure and temperature | Depends on conditions | Co-solvent (for example ethanol) if used |\n| **Oleoresin powder** | Plating on a carrier, or spray drying in a shell | As the oleoresin | Plated forms give little protection; spray-dried forms lose some top notes during drying | Carrier halal and allergen status |\n| **Flavouring** | Blending of flavouring substances, extracts and solvents; reaction flavours are made by heating precursors | The profile the flavourist designs | Not a spice; the label changes | Solvents, carriers, alcohol, animal-derived components |\n\nThe main lesson: **every processing step trades something away.**\n\n- Ground spice is the most complete, but the least consistent and the least safe as supplied.\n- Each further step gives more control, but loses part of the profile or changes the label."
+        },
+        {
+          "key": "C",
+          "heading": "Specs and QC, side by side",
+          "markdown": "| Parameter | Ground spice | Oleoresin, extract or essential oil | Flavouring | Plated or encapsulated powder |\n|---|---|---|---|---|\n| **Strength** | Volatile oil (mL/100 g); actives such as piperine, capsaicinoids or curcuminoids; colour value | The same actives, standardised to a stated value (Module 2) | Sensory against a retained reference | Active or oleoresin content (%) |\n| **Microbiology** | Critical: total count, yeasts and moulds, *Salmonella*, *B. cereus*, coliforms | Usually low as supplied (Module 2) | Usually low | Depends on the carrier and process |\n| **Contaminants** | Metals, aflatoxins, pesticide residues, illegal dyes in chilli | Residual solvents; contaminants carried from the spice; ask for data | Composition declarations | As for the oleoresin and carrier |\n| **Physical** | Particle size, moisture, ash and acid-insoluble ash, extraneous matter | Specific gravity, refractive index, viscosity, separation | Specific gravity, refractive index, flash point (liquids) | Particle size, moisture, flow |\n| **Identity and authenticity** | Microscopy, colour, odour | GC profile for essential oils (Module 3) | Supplier declaration | Supplier declaration |\n\n**Practical consequence:**\n\n- **Ground spice:** the quality-control effort goes into **safety and variability**. Test every lot, require a treatment certificate, and blend lots where needed.\n- **Extracts:** the effort goes into **identity, standardisation and handling**."
+        },
+        {
+          "key": "D",
+          "heading": "Storage and handling, side by side",
+          "markdown": "| Form | Main storage risk | Handling notes |\n|---|---|---|\n| **Ground spice** | Loss of volatile oil; moisture pickup and caking; insects; colour fade (chilli, paprika, turmeric) | Cool, dry, sealed; first-in, first-out; control dust (chilli dust is an irritant); clean between products to avoid cross-contact |\n| **Oleoresin** | Separation into layers; viscosity changes; colour fade from light and oxygen | Warm gently and mix the whole container before use; capsicum oleoresin needs PPE and an oil-then-detergent clean-up (Module 2) |\n| **Essential oil** | Oxidation; evaporation; some are flammable | Full, closed, light-proof containers; cool storage (Module 3) |\n| **Liquid flavouring** | Evaporation; ethanol-based flavours are flammable | Closed containers; fire precautions (Module 1) |\n| **Plated or encapsulated powder** | Moisture and heat; plated forms oxidise | Cool, dry, sealed; check flow before use |\n| **Extract powders** | Strongly hygroscopic (soy sauce and many savoury powders) | Low-humidity handling; reseal at once (Module 3) |"
+        },
+        {
+          "key": "E",
+          "heading": "Application by product format",
+          "markdown": "#### E1. Which form works best where\n\n| Format | Ground spice | Oleoresin or extract | Flavouring | Usual best practice |\n|---|---|---|---|---|\n| **Dusting seasoning (snacks)** | Good specks and appearance; adhesion depends on particle size (Module 8); microbial load matters because snacks are ready to eat | Must be plated or encapsulated to mix into the powder; gives consistent strength | Adds top notes and character | Treated ground spice for appearance, plus an oleoresin powder for standard strength |\n| **Noodle powder sachet** | Specks and sediment in the broth; may taste raw after only a few minutes in hot water | Water-dispersible forms disperse in the broth | Dissolves or disperses easily | Extracts and flavourings for strength; a little ground or toasted spice for visible specks |\n| **Noodle oil sachet** | Sinks as sediment unless fried in the oil and filtered | Oleoresins and oil-soluble extracts dissolve in oil: ideal | Oil-soluble flavours dissolve | Infused oil (spices or aromatics fried in oil) or oleoresin in oil (Module 11). If fried pieces stay in the oil, botulism control must be validated (Module 11, B2) |\n| **Paste sachet, sambal, curry paste** | Traditional: ground or fresh spices fried in oil until it separates (*pecah minyak*) | Standardises heat and colour | Tops up aroma lost in cooking | Ground spices for body and authenticity, adjusted with oleoresins |\n| **Dry sauce mix** | Specks; hydrates slowly; can taste raw if the sauce is not simmered | Plated or encapsulated for even strength | Easy aroma boost | Depends on preparation: if the sauce is simmered, ground spice works well |\n| **Liquid or emulsified sauce** | Microbial load adds to the heat-process challenge; sediment | Oleoresins need an emulsifier or carrier to disperse in water (Module 10) | Water-soluble or emulsion forms | Extracts for clean appearance; ground spice where specks are wanted |\n\n#### E2. The hybrid approach\n\nMost commercial seasonings combine forms, so that each does the job it is best at:\n\n1. **Ground or cracked spice** for appearance (specks) and a \"real spice\" impression.\n2. **Oleoresin or extract** to set the strength (heat, colour, aroma) to a standard value and absorb lot-to-lot variation in the spice.\n3. **Flavouring** for top notes, character and the aroma lost in processing.\n4. **Savoury bases** (Modules 3 and 4) for taste depth, which spices alone cannot give.\n\n#### E3. Converting a ground-spice dose\n\nThere are three ways to convert, depending on which attribute matters most (Module 2):\n\n> By supplier equivalence: oleoresin dose (%) = ground spice dose (%) ÷ equivalence (kg spice replaced per kg oleoresin)\n\n> By pungency: oleoresin dose (%) = spice dose (%) × spice SHU ÷ oleoresin SHU\n\n> By colour: oleoresin dose (%) = spice dose (%) × spice colour value ÷ oleoresin colour value\n\n**Published equivalences (examples; depend on grade and on the spice used for comparison):**\n\n| Oleoresin | Stated equivalence | Source |\n|---|---|---|\n| Black pepper, decolorised, 40% piperine and 20 mL volatile oil per 100 g | 1 kg replaces 25–30 kg of good-quality ground pepper | Supplier data sheet [4] |\n| Black pepper (general) | 1 kg replaces about 10–20 kg of dried pepper | Technical textbook [5] |\n| Capsicum, 200,000 SHU | 1 kg replaces 10 kg of good-quality red pepper | JECFA technical assessment [6] |\n| Paprika extract | 1 kg replaces 12–15 kg of paprika powder for colour | JECFA technical assessment [6] |\n\n**Points to remember when converting:**\n\n- Each equivalence matches only one attribute. Matching heat does not match aroma or colour, so check them separately.\n- The conversion is only a starting point. Always confirm it with a dose ladder in the finished, prepared product. **Verify in trial.**"
+        },
+        {
+          "key": "F",
+          "heading": "Choosing + decision table",
+          "markdown": "#### F1. A selection method\n\n1. **Define the job.** Write down what the ingredient must deliver: aroma, heat, colour, taste, body, appearance, or several of these.\n2. **Fix the phase and process.** Dry powder, oil or water? Fried, baked, retorted, hot-filled, or simply mixed with hot water by the consumer?\n3. **Set the constraints:**\n   - shelf life and storage;\n   - micro limits (ready-to-eat?);\n   - label and claims;\n   - halal;\n   - allergens;\n   - cost target.\n4. **Shortlist two or three forms** using E1 and the decision table below.\n5. **Calculate the starting doses** (E3) and the **cost-in-use** (F2).\n6. **Score the options** with a weighted matrix (I3).\n7. **Trial:** dose ladder, sensory testing, and shelf-life testing in the real pack (Module 0).\n8. **Approve the supplier and specification** (Module 0, H). Then plan a second source.\n\n#### F2. Cost-in-use\n\nPrice per kilogram misleads, because doses differ by 10 to 100 times. Compare instead:\n\n> Cost-in-use (per kg of finished product) = dose (as a fraction) × price per kg of the ingredient\n\nAdd the hidden costs too:\n\n- microbial testing or treatment;\n- carriers and plating;\n- extra handling, such as warming or PPE;\n- losses;\n- the cost of a quality failure.\n\n#### Decision table\n\n| Situation | Choose | Why | Watch out |\n|---|---|---|---|\n| Visible black specks wanted on chips | Cracked or coarse ground pepper (treated) | Appearance consumers expect | Microbial load; strength varies |\n| Heat must be identical batch to batch | Capsicum oleoresin standardised by SHU, plated or encapsulated | Consistent pungency | Irritant handling; SHU method differences (Module 2) |\n| Clear noodle broth without sediment | Extracts, water-dispersible oleoresins or flavourings | No insoluble particles | Volatile loss; label changes |\n| Flavour or colour in an oil sachet | Oleoresin or oil-soluble extract in the oil, or an infused oil | Dissolves fully in oil | Oxidation; antioxidant rules (Module 11) |\n| Ready-to-eat dusted snack with tight micro limits | Treated spice, or extracts | Lower microbial risk; no pathogens allowed in ready-to-eat food [1] | Ask for the treatment validation |\n| \"Real spice\" label wanted | Ground spice, named in the ingredient list | Spice is declared by name | An oleoresin used for flavour is likely declared as \"flavouring\" (H) |\n| Low cost, strong aroma | Essential oil or flavouring | Very low dose | Aroma only; no heat, colour or body |\n| Yellow curry colour | Turmeric powder, or a water-dispersible curcumin or turmeric oleoresin | Colour plus flavour (powder) or strong colour (extract) | Light fade; carriers in dispersible forms (Module 9) |\n| Garlic or onion note | Dehydrated powder for body; garlic or onion oil or flavouring for punch | Each gives a different part of the profile | Sulphite status of dried pieces (Module 7) |\n| Long shelf life in a humid market | Encapsulated forms | Protection against moisture and oxidation | Cost; some top notes lost |\n| Savoury depth | Yeast extract, MSG and nucleotides, savoury extract powders | Spices cannot supply umami | Flavour enhancer rules; allergens (Modules 3 and 4) |"
+        },
+        {
+          "key": "G",
+          "heading": "Troubleshooting after a switch from ground spice",
+          "markdown": "#### Troubleshooting\n\n| Symptom | Likely cause | Fix |\n|---|---|---|\n| Flavour tastes thin or flat after switching to an oleoresin | Body, fibre and roasted notes missing; equivalence matched only one attribute | Keep part of the ground spice; add top notes with a flavouring; repeat the dose ladder |\n| Too hot after switching | Conversion based on aroma or a supplier equivalence, not on pungency | Recalculate by SHU (E3) and ladder down |\n| Not enough colour after switching to capsicum oleoresin | Many capsicum oleoresins are chosen for heat, not colour | Add a permitted colour, or keep some chilli powder (Module 9) |\n| Hot spots or streaks in the seasoning | Viscous oleoresin not dispersed | Plate it on a carrier first, or use an encapsulated powder; premix (Module 8) |\n| Consumers say \"the pepper is gone\" | Visible specks lost | Add a small amount of cracked pepper back for appearance |\n| Colour fades faster than before | Paprika or turmeric extract spread over a large surface, exposed to light and oxygen | Encapsulated forms; opaque packs; antioxidant in the oil where permitted (Module 11) |\n| Microbial failure in a ready-to-eat snack | Untreated ground spice | Treated spice with a validated process; or extracts |\n| Sediment in broth or sauce | Insoluble ground spice | Finer grind, an extract, or accept and describe as \"with spices\" |\n| Raw, green spice taste in a cup noodle | Spice not cooked during a short hot-water preparation | Toasted or roasted spice, fried spice oil, or oleoresin |\n| Large batch-to-batch variation | Natural variation in spice lots | Standardise with oleoresin; blend lots; tighten the specification |\n| Suspiciously bright red chilli powder | Possible adulteration with illegal dyes | Supplier approval and testing for illegal dyes (Module 9) |\n| Seasoning cakes after adding plated oleoresin | Hygroscopic carrier such as dextrose | Change carrier or level; check plating capacity (Module 8) |"
+        },
+        {
+          "key": "H",
+          "heading": "Regulatory, labelling and halal comparison",
+          "markdown": "#### H1. How each form is treated under Malaysian rules\n\n| Form | How it is declared | Key rules | Module |\n|---|---|---|---|\n| **Ground spice** | By its name, for example \"black pepper\" | Spice standards (Regulations 286–333A); contaminant limits (A1); no added colour; anticaking agent only as Regulation 286(2) allows [1] | 7, 9 |\n| **Dehydrated onion and garlic** | By name | Dried vegetable standard (not more than 8% water); sulphite rules if sulphited [1] | 7 |\n| **Oleoresin, essential oil or CO₂ extract used for flavour** | As a flavouring, by functional class only (P.U.(A) 209/2020) | Flavouring rules (Regulation 22); permitted solvents; contaminant limits for flavouring substances [1]. **Verify** with your regulatory team whether a spice extract may also be named. | 1, 2, 3 |\n| **Oleoresin or extract used for colour** | \"colour\" with name or INS number | Colour rules (Regulation 21): turmeric is permitted; paprika is not named [1] | 2, 9 |\n| **Flavouring (including reaction and smoke flavourings)** | \"flavouring\" | Regulation 22; a smoke-flavoured product must not be called \"smoked\" (Module 5) [1] | 1, 4, 5 |\n| **Savoury bases and extract powders** | By name, with allergens (soy, wheat, fish) | Product standards for soy sauce, fish sauce and others; 3-MCPD where acid-HVP is used [1] | 3, 4 |\n| **Flavour enhancers** (MSG, nucleotides, yeast extract) | \"flavour enhancer\" with name or INS number | Only where a standard or Regulation 395 permits; rules on \"no added MSG\" claims [1] | 4 |\n\n**Labelling consequence of switching:**\n\n- Replacing a ground spice with an extract used for flavour usually changes the ingredient list from the spice's name to \"flavouring\".\n- If the product name, pack artwork or claims mention the spice, check that the label still describes the product accurately.\n\n**Verify.**\n\n#### H2. Halal risk by form\n\n| Relative risk | Forms | Main risk points |\n|---|---|---|\n| **Lower** | Plain ground spice; dehydrated vegetables; steam-distilled essential oils | Shared lines; anticaking agents (stearates may be animal-derived); processing aids |\n| **Medium** | Oleoresins and CO₂ extracts with co-solvents; plated and encapsulated powders | Extraction solvents (ethanol); diluent oils; emulsifiers; carriers; gelatin in some beadlets |\n| **Higher** | Flavourings; reaction flavours; cheese, dairy and animal-fat powders | Alcohol in flavourings (the 0.5% fatwa threshold, not from liquor-making); animal-derived components and precursors; rennet; slaughter status |\n\nFor every form, rely on a valid halal certificate from JAKIM or a JAKIM-recognised body, covering the exact product and site (MS 1500:2019; JAKIM manual) [7].\n\n#### H3. Codex references\n\n- **Hygiene:** Codex CXC 42-1995 (revised 2014), the Code of Hygienic Practice for Spices and Dried Aromatic Plants, covers hygiene from growing to packing, including microbial reduction treatments [3].\n- **Flavourings:** see Module 1, H (Codex CXG 66-2008)."
+        },
+        {
+          "key": "I",
+          "heading": "Worked examples",
+          "markdown": "#### I1. Converting a black pepper chip seasoning\n\n**Situation:**\n\n- The seasoning contains 4.0% ground black pepper and is applied at 6% of the finished chip.\n- The team wants consistent strength and a lower microbial load, while keeping visible specks.\n- All figures are illustrative.\n\n**Plan:** keep 1.0% cracked, treated pepper for specks, and replace the other 3.0% with a black pepper oleoresin (40% piperine, 20 mL volatile oil per 100 g).\n\n| Step | Calculation | Result |\n|---|---|---|\n| 1. Starting dose by equivalence (1 kg replaces 25–30 kg [4]) | 3.0 ÷ 30 to 3.0 ÷ 25 | **0.10–0.12%** oleoresin |\n| 2. Carrier if plated on fine salt at about 5% load (Module 8) | 0.12 ÷ 0.05 | **2.4%** of the seasoning as salt carrier; the formula must already contain at least this much salt |\n| 3. Pepper equivalent on the chip (unchanged by design) | 4.0% × 0.06 | **0.24%** |\n| 4. Oleoresin on the chip at the top dose | 0.12% × 0.06 | **0.0072%** |\n| 5. Dose ladder | — | 0.08, 0.10, 0.12 and 0.14% oleoresin |\n\n**Checks:**\n\n1. **Bite and aroma:** taste for bite (piperine) and aroma separately. Equivalence may match one but not the other.\n2. **Colour:** a decolorised oleoresin adds no dark colour; the cracked pepper gives the specks.\n3. **Micro:** three-quarters of the pepper strength now comes from the oleoresin, so the microbial contribution falls. Test the finished seasoning.\n4. **Label:** \"black pepper\" remains for the cracked pepper; the oleoresin is likely declared as \"flavouring\" (H1). **Verify.**\n\n**Verify in trial.**\n\n#### I2. Replacing chilli powder in a noodle oil sachet\n\n**Situation:**\n\n- An oil sachet contains 2.0% chilli powder fried in palm olein.\n- The chilli lot certificate states 20,000 SHU (illustrative).\n- The team wants less sediment and steadier heat.\n- The proposed replacement is a capsicum oleoresin at 200,000 SHU.\n\n**Calculation by pungency (E3):**\n\n> 2.0 × 20,000 ÷ 200,000 = **0.20%** capsicum oleoresin\n\n**Cross-check by published equivalence:**\n\n- 1 kg of 200,000 SHU oleoresin replaces 10 kg of good-quality red pepper [6].\n- 2.0 ÷ 10 = 0.20%, so the two methods agree.\n\n**What else changes:**\n\n1. **Colour.** Chilli powder gave red colour; the oleoresin is chosen for heat. To keep some colour and specks:\n   - keep 0.5% chilli flakes;\n   - the oleoresin then covers the remaining 1.5% of chilli powder: 1.5 × 20,000 ÷ 200,000 = **0.15%**;\n   - or use a permitted colour instead (paprika's status as a colour is not confirmed; Module 9).\n2. **Method differences.** SHU values depend on the analytical method. Compare the oleoresin and chilli figures measured the same way (Module 2).\n3. **Handling.** Capsicum oleoresin is a strong irritant. Dissolve it in warm oil with PPE and ventilation.\n4. **Oil quality.** The oil's antioxidant limits still apply (Module 11).\n\n**Verify in trial.**\n\n#### I3. Choosing a garlic source with a scoring matrix\n\n**Situation:** a chicken noodle seasoning needs a garlic note. There are three options (doses and prices are illustrative):\n\n- **A:** dehydrated garlic powder at 1.0% in the powder sachet.\n- **B:** garlic oil at 0.02% of the oil sachet.\n- **C:** garlic flavouring at 0.05% in the powder sachet.\n\n**Step 1: cost-in-use** (prices as an index, with garlic powder = 1.0 per kg):\n\n| Option | Dose | Price index per kg | Cost-in-use index (dose × price) | Relative to A |\n|---|---|---|---|---|\n| A | 1.0% | 1 | 0.010 | 1.00 |\n| B | 0.02% | 40 | 0.008 | 0.80 |\n| C | 0.05% | 15 | 0.0075 | 0.75 |\n\n**Step 2: weighted scores** (1 = poor, 5 = excellent; weights add up to 100):\n\n| Criterion | Weight | A score | B score | C score |\n|---|---|---|---|---|\n| Taste authenticity | 30 | 4 | 4 | 3 |\n| Consistency | 15 | 3 | 4 | 5 |\n| Microbial safety | 15 | 2 | 5 | 5 |\n| Cost-in-use | 15 | 3 | 4 | 4 |\n| Label and claims | 15 | 5 | 3 | 3 |\n| Halal and supply security | 10 | 4 | 3 | 3 |\n| **Weighted total ÷ 100** | | **3.55** | **3.90** | **3.75** |\n\n**Calculations:**\n\n- A = (30 × 4 + 15 × 3 + 15 × 2 + 15 × 3 + 15 × 5 + 10 × 4) ÷ 100 = 355 ÷ 100 = 3.55\n- B = (120 + 60 + 75 + 60 + 45 + 30) ÷ 100 = 3.90\n- C = (90 + 75 + 75 + 60 + 45 + 30) ÷ 100 = 3.75\n\n**Reading the result:**\n\n1. **The scores are close.** A small change in weights or scores could change the order, so test how sensitive the result is before deciding.\n2. **The best answer may be a hybrid:**\n   - garlic powder in the powder sachet for body and a \"garlic\" label;\n   - garlic oil in the oil sachet for aroma on opening.\n3. **The matrix makes the reasoning visible.** It does not replace trials: sensory and shelf-life testing decide. **Verify in trial.**"
+        },
+        {
+          "key": "J",
+          "heading": "Key takeaways and quiz",
+          "markdown": "#### Key takeaways\n\n1. Ground spice is the most complete form but the least consistent and, untreated, the least safe. Use it as the baseline for every comparison.\n2. Every processed form trades something. Essential oils give aroma only. Oleoresins give standardised aroma, heat and colour but no specks or body. Flavourings give a designed profile and change the label.\n3. Match the form to the phase: oleoresins and oil-soluble extracts in oil sachets, dispersible forms in broths, and plated or encapsulated forms in dry blends.\n4. Combine forms: ground spice for appearance, oleoresin for strength, flavouring for top notes, and savoury bases for depth.\n5. Convert doses by the attribute that matters (equivalence, pungency or colour), and always confirm with a dose ladder in the prepared product.\n6. Compare cost-in-use, not price per kilogram, and include hidden costs such as testing, carriers and handling.\n7. Ready-to-eat snacks need low microbial loads: use treated spice with a validated process, or extracts.\n8. Labelling changes with the form. A spice is declared by name, a flavour extract usually as \"flavouring\", a colour as \"colour\" with its name or INS number, and a flavour enhancer by class and name.\n9. Halal risk rises with processing. Flavourings, reaction flavours, dairy powders and animal-derived ingredients need the closest checks.\n10. A weighted scoring matrix makes a choice transparent; sensory and shelf-life trials make the final decision."
+        }
+      ],
+      "decision_table": [
+        {
+          "situation": "Visible black specks wanted on chips",
+          "choose": "Cracked or coarse ground pepper (treated)",
+          "why": "Appearance consumers expect",
+          "watch_out": "Microbial load; strength varies"
+        },
+        {
+          "situation": "Heat must be identical batch to batch",
+          "choose": "Capsicum oleoresin standardised by SHU, plated or encapsulated",
+          "why": "Consistent pungency",
+          "watch_out": "Irritant handling; SHU method differences (Module 2)"
+        },
+        {
+          "situation": "Clear noodle broth without sediment",
+          "choose": "Extracts, water-dispersible oleoresins or flavourings",
+          "why": "No insoluble particles",
+          "watch_out": "Volatile loss; label changes"
+        },
+        {
+          "situation": "Flavour or colour in an oil sachet",
+          "choose": "Oleoresin or oil-soluble extract in the oil, or an infused oil",
+          "why": "Dissolves fully in oil",
+          "watch_out": "Oxidation; antioxidant rules (Module 11)"
+        },
+        {
+          "situation": "Ready-to-eat dusted snack with tight micro limits",
+          "choose": "Treated spice, or extracts",
+          "why": "Lower microbial risk; no pathogens allowed in ready-to-eat food [1]",
+          "watch_out": "Ask for the treatment validation"
+        },
+        {
+          "situation": "\"Real spice\" label wanted",
+          "choose": "Ground spice, named in the ingredient list",
+          "why": "Spice is declared by name",
+          "watch_out": "An oleoresin used for flavour is likely declared as \"flavouring\" (H)"
+        },
+        {
+          "situation": "Low cost, strong aroma",
+          "choose": "Essential oil or flavouring",
+          "why": "Very low dose",
+          "watch_out": "Aroma only; no heat, colour or body"
+        },
+        {
+          "situation": "Yellow curry colour",
+          "choose": "Turmeric powder, or a water-dispersible curcumin or turmeric oleoresin",
+          "why": "Colour plus flavour (powder) or strong colour (extract)",
+          "watch_out": "Light fade; carriers in dispersible forms (Module 9)"
+        },
+        {
+          "situation": "Garlic or onion note",
+          "choose": "Dehydrated powder for body; garlic or onion oil or flavouring for punch",
+          "why": "Each gives a different part of the profile",
+          "watch_out": "Sulphite status of dried pieces (Module 7)"
+        },
+        {
+          "situation": "Long shelf life in a humid market",
+          "choose": "Encapsulated forms",
+          "why": "Protection against moisture and oxidation",
+          "watch_out": "Cost; some top notes lost"
+        },
+        {
+          "situation": "Savoury depth",
+          "choose": "Yeast extract, MSG and nucleotides, savoury extract powders",
+          "why": "Spices cannot supply umami",
+          "watch_out": "Flavour enhancer rules; allergens (Modules 3 and 4)"
+        }
+      ],
+      "troubleshooting": [
+        {
+          "symptom": "Flavour tastes thin or flat after switching to an oleoresin",
+          "likely_cause": "Body, fibre and roasted notes missing; equivalence matched only one attribute",
+          "fix": "Keep part of the ground spice; add top notes with a flavouring; repeat the dose ladder"
+        },
+        {
+          "symptom": "Too hot after switching",
+          "likely_cause": "Conversion based on aroma or a supplier equivalence, not on pungency",
+          "fix": "Recalculate by SHU (E3) and ladder down"
+        },
+        {
+          "symptom": "Not enough colour after switching to capsicum oleoresin",
+          "likely_cause": "Many capsicum oleoresins are chosen for heat, not colour",
+          "fix": "Add a permitted colour, or keep some chilli powder (Module 9)"
+        },
+        {
+          "symptom": "Hot spots or streaks in the seasoning",
+          "likely_cause": "Viscous oleoresin not dispersed",
+          "fix": "Plate it on a carrier first, or use an encapsulated powder; premix (Module 8)"
+        },
+        {
+          "symptom": "Consumers say \"the pepper is gone\"",
+          "likely_cause": "Visible specks lost",
+          "fix": "Add a small amount of cracked pepper back for appearance"
+        },
+        {
+          "symptom": "Colour fades faster than before",
+          "likely_cause": "Paprika or turmeric extract spread over a large surface, exposed to light and oxygen",
+          "fix": "Encapsulated forms; opaque packs; antioxidant in the oil where permitted (Module 11)"
+        },
+        {
+          "symptom": "Microbial failure in a ready-to-eat snack",
+          "likely_cause": "Untreated ground spice",
+          "fix": "Treated spice with a validated process; or extracts"
+        },
+        {
+          "symptom": "Sediment in broth or sauce",
+          "likely_cause": "Insoluble ground spice",
+          "fix": "Finer grind, an extract, or accept and describe as \"with spices\""
+        },
+        {
+          "symptom": "Raw, green spice taste in a cup noodle",
+          "likely_cause": "Spice not cooked during a short hot-water preparation",
+          "fix": "Toasted or roasted spice, fried spice oil, or oleoresin"
+        },
+        {
+          "symptom": "Large batch-to-batch variation",
+          "likely_cause": "Natural variation in spice lots",
+          "fix": "Standardise with oleoresin; blend lots; tighten the specification"
+        },
+        {
+          "symptom": "Suspiciously bright red chilli powder",
+          "likely_cause": "Possible adulteration with illegal dyes",
+          "fix": "Supplier approval and testing for illegal dyes (Module 9)"
+        },
+        {
+          "symptom": "Seasoning cakes after adding plated oleoresin",
+          "likely_cause": "Hygroscopic carrier such as dextrose",
+          "fix": "Change carrier or level; check plating capacity (Module 8)"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which form keeps only the volatile aroma of a spice?",
+          "options": [
+            "Oleoresin",
+            "Ground spice",
+            "Essential oil",
+            "Plated oleoresin powder"
+          ],
+          "answer": "Essential oil",
+          "answer_index": 2,
+          "explanation": "Steam distillation carries over only the volatile compounds, so heat, colour and body are left behind."
+        },
+        {
+          "q": "A seasoning contains 3.0% ground black pepper. The supplier says 1 kg of oleoresin replaces 30 kg of ground pepper. What is the starting oleoresin dose?",
+          "options": [
+            "0.10%",
+            "0.30%",
+            "0.90%",
+            "3.0%"
+          ],
+          "answer": "0.10%",
+          "answer_index": 0,
+          "explanation": "3.0 ÷ 30 = 0.10%. This is a starting point to confirm with a dose ladder."
+        },
+        {
+          "q": "Chilli powder at 2.0% and 20,000 SHU is replaced by a 200,000 SHU capsicum oleoresin. What dose matches the pungency?",
+          "options": [
+            "2.0%",
+            "1.0%",
+            "0.50%",
+            "0.20%"
+          ],
+          "answer": "0.20%",
+          "answer_index": 3,
+          "explanation": "2.0 × 20,000 ÷ 200,000 = 0.20%, which also agrees with the published 1 kg to 10 kg equivalence."
+        },
+        {
+          "q": "What is the best way to carry chilli flavour in a noodle oil sachet without sediment?",
+          "options": [
+            "Ground chilli powder added to cold oil",
+            "An oleoresin or oil-soluble extract dissolved in the oil",
+            "A water-soluble flavouring",
+            "A synthetic yellow dye"
+          ],
+          "answer": "An oleoresin or oil-soluble extract dissolved in the oil",
+          "answer_index": 1,
+          "explanation": "Oleoresins dissolve in oil, so there are no insoluble particles to settle out."
+        },
+        {
+          "q": "Why should options be compared on cost-in-use rather than price per kilogram?",
+          "options": [
+            "Price per kilogram includes tax",
+            "Cost-in-use ignores the dose",
+            "Doses differ greatly between forms, so price per kilogram is misleading",
+            "Malaysian law requires it"
+          ],
+          "answer": "Doses differ greatly between forms, so price per kilogram is misleading",
+          "answer_index": 2,
+          "explanation": "An extract may cost 40 times more per kilogram but be used at one-fiftieth of the dose. Cost-in-use multiplies dose by price."
+        },
+        {
+          "q": "After switching from ground pepper to oleoresin, consumers say \"the pepper is gone\". What is the most likely cause?",
+          "options": [
+            "The visible specks have been lost",
+            "The oleoresin is too hot",
+            "The salt carrier has dissolved",
+            "The colour is too dark"
+          ],
+          "answer": "The visible specks have been lost",
+          "answer_index": 0,
+          "explanation": "Consumers read black specks as pepper. Adding a little cracked pepper back restores the cue."
+        },
+        {
+          "q": "Compared with oleoresins, what is the main quality-control focus for ground spice?",
+          "options": [
+            "Residual solvent",
+            "Refractive index",
+            "Flash point",
+            "Microbial load and lot-to-lot variability"
+          ],
+          "answer": "Microbial load and lot-to-lot variability",
+          "answer_index": 3,
+          "explanation": "Ground spices can carry high microbial loads and vary in strength; extracts are usually low in microbes and standardised."
+        },
+        {
+          "q": "In Malaysia, how is an oleoresin used for flavour in a seasoning most likely declared in the ingredient list?",
+          "options": [
+            "By the spice's name only",
+            "As \"flavouring\", by functional class",
+            "As \"colour\"",
+            "As \"spice extract\" with an INS number"
+          ],
+          "answer": "As \"flavouring\", by functional class",
+          "answer_index": 1,
+          "explanation": "Flavourings are declared by functional class only since P.U.(A) 209/2020. Confirm the treatment of spice extracts with your regulatory team."
+        },
+        {
+          "q": "A cup noodle seasoning made with ground spices tastes raw and green. What is the best fix?",
+          "options": [
+            "Add more ground spice",
+            "Add water to the seasoning",
+            "Use toasted spice, a fried spice oil or an oleoresin",
+            "Remove the salt"
+          ],
+          "answer": "Use toasted spice, a fried spice oil or an oleoresin",
+          "answer_index": 2,
+          "explanation": "A short hot-water preparation does not cook raw spice. Pre-cooked or extracted forms avoid the raw note."
+        },
+        {
+          "q": "In a weighted scoring matrix, three options score 3.55, 3.75 and 3.90. What is the best next step?",
+          "options": [
+            "Treat the scores as close, check how sensitive they are to the weights, and decide with trials",
+            "Choose the 3.90 option without trials",
+            "Discard the matrix",
+            "Choose the cheapest option"
+          ],
+          "answer": "Treat the scores as close, check how sensitive they are to the weights, and decide with trials",
+          "answer_index": 0,
+          "explanation": "Close scores can swap with small changes in weights. The matrix guides the decision, and trials confirm it."
+        }
+      ],
+      "references": [
+        {
+          "n": 1,
+          "text": "Malaysia. Food Regulations 1985 [P.U.(A) 437/85], as amended: Regulations 11 (including 11(1)(g) and 11(2A) as amended by P.U.(A) 209/2020, in force 22 July 2022), 18A, 21, 22, 38, 39 (including 39(2)), 41(3), 211, 286–333A (including 286(2) and 298) and 395; Fourteenth, Fifteenth and Sixteenth Schedules. Regulations read from the WTO-hosted consolidation to January 2014 (https://www.importlicensing.wto.org/sites/default/files/members/91/Regulation%20No.437%20-%20Food%201985_01.01.2014.pdf) and the 2017 consolidation (https://faolex.fao.org/docs/pdf/mal27305.pdf); schedules from a consolidated 2020 text (unofficial mirror: https://www.doa.go.th/psco/wp-content/uploads/2022/06/SCHEDULE-2020.pdf). Confirm against the official Ministry of Health (FSQD) text."
+        },
+        {
+          "n": 2,
+          "text": "US Food and Drug Administration (2017). Risk Profile: Pathogens and Filth in Spices, https://www.fda.gov/media/108126/download (pathogens including *Salmonella* and *Bacillus cereus* in spices; pathogen reduction treatments)."
+        },
+        {
+          "n": 3,
+          "text": "Codex Alimentarius Commission. CXC 42-1995 (revised 2014) Code of Hygienic Practice for Spices and Dried Aromatic Plants, https://www.fao.org/input/download/standards/27/CXP_042e_2014.pdf."
+        },
+        {
+          "n": 4,
+          "text": "Supplier technical data sheet, as checked for Module 2: Akay oleoresin black pepper 40/20 decolorised, 1 kg replaces about 25–30 kg of pepper (UL Prospector, https://www.ulprospector.com/en/eu/Food/Detail/11371/336976/Oleoresin-Black-Pepper-40-20-Decolorized)."
+        },
+        {
+          "n": 5,
+          "text": "e-PG Pathshala (INFLIBNET). Food Technology: Module 7, Technology of manufacturing spice oil and oleoresins (black pepper spice equivalence)."
+        },
+        {
+          "n": 6,
+          "text": "Cantrill R. Paprika extract: Chemical and Technical Assessment. FAO, revised for the 77th JECFA (2013), https://www.fao.org/fileadmin/user_upload/agns/pdf/Paprika_extract_CTA_77.pdf (capsicum and paprika oleoresin equivalences)."
+        },
+        {
+          "n": 7,
+          "text": "Halal: Department of Standards Malaysia, MS 1500:2019 Halal Food – General Requirements; JAKIM, Manual Procedure for Malaysia Halal Certification (Domestic) 2020."
+        }
+      ]
+    }
+  ]
+}
