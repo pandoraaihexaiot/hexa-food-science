@@ -3,21 +3,60 @@
   "use strict";
 
   const LETTERS = "ABCDEFGHIJ".split("");
-  const BLURBS = {
-    "foundations": "Taste and aroma basics, powder behaviour, water activity, rancidity, mixing, sensory and shelf-life testing, and sachet packaging.",
-    "flavours": "Natural and synthetic flavourings in liquid, emulsion and powder forms, how to dose them, and the Malaysian rules.",
-    "oleoresins": "Solvent extracts of spices: specifying by colour, heat and actives, and converting from ground spice.",
-    "extracts": "Essential oils, CO₂ extracts, savoury extract powders and liquid bases such as soy, fish and oyster sauce.",
-    "yeast-umami": "Yeast extracts, MSG, nucleotides, HVP and reaction flavours for building savoury taste.",
-    "smoke": "Liquid and powdered smoke flavourings: how they are made, used and controlled.",
-    "food-powders-acids": "Cheese, dairy, tomato and coconut powders, vinegar powder and food acids.",
-    "dehydrated-veg": "Dried vegetables and garnish for noodles and snacks: drying, rehydration, sulphites and safety.",
-    "base-carriers": "Salt, sugars, sweeteners, maltodextrin and anticaking agents: the bulk of every seasoning.",
-    "colours": "Natural and synthetic colours, lakes and caramel: choosing, dosing and the permitted list.",
-    "texture-stability": "Starches, gums, emulsifiers, preservatives and humectants for sauces and seasonings.",
-    "oils-fats": "Palm olein, seasoning oils, fat powders and antioxidants for preventing rancidity.",
-    "comparison": "Every form compared with ground spice: choosing, converting doses and cost-in-use."
-  };
+  const STUDIES = [
+    {
+      id: "ingredients",
+      name: "Seasoning ingredients",
+      file: "/study.json",
+      example: "TBHQ",
+      tagline: "Ingredient study for the R&D team",
+      heading: "Ingredient science for HEXA seasonings, noodles and sauces",
+      intro: "Thirteen modules for the R&amp;D team. Each one explains what an ingredient group is, how it is made, how to specify, store, use and troubleshoot it, and what Malaysian law and halal rules require. Every module ends with a 10-question quiz.",
+      blurbs: {
+      "foundations": "Taste and aroma basics, powder behaviour, water activity, rancidity, mixing, sensory and shelf-life testing, and sachet packaging.",
+      "flavours": "Natural and synthetic flavourings in liquid, emulsion and powder forms, how to dose them, and the Malaysian rules.",
+      "oleoresins": "Solvent extracts of spices: specifying by colour, heat and actives, and converting from ground spice.",
+      "extracts": "Essential oils, CO₂ extracts, savoury extract powders and liquid bases such as soy, fish and oyster sauce.",
+      "yeast-umami": "Yeast extracts, MSG, nucleotides, HVP and reaction flavours for building savoury taste.",
+      "smoke": "Liquid and powdered smoke flavourings: how they are made, used and controlled.",
+      "food-powders-acids": "Cheese, dairy, tomato and coconut powders, vinegar powder and food acids.",
+      "dehydrated-veg": "Dried vegetables and garnish for noodles and snacks: drying, rehydration, sulphites and safety.",
+      "base-carriers": "Salt, sugars, sweeteners, maltodextrin and anticaking agents: the bulk of every seasoning.",
+      "colours": "Natural and synthetic colours, lakes and caramel: choosing, dosing and the permitted list.",
+      "texture-stability": "Starches, gums, emulsifiers, preservatives and humectants for sauces and seasonings.",
+      "oils-fats": "Palm olein, seasoning oils, fat powders and antioxidants for preventing rancidity.",
+      "comparison": "Every form compared with ground spice: choosing, converting doses and cost-in-use."
+      }
+    },
+    {
+      id: "marinades",
+      name: "Marinades for meat",
+      file: "/marinade.json",
+      example: "phosphate",
+      tagline: "Marinade study for meat, poultry and seafood processors",
+      heading: "Marinades for meat, poultry and seafood processors",
+      intro: "Modules for HEXA R&amp;D on developing marinades, brines and premixes for meat processors: the meat science behind them, every functional ingredient, processing, food safety, Malaysian rules and halal, testing, and customer development. Every module ends with a 10-question quiz.",
+      blurbs: {
+        "meat-science": "Muscle structure, water-holding and pH, the pH fall after slaughter, PSE and woody breast, and how marinades get into meat.",
+        "methods": "Soaking, tumbling, vacuum massaging, injection and dry rubs: equipment, settings, pick-up and retention.",
+        "salt-phosphates": "Salt and phosphates: yield, juiciness and purge, phosphate types and limits, and sodium reduction.",
+        "binders": "Starches, carrageenan, soy, whey and plasma proteins, fibres and transglutaminase for yield and binding.",
+        "tenderising": "Enzymes, acids, calcium and mechanical tenderising, and how to avoid mushy texture.",
+        "flavour": "Spices, oleoresins, sauces, umami, reaction and smoke flavours, and local profiles such as satay, rendang and ayam goreng.",
+        "colour-browning": "Browning, caramel and paprika, pinking defects in cooked chicken, and which colours meat standards allow.",
+        "preservation": "Nitrite, lactate, acetate, vinegar and antioxidants: shelf life and spoilage control.",
+        "processing": "Cooking, frying, roasting and grilling, freezing, packaging, and the marinade and coating interface.",
+        "food-safety": "Salmonella, Listeria, Campylobacter, cook validation, injection hygiene and allergen control.",
+        "regulation-halal": "Malaysian meat and fish standards, DVS and VHM, JAKIM halal for meat, labelling and Codex.",
+        "testing-qc": "Pick-up, retention, cook loss, shear force, salt, colour, sensory and microbiology methods.",
+        "customer-development": "Customer briefs, cost per kg of meat, plant trials, scale-up, and choosing dry premix, liquid or injection brine."
+      }
+    }
+  ];
+  let sid = "ingredients";
+  let study = STUDIES[0];
+  const loaded = {};
+  const sk = (k) => (sid === "ingredients" ? k : k.replace(/^hfs:/, "hfs:" + sid + ":"));
 
   const main = document.getElementById("main");
   const nav = document.getElementById("moduleNav");
@@ -156,6 +195,7 @@
         return "<p><b>" + n + ".</b> " + (r ? mdInline(r.text) : "") + "</p>";
       }).join("") + '<p><a href="#/m/' + m.id + '/refs">All references for this module</a></p>';
       document.body.appendChild(pop);
+      prefixLinks(pop);
       pop.querySelectorAll("a[href^='http']").forEach((x) => { x.target = "_blank"; x.rel = "noopener noreferrer"; });
       const rect = a.getBoundingClientRect();
       const w = pop.offsetWidth;
@@ -170,12 +210,28 @@
 
   /* ---------- navigation chrome ---------- */
   function buildNav() {
+    document.getElementById("studySwitch").innerHTML = STUDIES.map((x) =>
+      '<a href="#/' + x.id + '/"' + (x.id === sid ? ' aria-current="true"' : "") + ">" + esc(x.name) + "</a>"
+    ).join("");
+    document.getElementById("tagline").textContent = study.tagline;
+    document.getElementById("q").placeholder = "Search, e.g. " + study.example;
     nav.innerHTML = modules.map((m) =>
       '<li><a href="#/m/' + m.id + '/A" data-id="' + m.id + '"><span class="num">' + m.number + '</span><span>' + esc(shortTitle(m)) + "</span></a></li>"
     ).join("");
     const v = modules[0] && modules[0].version;
     document.getElementById("sideFoot").textContent =
       "Content version " + (v || "") + ". Internal training material for HEXA Food R&D. Confirm regulatory points against the current official text before acting on them.";
+    prefixLinks(nav);
+    document.querySelectorAll(".side-links a[data-path]").forEach((a) => { a.setAttribute("href", "#/" + sid + a.dataset.path); });
+  }
+
+  /* Links inside rendered content are written as "#/m/..."; add the current study. */
+  function prefixLinks(root) {
+    root.querySelectorAll('a[href^="#/"]').forEach((a) => {
+      const rest = a.getAttribute("href").slice(2);
+      const first = rest.split(/[/?]/)[0];
+      if (!STUDIES.some((x) => x.id === first)) a.setAttribute("href", "#/" + sid + "/" + rest);
+    });
   }
 
   function setNavCurrent(id) {
@@ -203,23 +259,24 @@
   document.getElementById("searchForm").addEventListener("submit", (e) => {
     e.preventDefault();
     const q = document.getElementById("q").value.trim();
-    if (q) location.hash = "#/search?q=" + encodeURIComponent(q);
+    if (q) location.hash = "#/" + sid + "/search?q=" + encodeURIComponent(q);
   });
 
   /* ---------- views ---------- */
   function viewHome() {
     setNavCurrent(null);
     const rows = modules.map((m) => {
-      const visited = store.get("hfs:visited:" + m.id, []).length;
-      const quiz = store.get("hfs:quiz:" + m.id, null);
+      const visited = store.get(sk("hfs:visited:" + m.id), []).length;
+      const quiz = store.get(sk("hfs:quiz:" + m.id), null);
       const meta = (quiz ? "Quiz best <b>" + quiz.best + "/" + m.quiz.length + "</b>" : "Quiz not taken") +
         "<br>" + visited + " of 10 sections read";
       return '<a href="#/m/' + m.id + '/A"><span class="n">' + m.number + '</span><span class="t">' + esc(shortTitle(m)) +
-        '<span class="d">' + esc(BLURBS[m.id] || "") + '</span></span><span class="meta">' + meta + "</span></a>";
+        '<span class="d">' + esc(study.blurbs[m.id] || "") + '</span></span><span class="meta">' + meta + "</span></a>";
     }).join("");
     main.innerHTML =
-      '<section class="hero"><h1>Ingredient science for HEXA seasonings, noodles and sauces</h1>' +
-      "<p>Thirteen modules for the R&amp;D team. Each one explains what an ingredient group is, how it is made, how to specify, store, use and troubleshoot it, and what Malaysian law and halal rules require. Every module ends with a 10-question quiz.</p>" +
+      '<section class="hero"><h1>' + study.heading + "</h1>" +
+      "<p>" + study.intro + "</p>" +
+      (modules.length < 13 ? '<p class="status">Being written: ' + modules.length + " of 13 modules published so far.</p>" : "") +
       '<div class="legend"><span><strong class="verify">Verify</strong> confirm with your regulatory team</span>' +
       '<span><strong class="verify">Verify in trial</strong> confirm by testing or with the supplier</span>' +
       '<span><sup class="cite"><a href="#/about">[1]</a></sup> tap to see the source</span></div></section>' +
@@ -233,8 +290,8 @@
     const items = spineItems(m);
     if (!items.some((i) => i.key === key)) key = "A";
 
-    const visited = new Set(store.get("hfs:visited:" + id, []));
-    if (LETTERS.includes(key)) { visited.add(key); store.set("hfs:visited:" + id, [...visited]); }
+    const visited = new Set(store.get(sk("hfs:visited:" + id), []));
+    if (LETTERS.includes(key)) { visited.add(key); store.set(sk("hfs:visited:" + id), [...visited]); }
 
     const verifyKeys = new Set(m.sections.filter((s) => /\*\*Verify/.test(s.markdown)).map((s) => s.key));
     const spine = items.map((i) => {
@@ -291,7 +348,7 @@
     wrap.appendChild(body);
     main.innerHTML = "";
     main.appendChild(wrap);
-    document.title = shortTitle(m) + " · HEXA Food Science";
+    document.title = shortTitle(m) + " · " + study.name + " · HEXA Food Science";
   }
 
   function tablesMarkdown(m) {
@@ -329,12 +386,12 @@
 
   /* ---------- quiz ---------- */
   function renderQuiz(m) {
-    const st = quizState[m.id] || (quizState[m.id] = { answers: {} });
+    const st = quizState[sid + ":" + m.id] || (quizState[sid + ":" + m.id] = { answers: {} });
     const box = el('<section class="quiz" aria-labelledby="quiz-h"></section>');
     const head = el('<div class="quiz-head"><h3 id="quiz-h">Quiz</h3><p class="score" aria-live="polite"></p></div>');
     box.appendChild(head);
     const scoreEl = head.querySelector(".score");
-    const best = store.get("hfs:quiz:" + m.id, null);
+    const best = store.get(sk("hfs:quiz:" + m.id), null);
 
     function updateScore() {
       const answered = Object.keys(st.answers).length;
@@ -342,14 +399,14 @@
       scoreEl.innerHTML = "<b>" + right + "</b> right of " + answered + " answered" +
         (best ? " &nbsp; Best so far " + best.best + "/" + m.quiz.length : "");
       if (answered === m.quiz.length && !box.querySelector(".quiz-end")) {
-        const prev = store.get("hfs:quiz:" + m.id, null);
+        const prev = store.get(sk("hfs:quiz:" + m.id), null);
         const bestNow = Math.max(right, prev ? prev.best : 0);
-        store.set("hfs:quiz:" + m.id, { best: bestNow, last: right, date: new Date().toISOString().slice(0, 10) });
+        store.set(sk("hfs:quiz:" + m.id), { best: bestNow, last: right, date: new Date().toISOString().slice(0, 10) });
         const end = el('<div class="quiz-end" role="status"><p><strong>You scored ' + right + " out of " + m.quiz.length + ".</strong> " +
           (right === m.quiz.length ? "Every answer right." : "Read the explanations above, then try again.") +
           '</p><button class="btn" type="button">Start the quiz again</button></div>');
         end.querySelector("button").addEventListener("click", () => {
-          quizState[m.id] = { answers: {} };
+          quizState[sid + ":" + m.id] = { answers: {} };
           route();
           setTimeout(() => { const q = document.getElementById("quiz-h"); if (q) q.scrollIntoView(); }, 0);
         });
@@ -492,23 +549,23 @@
       "grouped by module. Use this list to plan regulatory checks and plant trials. The letter links to the section where the point appears.</p>" +
       '<div class="filters" role="group" aria-label="Filter">' + chip("all", "All") + chip("confirm", "Regulatory checks") + chip("trial", "Trials and supplier checks") + "</div>" +
       '<p class="note">' + total + " points shown.</p>" + groups;
-    main.querySelectorAll(".chip").forEach((b) => b.addEventListener("click", () => { location.hash = "#/verify?f=" + b.dataset.f; }));
+    main.querySelectorAll(".chip").forEach((b) => b.addEventListener("click", () => { location.hash = "#/" + sid + "/verify?f=" + b.dataset.f; }));
     document.title = "Points to verify · HEXA Food Science";
   }
 
   function viewAbout() {
     setNavCurrent(null);
     main.innerHTML = '<article class="section prose"><h1>How to use this study</h1>' +
-      "<p>Start with Module 0 (Foundations and Methods): the later modules build on its explanations of water activity, caking, rancidity, sensory testing and shelf-life testing. After that, read the modules in any order.</p>" +
+      "<p>The app holds two studies: <b>Seasoning ingredients</b> and <b>Marinades for meat</b>. Switch between them with the buttons at the top of the menu. In each study, start with Module 0: the later modules build on it. After that, read the modules in any order.</p>" +
       "<h2>Inside each module</h2><p>Each module uses the same ten sections, shown as the letters down the side of the page (across the top on a phone):</p>" +
       "<ol type=\"A\"><li>What it is</li><li>How it is made</li><li>Specifications and quality control</li><li>Storage and handling</li><li>Application in dry seasonings and premixes</li>" +
       "<li>Choosing, with a decision table</li><li>Troubleshooting table</li><li>Regulatory: Malaysian Food Regulations 1985, JAKIM halal, Codex and JECFA</li><li>Worked examples</li><li>Key takeaways and a 10-question quiz</li></ol>" +
-      "<p>Modules 0 and 12 use their own headings under the same letters. A yellow dot on a letter means that section contains points to verify.</p>" +
+      "<p>Some modules use their own headings under the same letters. A yellow dot on a letter means that section contains points to verify.</p>" +
       "<h2>Marks in the text</h2><ul><li><strong class=\"verify\">Verify</strong> means confirm the point with your regulatory team or against the current official text.</li>" +
       "<li><strong class=\"verify\">Verify in trial</strong> means confirm the figure by testing, or with the supplier, before using it.</li>" +
       "<li>Numbers in brackets, such as [3], are sources. Tap one to see it.</li></ul>" +
       "<h2>Quizzes and progress</h2><p>Quiz scores and the sections you have read are saved in this browser only. They are not shared, and clearing the browser data removes them.</p>" +
-      "<h2>Limits</h2><p>This is internal training material. The regulatory content was checked against the Food Regulations 1985 as consolidated to 2014 and 2017, the schedules as consolidated to 2020, and P.U.(A) 209/2020. " +
+      "<h2>Limits</h2><p>This is internal training material. The regulatory content was checked against the Food Regulations 1985 as consolidated to 2014 and 2017, the schedules as consolidated to 2020, and P.U.(A) 209/2020, as listed in each module's references. " +
       "Later amendments may have changed some points. Confirm any regulatory decision against the current official text from the Ministry of Health (FSQD), and halal decisions with JAKIM or your certifier.</p></article>";
     document.title = "How to use · HEXA Food Science";
   }
@@ -525,32 +582,62 @@
     return { parts: path.split("/").filter(Boolean), params };
   }
 
-  function route() {
-    closePopover();
-    closeMenu();
-    const { parts, params } = parseHash();
+  function render(parts, params) {
     if (!parts.length) viewHome();
     else if (parts[0] === "m") viewModule(parts[1], parts[2] || "A", params.get("q"));
     else if (parts[0] === "search") viewSearch(params.get("q") || "");
     else if (parts[0] === "verify") viewVerify(params.get("f"));
     else if (parts[0] === "about") viewAbout();
     else viewNotFound();
+    prefixLinks(main);
     if (!params.get("q")) window.scrollTo(0, 0);
     main.focus({ preventScroll: true });
   }
 
-  window.addEventListener("hashchange", route);
+  function loadStudy(id) {
+    if (loaded[id]) return Promise.resolve(loaded[id]);
+    const s0 = STUDIES.find((x) => x.id === id);
+    return fetch(s0.file, { cache: "no-cache" })
+      .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then((data) => {
+        const mods = data.modules.slice().sort((a, b) => a.number - b.number);
+        const map = {};
+        mods.forEach((m) => { map[m.id] = m; });
+        loaded[id] = { modules: mods, byId: map, searchIndex: null };
+        return loaded[id];
+      });
+  }
 
-  fetch("/study.json", { cache: "no-cache" })
-    .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-    .then((data) => {
-      modules = data.modules.slice().sort((a, b) => a.number - b.number);
-      modules.forEach((m) => { byId[m.id] = m; });
-      buildNav();
-      route();
-    })
-    .catch((err) => {
-      main.innerHTML = '<h1>The study could not be loaded</h1><p class="note">The content file did not arrive (' + esc(err.message) +
-        "). Reload the page. If it still fails, log out and enter the passcode again.</p>";
-    });
+  function route() {
+    closePopover();
+    closeMenu();
+    const { parts, params } = parseHash();
+    let target;
+    if (parts.length && STUDIES.some((x) => x.id === parts[0])) target = parts.shift();
+    else if (parts.length) target = "ingredients"; // links made before the marinade study existed
+    else target = store.get("hfs:study", "ingredients");
+    if (!STUDIES.some((x) => x.id === target)) target = "ingredients";
+    if (!loaded[target]) main.innerHTML = '<p class="loading">Loading the study…</p>';
+    loadStudy(target)
+      .then((data) => {
+        if (sid !== target || modules !== data.modules) {
+          if (loaded[sid]) loaded[sid].searchIndex = searchIndex;
+          sid = target;
+          study = STUDIES.find((x) => x.id === sid);
+          modules = data.modules;
+          byId = data.byId;
+          searchIndex = data.searchIndex;
+          store.set("hfs:study", sid);
+          buildNav();
+        }
+        render(parts, params);
+      })
+      .catch((err) => {
+        main.innerHTML = '<h1>The study could not be loaded</h1><p class="note">The content file did not arrive (' + esc(err.message) +
+          "). Reload the page. If it still fails, log out and enter the passcode again.</p>";
+      });
+  }
+
+  window.addEventListener("hashchange", route);
+  route();
 })();

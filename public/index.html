@@ -16,11 +16,12 @@
   <div class="app">
     <header class="topbar">
       <a class="brand" href="#/">HEXA Food Science</a>
-      <button class="btn ghost" id="menuBtn" aria-controls="sidebar" aria-expanded="false">Modules</button>
+      <button class="btn ghost" id="menuBtn" aria-controls="sidebar" aria-expanded="false">Menu</button>
     </header>
 
     <nav class="sidebar" id="sidebar" aria-label="Study navigation">
-      <a class="brand" href="#/">HEXA Food Science<small>Ingredient study for the R&amp;D team</small></a>
+      <a class="brand" href="#/">HEXA Food Science<small id="tagline">Ingredient study for the R&amp;D team</small></a>
+      <div class="study-switch" id="studySwitch" role="group" aria-label="Choose a study"></div>
       <form class="search" id="searchForm" role="search">
         <label class="skip-link" for="q">Search the study</label>
         <input id="q" name="q" type="search" placeholder="Search, e.g. TBHQ" autocomplete="off">
@@ -28,8 +29,8 @@
       </form>
       <div class="module-nav"><ol id="moduleNav"></ol></div>
       <div class="side-links">
-        <a href="#/verify">Points to verify</a>
-        <a href="#/about">How to use this study</a>
+        <a href="#/verify" data-path="/verify">Points to verify</a>
+        <a href="#/about" data-path="/about">How to use this app</a>
         <a href="/__logout">Log out</a>
       </div>
       <p class="side-foot" id="sideFoot"></p>
