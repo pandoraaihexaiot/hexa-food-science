@@ -70,7 +70,7 @@ button{margin-top:1rem;font:inherit;font-weight:700;padding:0.65rem 1.1rem;borde
 <main>
 <p class="letters" aria-hidden="true">ABCDEFGHIJ</p>
 <h1>HEXA Food Science</h1>
-<p>Ingredient study for the HEXA Food R&amp;D team. Enter the team passcode to open it.</p>
+<p>Ingredient and marinade studies for the HEXA Food R&amp;D team. Enter the team passcode to open them.</p>
 <form method="post" action="/__login">
 <label for="passcode">Passcode</label>
 <input id="passcode" name="passcode" type="password" autocomplete="current-password" required autofocus>

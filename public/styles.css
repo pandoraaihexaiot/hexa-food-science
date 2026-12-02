@@ -137,6 +137,8 @@ h4 { font-size: var(--step-1); }
   border-radius: 8px;
   overflow: hidden;
 }
+/* The sidebar scrolls; keep its parts at full height instead of letting flexbox squash them. */
+.sidebar > * { flex-shrink: 0; }
 .study-switch a {
   padding: 0.45rem 0.5rem;
   text-align: center;
