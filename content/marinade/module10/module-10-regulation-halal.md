@@ -30,9 +30,9 @@ Codex and export rules are covered briefly; customer-specific standards are in M
 | Law or standard | What it covers for marinated products | Authority |
 |---|---|---|
 | **Food Act 1983** | Food safety, standards, labelling and enforcement | Ministry of Health (FSQD) [3] |
-| **Food Regulations 1985** | Labelling (Regulations 10–18B), additives (19–26) and food standards, including meat (141–155) and fish (156–170) [1] | FSQD |
+| **Food Regulations 1985** | Labelling (Regulations 9–18B) and claims (from Regulation 18C; **Verify** range), additives (19–26) and food standards, including meat (141–155) and fish (156–170) [1] | FSQD |
 | **Food Hygiene Regulations 2009** | Premises, equipment, handlers, processing [3] | FSQD |
-| **Trade Descriptions Act 2011 and halal orders** | Use of the word "halal" and halal certification and marking [4] | Ministry of Domestic Trade; JAKIM and state Islamic councils |
+| **Trade Descriptions Act 2011 and halal orders** | Use of the word "halal" and halal certification and marking [4] | Ministry of Domestic Trade and Cost of Living (KPDN); JAKIM and state Islamic councils |
 | **Veterinary controls** | Meat plants and the Veterinary Health Mark (Module 0); imports of meat (permits, approved plants) [5] | Department of Veterinary Services (DVS) |
 | **Malaysian Standards** | MS 1500 (halal food), MS 1480 (HACCP) [6] | Department of Standards Malaysia |
 | **Codex Alimentarius** | International reference for additives, labelling and hygiene; matters for exports | FAO/WHO |
@@ -103,7 +103,7 @@ A regulatory statement for each marinade should give:
 |---|---|---|---|
 | Raw chicken parts, no additives, sold chilled | 141 (with 142) | Meat with nothing added | Clear |
 | Raw chicken parts with salt and spice marinade, packed | 147 (manufactured meat) or 141 | Regulation 147(1) covers cuts with salt and spice sold in packages | **Verify** |
-| Injected whole chicken with phosphate brine | 147 | Phosphate is listed only under 147 (and canned meats) | **Verify** |
+| Injected whole chicken with phosphate brine | 147 | Among the standards that fit a raw injected bird, phosphate is listed under 147, not 141 (canned meats and meat paste also allow conditioners) | **Verify** |
 | Cooked, sliced marinated chicken roll | 147 | Cooked or uncooked manufactured meat | **Verify** meat content |
 | Coated chicken nugget | 147 | Minced or comminuted meat in packages | **Verify** how meat content is calculated with coating (Module 8, I3) |
 | Raw marinated prawns or fish fillets | 160 (prepared fish) | Fish prepared with other ingredients | **Verify** |
@@ -115,14 +115,14 @@ The matrix summarises what earlier modules found; "listed" means named in the re
 
 | Additive or ingredient | 141 Meat | 147 Manufactured meat | 160 Prepared fish | Module |
 |---|---|---|---|---|
-| Salt, sugar, spices, vinegar, other foods | — | Named as foods it may contain | **Verify** | 2, 5 |
+| Salt, sugar, spices, vinegar, other foods | Not listed; adding them may make the product 147 (**Verify**) | Named as foods it may contain | **Verify** | 2, 5 |
 | Phosphates | Not listed | Listed: total P as P₂O₅ ≤ 0.3% | Food conditioner permitted (no limit stated) | 2 |
 | Sodium bicarbonate | Not listed | Not listed | Food conditioner permitted (**Verify** its class) | 2 |
 | Ascorbates, isoascorbates | Not listed | Listed | Food conditioner permitted | 3, 7 |
 | Natural lactic acid | Not listed | Listed | Food conditioner permitted | 4, 7 |
 | Transglutaminase | Not listed | Listed | Food conditioner permitted | 3 |
 | Carrageenan, xanthan, modified starch, emulsifiers | Not listed | Not listed | Food conditioner permitted | 3, 5 |
-| Native starch, soy, whey, egg, fibres | — | Foods ("other food") | Foods | 3 |
+| Native starch, soy, whey, egg, fibres | Not listed; adding them may make the product 147 (**Verify**) | Foods ("other food") | Foods | 3 |
 | Protease enzymes (papain, bromelain) | Not listed | Not listed | Food conditioner permitted (**Verify** enzyme listing) | 4 |
 | Calcium chloride | Not listed | Not listed | **Verify** | 4 |
 | Flavouring substances | Not listed | Permitted | Not listed | 5 |
@@ -135,7 +135,7 @@ The matrix summarises what earlier modules found; "listed" means named in the re
 **Reading the matrix:**
 
 - "Food conditioner permitted" under Regulation 160 means a conditioner listed in the Eleventh Schedule may be used; check the Schedule (Module 3, H1).
-- A dash means the item is a food, not an additive, so the standard does not need to list it.
+- Foods such as salt, spices, starch and soy are not additives, but Regulation 141 describes meat with nothing added, so adding them may move the product into Regulation 147 (E1).
 
 #### E3. Labelling a marinated product
 
@@ -146,9 +146,9 @@ The matrix summarises what earlier modules found; "listed" means named in the re
 | **Language** | 10 | Bahasa Malaysia for food produced in Malaysia; imported food in Bahasa Malaysia or English |
 | **Name** | 11(1)(a) | An appropriate designation, or a description naming the principal ingredients |
 | **Ingredients** | 11(1)(e) | In descending order by weight |
-| **"CONTAINS BEEF", "CONTAINS PORK", "CONTAINS LARD"** | 11(1)(c) | Required where present |
+| **"CONTAINS BEEF", "CONTAINS PORK", "CONTAINS LARD"** | 11(1)(c) | Required where beef or pork, or their derivatives (for example extracts or gelatine), or lard are present |
 | **"CONTAINS ALCOHOL"** | 11(1)(d) | Required where alcohol is added |
-| **Allergens** | 11(1)(ea), 11(5) | Gluten cereals (including oat), nuts (including peanut and soybean), fish, milk, egg |
+| **Allergens** | 11(1)(ea), 11(5) | In the text read for this study: cereals containing gluten (including wheat, rye, barley and oat); nuts and nut products (the regulation includes peanut and soybean here); fish; milk (including lactose); egg. Crustaceans and sulphites are **not** on this list, but Codex and markets such as Singapore require them; declare crustaceans (prawn, shrimp, crab) on seafood products anyway. **Verify** whether later amendments extended the list |
 | **Fat or oil source** | 11(1)(f) | Animal or vegetable source of added fat or oil |
 | **Additives** | 11(1)(g), (ga) | Functional class plus name or INS number (P.U.(A) 209/2020) |
 | **Net content** | 11(1)(i) | Minimum net weight; drained weight if packed in liquid |
@@ -165,8 +165,8 @@ The matrix summarises what earlier modules found; "listed" means named in the re
 
 - **Voluntary but protected.** Using the word "halal" is voluntary, but once used it is a trade description under the Trade Descriptions Act 2011 [4].
 - **Who may certify.** Under the Trade Descriptions (Certification and Marking of Halal) Order 2011 (P.U.(A) 431), JAKIM and the state Islamic religious councils (MAIN) are the competent authorities to certify halal [4].
-- **Imported food.** Imported food and goods cannot be described as halal unless they meet the Order's requirements or are certified by a foreign halal certification body recognised by JAKIM [5]. JAKIM has recognised 84 foreign bodies from 46 countries [5].
-- **Imported meat.** Meat and meat products may be imported only from abattoirs or processing plants approved by DVS and JAKIM, with halal certification from a JAKIM-recognised foreign body [5]. Pork may be imported only under a DVS permit [5].
+- **Imported food.** Imported food and goods cannot be described as halal unless they meet the Order's requirements or are certified by a foreign halal certification body recognised by JAKIM [5]. JAKIM listed 84 recognised foreign bodies from 46 countries in 2022, and 88 from 49 countries by October 2024 [5]; check JAKIM's current list before relying on a body.
+- **Imported meat.** Meat and meat products may be imported only from abattoirs or processing plants approved by DVS and JAKIM, with halal certification from a JAKIM-recognised foreign body [5]. All meat imports, including pork, need a DVS import permit [5].
 - **Slaughter and plants.** JAKIM's protocol for halal meat production requires approved establishments to run halal production only, from slaughter to transport [5]. MS 1500:2019 and the 2020 procedure manual set the general requirements [6].
 - **HEXA's role.** Every ingredient in a halal marinade needs a halal basis (Modules 2–8, H3 sections), and HEXA's own certificate must be current (D).
 
@@ -221,7 +221,7 @@ The matrix summarises what earlier modules found; "listed" means named in the re
 ### H. Regulatory: keeping up to date
 
 - **Sources to watch:** gazetted P.U.(A) amendments to the Food Regulations; FSQD guidance documents; JAKIM's lists of recognised foreign halal bodies and its procedure manual; DVS import requirements; Codex updates for export markets.
-- **Recent example:** P.U.(A) 209/2020 changed additive labelling and added sodium to the nutrition panel, in force from 22 July 2022 [2].
+- **Recent examples:** P.U.(A) 209/2020 changed additive labelling and added sodium to the nutrition panel, in force from 22 July 2022 [2]. Several amendments were made in 2026, including the Food (Amendment) (No. 3) Regulations 2026, reported to set production requirements for imported food [3]. **Verify** what each 2026 amendment changes for marinated products.
 - **Imported ingredients:** MOH published updated guidelines on a food safety assurance programme for imported food in September 2026 (Module 9) [3]. **Verify** how it applies to HEXA's imports.
 - **Record the check:** each regulatory statement should name the regulation versions checked and the date.
 
@@ -240,12 +240,12 @@ The matrix summarises what earlier modules found; "listed" means named in the re
 | STPP in product | 3.0 × 0.1304 | **0.39%** |
 | Added P₂O₅ (STPP is 57.9% P₂O₅) | 0.39 × 0.579 | **0.23%** |
 | Natural P₂O₅ in chicken (about 0.41%), diluted by the brine | 0.41 × 100 ÷ 115 | about 0.36% |
-| Total P₂O₅ | 0.23 + 0.36 | **about 0.59%**, above 0.3% if natural phosphorus counts |
+| Total P₂O₅ | 0.23 + 0.36 | **about 0.58%** (from unrounded values), above 0.3% if natural phosphorus counts |
 | MSG in product | 1.5 × 0.1304 | **0.20%** |
 | Sodium from salt (39.34% Na) | 1.04 × 393.4 | 410 mg per 100 g |
 | Sodium from STPP (31.2% Na) | 0.39 × 312 | 122 mg per 100 g |
-| Sodium from MSG (12.28% Na) | 0.20 × 122.8 | 24 mg per 100 g |
-| Total added sodium | 410 + 122 + 24 | **about 557 mg per 100 g** |
+| Sodium from MSG (12.28% Na) | 0.196 × 122.8 | 24 mg per 100 g |
+| Total added sodium | 410.5 + 122.3 + 24.0 (unrounded) | **about 557 mg per 100 g** |
 
 **Lessons:**
 
@@ -262,7 +262,7 @@ The matrix summarises what earlier modules found; "listed" means named in the re
 | Language | Bahasa Malaysia (Regulation 10) |
 | Name | An appropriate designation, for example "Ayam Perap Berempah" |
 | Ingredients | Descending order by weight, including the marinade's components |
-| Additives | Functional class with name or INS number, for example MSG (INS 621) and STPP (INS 451(i)) |
+| Additives | Functional class with name or INS number, for example "Flavour enhancer (INS 621)" and "Stabiliser (INS 451(i))"; use the class that matches the additive's function in the product |
 | Allergens | Soybean and wheat (from soy sauce) |
 | "CONTAINS" statements | None needed if there is no beef, pork, lard or added alcohol |
 | Net weight, name and address | Regulation 11(1)(i) and (j) |
@@ -276,7 +276,7 @@ The matrix summarises what earlier modules found; "listed" means named in the re
 | Product | Likely category | Issue found | Action |
 |---|---|---|---|
 | Raw chicken wings with salt, spices and MSG | 147 (manufactured meat), if FSQD agrees | MSG is not listed under 141 | Confirm category; otherwise remove MSG |
-| Raw tiger prawns with STPP and carrageenan, plus a lemongrass flavouring | 160 (prepared fish) | Conditioners permitted; flavouring substances not listed under 160 | Use lemongrass as a food (fresh, dried or ground) instead of a flavouring; **Verify** |
+| Raw tiger prawns with STPP and carrageenan, plus a lemongrass flavouring | 160 (prepared fish) | Conditioners permitted; flavouring substances not listed under 160 | Use lemongrass as a food (fresh, dried or ground) instead of a flavouring; declare crustacean (prawn) on the label (E3); **Verify** |
 | Coated chicken nugget with carrageenan | 147 | Carrageenan not in the closed list; meat content may fall below 65% after coating | Replace carrageenan with native starch or soy protein; check meat content (Module 8, I3) |
 
 ---
@@ -414,7 +414,7 @@ The matrix summarises what earlier modules found; "listed" means named in the re
 
 1. Malaysia. Food Regulations 1985 [P.U.(A) 437/85], as amended: Regulations 10, 11 (including 11(1)(a), (c), (d), (e), (ea), (f), (g), (i), (j) and 11(5)), 12, 14, 18, 18B, 25, 141–147, 149, 151, 155, 156, 160 and 161. Read from the WTO-hosted consolidation to January 2014, https://www.importlicensing.wto.org/sites/default/files/members/91/Regulation%20No.437%20-%20Food%201985_01.01.2014.pdf. Confirm against the official FSQD text.
 2. Malaysia. Food (Amendment) (No. 4) Regulations 2020, P.U.(A) 209/2020 (gazetted 21 July 2020; in force 22 July 2022), https://faolex.fao.org/docs/pdf/mal196913.pdf.
-3. Malaysia. Food Act 1983; Food Hygiene Regulations 2009 [P.U.(A) 95/2009], https://faolex.fao.org/docs/pdf/mal91581.pdf; ChemLinked (2026) Malaysia issues guidelines on food safety assurance programme for imported food, https://food.chemlinked.com/news/food-news/malaysia-issues-guidelines-on-food-safety-assurance-programme-for-imported-food.
+3. Malaysia. Food Act 1983; Food Hygiene Regulations 2009 [P.U.(A) 95/2009], https://faolex.fao.org/docs/pdf/mal91581.pdf; ChemLinked (2026) Malaysia issues guidelines on food safety assurance programme for imported food, https://food.chemlinked.com/news/food-news/malaysia-issues-guidelines-on-food-safety-assurance-programme-for-imported-food; ChemLinked (2026) Malaysia's Food (Amendment) (No. 3) Regulations 2026 introduce production requirements for imported food, https://food.chemlinked.com/news/food-news/malaysias-food-amendment-no-3-regulations-2026-introduce-production-requirements-for-imported-food.
 4. Halal law: Trade Descriptions (Definition of Halal) Order 2011, P.U.(A) 430, https://www.kpdn.gov.my/images/2023/aktaPeraturan/perintah-perihal-dagangan-takrif-halal-2011.pdf; Trade Descriptions (Certification and Marking of Halal) Order 2011, P.U.(A) 431 (in force 1 January 2012), https://jheains.ns.gov.my/images/download/Perintah-Perihal-Dagangan--Perakuan--Penandaan-Halal-2011.pdf; Universiti Malaysia Pahang course notes, Enforcement of halal (use of "halal" voluntary; JAKIM and MAIN competent authorities), https://ocw.ump.edu.my/mod/resource/view.php?id=3046.
-5. Imported halal food and meat: Bernama, JAKIM statement on imported halal food (84 recognised foreign halal certification bodies from 46 countries), https://www.bernama.com/en/news.php?id=2090248; Malay Mail (4 December 2020) Meat import to Malaysia only from abattoirs approved by veterinary department and JAKIM, https://www.malaymail.com/news/malaysia/2020/12/04/meat-import-to-malaysia-only-from-abattoirs-approved-by-veterinary-dept-jak/1928900; US International Trade Administration, Malaysia country commercial guide: trade barriers (pork only under DVS permit), https://www.trade.gov/country-commercial-guides/malaysia-trade-barriers; JAKIM, Malaysian Protocol for the Halal Meat Production – Ruminants (approved establishments operate halal production only), https://www.argentina.gob.ar/sites/default/files/malaysian_protocol_halal_meat_prod_2008.pdf.
+5. Imported halal food and meat: Bernama, JAKIM statement on imported halal food (84 recognised foreign halal certification bodies from 46 countries), https://www.bernama.com/en/news.php?id=2090248; Malay Mail (5 October 2024) Minister: 88 foreign halal certification bodies now JAKIM-accredited across 49 nations, https://www.malaymail.com/news/malaysia/2024/10/05/minister-88-foreign-halal-certification-bodies-now-jakim-accredited-across-49-nations/152680; Malay Mail (4 December 2020) Meat import to Malaysia only from abattoirs approved by veterinary department and JAKIM, https://www.malaymail.com/news/malaysia/2020/12/04/meat-import-to-malaysia-only-from-abattoirs-approved-by-veterinary-dept-jak/1928900; US International Trade Administration, Malaysia country commercial guide: trade barriers (pork only under DVS permit), https://www.trade.gov/country-commercial-guides/malaysia-trade-barriers; JAKIM, Malaysian Protocol for the Halal Meat Production – Ruminants (approved establishments operate halal production only), https://www.argentina.gob.ar/sites/default/files/malaysian_protocol_halal_meat_prod_2008.pdf.
 6. Department of Standards Malaysia. MS 1500:2019 Halal food – General requirements; MS 1480:2019 Food safety according to HACCP system; JAKIM. Manual Procedure for Malaysia Halal Certification (Domestic) 2020.

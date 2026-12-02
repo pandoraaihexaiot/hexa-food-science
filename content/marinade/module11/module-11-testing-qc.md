@@ -53,7 +53,7 @@ Yield definitions are in Module 0; legal limits in Module 10; HACCP verification
 | **Salt (chloride)** | ISO 1841-1 (Volhard titration) or ISO 1841-2 (potentiometric) [1] | Volhard applies to meat and meat products, including poultry, with 1.0% salt or more [1] |
 | **Brine strength (on line)** | Salt meter (conductivity) or refractometer, checked against titration | Fast; calibrate for the brine recipe |
 | **Total phosphorus** | ISO 13730 spectrophotometric method; German reference method §64 LFGB 06.00-9 (dry ashing then molybdovanadate colour); FSIS gravimetric method [2] | Measures total phosphorus; cannot separate natural from added (E2) |
-| **Nitrogen and protein** | Kjeldahl or combustion (Dumas) methods, for example AOAC 990.03 [2] | Basis of meat content calculations (E3) |
+| **Nitrogen and protein** | Kjeldahl or combustion (Dumas) methods: AOAC 981.10 and 992.15 are written for meat; one US meat study used the combustion method AOAC 990.03 [2] | Basis of meat content calculations (E3) |
 | **Moisture and fat** | Oven drying; solvent extraction; rapid NIR analysers calibrated against reference methods | Needed for fat-free nitrogen |
 | **pH** | Probe pH meter; calibrate with two buffers each day | Meat and brine |
 | **Water activity** | Water activity meter | Dry and paste marinades (Module 7) |
@@ -103,7 +103,7 @@ Yield definitions are in Module 0; legal limits in Module 10; HACCP verification
 
 #### E1. Meat content from nitrogen
 
-**Principle:** meat protein has a fairly constant nitrogen content on a fat-free basis, called the **nitrogen factor**. Measuring nitrogen and fat in a product lets you estimate how much meat it contains; added water can be found by difference [6]. The method is almost 100 years old and is the established official chemical method for enforcing meat content declarations [6].
+**Principle:** meat protein has a fairly constant nitrogen content on a fat-free basis, called the **nitrogen factor**. Measuring nitrogen and fat in a product lets you estimate how much meat it contains; added water can be found by difference [6]. The method dates back about a century and is the established official chemical method for enforcing meat content declarations [6].
 
 | Species | Nitrogen factor (g N per 100 g fat-free meat) | Notes |
 |---|---|---|
@@ -119,7 +119,7 @@ Yield definitions are in Module 0; legal limits in Module 10; HACCP verification
 
 **Practical points:**
 
-- **Non-meat nitrogen matters.** A marinade or batter with soy protein or wheat adds nitrogen that would otherwise be counted as meat. Calculate it from the recipe (protein ÷ 6.25 for most plant proteins). **Verify** the protein factor for each ingredient.
+- **Non-meat nitrogen matters.** A marinade or batter with soy protein or wheat adds nitrogen that would otherwise be counted as meat. Calculate it from the recipe: protein ÷ the ingredient's nitrogen-to-protein factor, for example 6.25 for soy protein and 5.7 for wheat. **Verify** the protein factor for each ingredient.
 - **Regulation 147** requires at least 65% meat and at least 1.7% organic nitrogen in manufactured meat (Module 10). A coated product may need the meat content checked on the whole product. **Verify** how FSQD calculates it.
 - **Malaysian factors:** the AMC factors come from UK animals. Local breeds and feeding may differ. **Verify** with your laboratory which factors they use.
 
@@ -184,7 +184,7 @@ Yield definitions are in Module 0; legal limits in Module 10; HACCP verification
 - R chart upper limit = D4 × average range.
 - Estimated standard deviation = average range ÷ d2.
 
-**Process capability (Cpk)** = the smaller of (upper limit − mean) and (mean − lower limit), divided by 3 × standard deviation. Below 1.0 means the process cannot meet the specification reliably; 1.33 or more is a common target.
+**Process capability (Cpk)** = the smaller of (upper specification limit − mean) and (mean − lower specification limit), divided by 3 × standard deviation. Below 1.0 means the process cannot meet the specification reliably; 1.33 or more is a common target.
 
 **Signals to act on:** a point outside the control limits; a run of points on one side of the centre line; a steady trend up or down. Investigate the cause (Module 8, G) rather than adjusting after every reading.
 
@@ -192,12 +192,12 @@ Yield definitions are in Module 0; legal limits in Module 10; HACCP verification
 
 | Test | Question it answers | Notes |
 |---|---|---|
-| **Triangle test** | Is there a detectable difference? | Three samples, two the same; chance of guessing right is one in three. With 24 panellists, 13 or more correct answers show a difference at the 5% level; with 30 panellists, 15 or more (binomial calculation) |
+| **Triangle test** | Is there a detectable difference? | Three samples, two the same; chance of guessing right is one in three. With 24 panellists, 13 or more correct answers show a difference at the 5% level; with 30 panellists, 15 or more (binomial calculation). Fewer correct answers do not prove the products are the same |
 | **Descriptive analysis** | How do products differ (saltiness, spice, juiciness)? | Trained panel and agreed vocabulary |
 | **Consumer test** | Which do people prefer? | At least 50 to 100 target consumers; Malaysian consumers for Malaysian products |
 | **Shelf-life sensory** | When does quality become unacceptable? | Combine with microbiology and oxidation (Module 7) |
 
-**Use a triangle test** whenever an ingredient, supplier or process changes and the aim is "no detectable difference".
+**Use a triangle test** whenever an ingredient, supplier or process changes. To claim "no detectable difference", use the similarity version of the triangle test in ISO 4120: it sets the panel size from how small a difference must be ruled out, and usually needs a larger panel than a difference test. **Verify** the panel size against ISO 4120.
 
 #### E7. Results and uncertainty
 
@@ -219,16 +219,7 @@ Yield definitions are in Module 0; legal limits in Module 10; HACCP verification
 | Checking meat content | Nitrogen, fat and moisture with the right nitrogen factor | Regulation 147 needs at least 65% meat (E1) | Subtract soy, wheat and milk nitrogen |
 | Watching the line each shift | Control charts for pick-up, brine strength and core temperature | Shows real changes, not normal variation (E5) | Do not adjust after every single reading |
 | Verifying an ingredient is free of pork | qPCR for porcine DNA; ELISA for hydrolysed materials | Highly sensitive; supports supplier approval (E4) | A negative test does not prove halal status |
-| Changing an ingredient or supplier | Triangle test with at least 24 panellists | Tests "no detectable difference" directly (E6) | Use 13 or more correct out of 24 as the 5% threshold |
-
----|---|---|---|
-| Is each marinade lot within specification? | Salt, pH, viscosity, solids, sensory | In-house; salt by titration or calibrated meter | Every lot |
-| Is the marinade microbiologically safe? | Total count, *Enterobacteriaceae*, *B. cereus*, *Salmonella* | Accredited laboratory (ISO methods) | Per lot or on a risk-based plan |
-| Is the injected product within the phosphate limit? | Total P₂O₅ and protein, with a baseline | ISO 13730 or equivalent (E2) | At launch; then periodically |
-| Does the product meet meat content rules? | Nitrogen, fat, moisture | Kjeldahl or Dumas; nitrogen factors (E1) | At launch and after recipe changes |
-| Is the line under control? | Pick-up, brine strength, core temperature | Control charts (E5) | Every shift |
-| Is an ingredient free of pork? | Porcine DNA | qPCR; ELISA for hydrolysed materials (E4) | Risk-based supplier verification |
-| Does a supplier change affect the product? | Triangle test | 24 or more panellists (E6) | Every change |
+| Changing an ingredient or supplier | Triangle test; for a "no difference" claim, the similarity procedure in ISO 4120 | Asks directly whether tasters can tell the products apart (E6) | Missing the 13-of-24 threshold does not prove the products are the same; similarity testing needs a larger panel |
 
 ---
 
@@ -240,7 +231,7 @@ Yield definitions are in Module 0; legal limits in Module 10; HACCP verification
 |---|---|---|
 | Salt meter reads higher than titration | Meter reads phosphates, MSG and lactates as salt | Calibrate the meter on the actual brine; use titration as the reference (E3) |
 | Total P₂O₅ above 0.3% although STPP dose is correct | Natural phosphorus included in the result | Use the baseline ratio method (E2); raise the interpretation with FSQD |
-| Meat content calculates too low | Non-meat nitrogen not subtracted, or wrong nitrogen factor | Recalculate with recipe nitrogen; confirm factor (E1) |
+| Meat content calculates higher than the recipe | Nitrogen from soy, wheat or milk proteins not subtracted, or wrong nitrogen factor | Recalculate with recipe nitrogen; confirm factor (E1) |
 | HEXA's results and the customer's differ | Different methods, sampling or homogenisation | Exchange methods; test split samples in one accredited laboratory |
 | Pick-up drifts during the shift | Brine temperature, needle wear, filter blockage (Module 8) | Use control charts; investigate signals, not single readings (E5) |
 | Trace porcine DNA found | Cross-contamination at the supplier or in the laboratory | Retest with fresh samples and controls; escalate to the halal executive; hold product |
@@ -308,8 +299,8 @@ Yield definitions are in Module 0; legal limits in Module 10; HACCP verification
 | X-bar upper control limit | 15.1 + 0.577 × 1.2 | **15.79%** |
 | X-bar lower control limit | 15.1 − 0.577 × 1.2 | **14.41%** |
 | R chart upper limit | 2.114 × 1.2 | **2.54%** |
-| Standard deviation | 1.2 ÷ 2.326 | 0.52% |
-| Cpk | smaller of (17 − 15.1) and (15.1 − 13), ÷ (3 × 0.52) | 1.9 ÷ 1.55 = **1.23** |
+| Standard deviation | 1.2 ÷ 2.326 | 0.516% |
+| Cpk | smaller of (17 − 15.1) and (15.1 − 13), ÷ (3 × 0.516) | 1.9 ÷ 1.55 = **1.23** |
 
 **Lessons:**
 
@@ -329,7 +320,7 @@ Yield definitions are in Module 0; legal limits in Module 10; HACCP verification
 5. Conductivity salt meters read every ion; calibrate them on the actual brine.
 6. PCR finds pork DNA but does not prove halal status; certification does.
 7. Control charts show when a process has changed; Cpk shows whether it can meet the specification.
-8. Use triangle tests for every ingredient or supplier change.
+8. Use triangle tests for every ingredient or supplier change; a "no difference" claim needs the similarity procedure and a larger panel.
 9. Use SAMM-accredited laboratories (MS ISO/IEC 17025) and check that the scope covers the test and matrix.
 10. Every result has uncertainty; compare methods before disputing results.
 

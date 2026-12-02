@@ -67,7 +67,7 @@ The Codex General Principles of Food Hygiene (CXC 1-1969, revised in 2020 and 20
 | **MOH HACCP certification (Malaysian Certification Scheme for HACCP, MCS 1)** | Recognises food premises that have effectively implemented HACCP; certification and surveillance by MOH [2] |
 | **MS 1480:2019** | Malaysian Standard for food safety according to the HACCP system [2] |
 | **Food Hygiene Regulations 2009** | Legal requirements for premises, equipment, handlers and processing (Module 1) [8] |
-| **Halal (MS 1500)** | Separate from food safety, but audited alongside it (Module 10) |
+| **Halal (MS 1500)** | A separate certification, but MS 1500 treats hygiene, sanitation and food safety as prerequisites for halal food; audits often run alongside food safety audits (Module 10) |
 
 HACCP certification also speeds up the issue of export health certificates by MOH [2].
 
@@ -241,7 +241,7 @@ Malaysian studies show how common pathogens are on raw poultry:
 
 #### H3. Halal and food safety together
 
-Halal and food safety audits often run together. Halal control points (sources, segregation, najs and sertu, MS 1500) sit alongside HACCP but are not food safety CCPs. Keep separate records for each [10].
+Halal and food safety audits often run together. Halal control points (sources, segregation, najs and sertu) are set by MS 1500 and JAKIM requirements [10]; they sit alongside HACCP but are not food safety CCPs. Keep halal records clearly identifiable so each auditor can find them.
 
 ---
 
@@ -303,12 +303,12 @@ Halal and food safety audits often run together. Halal control points (sources, 
 6. Needles and blades carry surface pathogens inside; the 2012 Canadian *E. coli* O157:H7 outbreak included illnesses from needle-tenderised steaks.
 7. Count injector needles at set intervals; hold product made since the last good check if a needle is missing.
 8. Malaysian routes include MeSTI (valid 3 years), GMP and MOH HACCP certification, with MS 1480:2019 as the HACCP standard.
-9. HEXA must supply specifications, COAs, allergen and halal statements, regulatory statements and change notifications.
+9. HEXA must supply specifications, COAs, an allergen statement and halal certificate, regulatory statements and change notifications.
 10. Link marinade lots to customer lots so that any recall is fast and small.
 
 #### Quiz
 
-**Q1. Which Codex document contains both Good Hygiene Practices and the HACCP system?**
+**Q1. Which Codex document sets out the general Good Hygiene Practices and the HACCP system, with guidelines for applying it to all foods?**
 
 - A) CXS 192-1995
 - B) CXC 58-2005
@@ -328,7 +328,7 @@ Halal and food safety audits often run together. Halal control points (sources, 
 
 **Answer:** A) Validation proves a control can work; verification checks it is being applied as planned
 
-**Explanation:** The 2020 Codex revision built in validation, monitoring and verification more clearly [1].
+**Explanation:** Validation gets evidence that a control measure or the HACCP plan can control the hazard; verification checks, through audits, record reviews and testing, that it is being applied as planned (A2) [1].
 
 **Q3. In the 2012 Canadian *E. coli* O157:H7 outbreak, how many laboratory-confirmed illnesses were linked to the Alberta plant?**
 
@@ -399,11 +399,11 @@ Halal and food safety audits often run together. Halal control points (sources, 
 **Q9. Which documents should HEXA provide to a customer's HACCP team?**
 
 - A) Only an invoice
-- B) Specification, certificate of analysis, allergen and halal statements, and a regulatory statement
+- B) Specification, certificate of analysis, allergen statement, halal certificate and a regulatory statement
 - C) Only the recipe in full
 - D) Nothing; HACCP is the customer's job
 
-**Answer:** B) Specification, certificate of analysis, allergen and halal statements, and a regulatory statement
+**Answer:** B) Specification, certificate of analysis, allergen statement, halal certificate and a regulatory statement
 
 **Explanation:** These let the customer approve HEXA and control hazards from the marinade (E5).
 
@@ -424,7 +424,7 @@ Halal and food safety audits often run together. Halal control points (sources, 
 
 1. Codex Alimentarius. General Principles of Food Hygiene, CXC 1-1969 (adopted 1969; revised 2020 and 2022; Good Hygiene Practices and the HACCP system), FAO and WHO, Rome, 2023, doi:10.4060/cc6125en, https://www.mpi.govt.nz/dmsdocument/44455/direct/; Surak J.G. (2021) Codex principles of food hygiene 3.0. *Food Safety Magazine* (2020 revision incorporates validation, monitoring and verification; Codex guidelines for validation of food safety control measures, 2008), https://food-safety.com/articles/7483-codex-principles-of-food-hygiene-30; Codex Code of Hygienic Practice for Meat, CXC 58-2005.
 2. Malaysian food safety schemes: Government of Malaysia, Obtaining MeSTI certification (MOH assessment; valid 3 years), https://www.malaysia.gov.my/en/topics/obtaining-mesti-certification-; Ministry of Health Malaysia, Food Safety and Quality Division. Malaysian Certification Scheme for HACCP: Guideline for HACCP Certification (MCS 1), MOH/K/MAK/12.01(GU); MyMagic, MOH HACCP certification scheme overview, https://central.mymagic.my/resource/73; Mishu, The Malaysian food manufacturer's guide to MeSTI certification (MeSTI, GMP and HACCP levels), https://mishu.my/blog/business-licenses/mesti-certification/; MATRADE (2015) HACCP certification adds global value to Malaysian food manufacturers (HACCP speeds up health certificates), https://www.matrade.gov.my/en/about-matrade/media/press-releases/press-releases-2022/142-press-releases-2015/3298-haccp-certification-adds-global-value-to-malaysian-food-manufacturers; Department of Standards Malaysia. MS 1480:2019 Food safety according to hazard analysis and critical control point (HACCP) system; ChemLinked (2026) Malaysia issues guidelines on food safety assurance programme for imported food, https://food.chemlinked.com/news/food-news/malaysia-issues-guidelines-on-food-safety-assurance-programme-for-imported-food.
-3. Pathogens on raw poultry in Malaysia: Abu Bakar S., Radu S., Mahyudin N.A., Rukayadi Y., Tuan Chilek T.Z. (2017) Prevalence of *Salmonella* spp. in chicken and beef from retail outlets in Malaysia, https://core.ac.uk/download/153827682.pdf; Thung T.Y., Mahyudin N.A., Basri D.F., Wan Mohamed Radzi C.W.J., Nakaguchi Y., Nishibuchi M., Radu S. (2016) Prevalence and antibiotic resistance of *Salmonella* Enteritidis and *Salmonella* Typhimurium in raw chicken meat at retail markets in Malaysia, FAO AGRIS https://agris.fao.org/search/ar/records/65dfe05e7c7033e84bef6c24; *Campylobacter* contamination of chicken carcasses and processing lines in modern processing plants in Malaysia (2012). *Southeast Asian Journal of Tropical Medicine and Public Health* 43(1), https://www.tm.mahidol.ac.th/seameo/2012-43-1/13-5196.pdf; Nurul H., Tan T.P., Zainal Abidin F.W., Rusul G. (2017) Prevalence of *Salmonella* in poultry processing environments in wet markets in Penang and Perlis, Malaysia. *Veterinary World* 10(3): 286–292, https://core.ac.uk/download/132566681.pdf.
+3. Pathogens on raw poultry in Malaysia: Abu Bakar S., Radu S., Mahyudin N.A., Rukayadi Y., Tuan Chilek T.Z. (2017) Prevalence of *Salmonella* spp. in chicken and beef from retail outlets in Malaysia, https://core.ac.uk/download/153827682.pdf; Thung T.Y., Mahyudin N.A., Basri D.F., Wan Mohamed Radzi C.W.J., Nakaguchi Y., Nishibuchi M., Radu S. (2016) Prevalence and antibiotic resistance of *Salmonella* Enteritidis and *Salmonella* Typhimurium in raw chicken meat at retail markets in Malaysia. *Poultry Science* 95(8): 1888–1893; FAO AGRIS https://agris.fao.org/search/ar/records/65dfe05e7c7033e84bef6c24; Rejab S.B. et al. (2012) *Campylobacter* in chicken carcasses and slaughterhouses in Malaysia. *Southeast Asian Journal of Tropical Medicine and Public Health* 43(1): 96–104, https://www.tm.mahidol.ac.th/seameo/2012-43-1/13-5196.pdf; Nidaullah H. et al. (2017) Prevalence of *Salmonella* in poultry processing environments in wet markets in Penang and Perlis, Malaysia. *Veterinary World* 10(3): 286–292, https://core.ac.uk/download/132566681.pdf.
 4. Currie A., Honish L., Cutler J. et al. (2019) Outbreak of *Escherichia coli* O157:H7 infections linked to mechanically tenderized beef and the largest beef recall in Canada, 2012. *Journal of Food Protection* 82(9): 1532–1538, doi:10.4315/0362-028X.JFP-19-005, PubMed 31414901; Public Health Agency of Canada, Public health notice: *E. coli* O157 illness related to beef (18 cases), https://www.canada.ca/en/public-health/services/public-health-notices/public-health-notice-e-coli-o157-illness-related-beef.html.
 5. Metal contamination recalls: Food Safety News (2011) Pork recalled for metal fragments (metal may have broken off blending equipment during clean-up and reassembly), https://www.foodsafetynews.com/2011/09/pork-recalled-for-metal-fragments/; The National Provisioner (2026) Consumer reports metal fragments in ready-to-eat frozen meatball product, https://www.provisioneronline.com/articles/120214-consumer-reports-metal-fragments-in-ready-to-eat-frozen-meatball-product.
 6. US FDA. Questions and answers on improving the safety of spices (import *Salmonella* prevalence about 6.6% in fiscal years 2007–2009), https://www.fda.gov/food/risk-safety-assessment/questions-answers-improving-safety-spices.

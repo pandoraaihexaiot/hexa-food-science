@@ -106,7 +106,7 @@ The components behind tenderness are connective tissue, sarcomere length, post-m
 | **Papain, bromelain, actinidin, zingibain** | In tests on beef proteins, actinidin was the most effective on myofibrillar proteins and zingibain on connective tissue. Papain and bromelain were the most active overall and the hardest to control. | [2] |
 | **Papain, bromelain and a 50:50 mix** | In beef semitendinosus steaks, papain and the mix gave more tender meat, with lower cook loss than bromelain alone; enzyme tenderising may still cost some yield | [7] |
 | **Pineapple by-products enriched in bromelain (10–20 mg tyrosine units per 100 g meat, 12–24 h, chilled)** | In silverside beef, hardness fell by about 41% even though refrigeration is not optimal for bromelain; marination yield rose, pH fell and colour was lighter | [17] |
-| **Seven commercial proteases injected into beef** | Only papain, zingibain, a bacterial protease and kiwifruit extract had an appreciable effect on objective tenderness at the highest doses; papain and actinidin had the most noticeable effect on collagen | [2] |
+| **Seven commercial proteases injected into beef** | Only papain, zingibain, a bacterial protease and kiwifruit extract had an appreciable effect on objective tenderness at the highest doses; papain and actinidin had the most noticeable effect on collagen in this injection trial (in vitro work found actinidin acts mainly on myofibrillar proteins) | [2] |
 | **Recombinant MD2 bromelain (0.01–0.1%)** | Shear force fell from 8.80 to 6.01–6.92 kg/cm² (Malaysian study) | [12] |
 | **Ginger (zingibain) injected into cow meat, then sous vide** | Shear force fell as zingibain level rose at 65 °C; collagen solubility rose | [6] |
 | **Ginger extract, bromelain and papain on brisket** | All increased collagen solubility and also cooking loss compared with untreated meat | [6] |
@@ -114,10 +114,10 @@ The components behind tenderness are connective tissue, sarcomere length, post-m
 | **Papaya leaf powder on spent chicken breast (Malaysian study)** | Lowest drip loss, cooking loss and shear force of the treatments, including a commercial tenderiser | [12] |
 | **Pineapple or ginger juice on culled dairy goat meat (30–90 min)** | Shear force fell from 6.46 kg to about 3.1–3.8 kg with pineapple juice and 3.7–4.7 kg with ginger juice | [12] |
 | **Calcium chloride (200 mM at 5% of weight) in beef** | Improved tenderness and reduced variation. Flavour differences were small in one study and absent in another. | [8] |
-| **Calcium chloride at 300 mM** | Bitter and metallic off-flavours reported | [8] |
+| **Calcium chloride at 300 mM** | Bitter and metallic off-flavours reported in earlier work (with injection at a higher level than 5%; **Verify** in the original papers) | [8] |
 | **Salt, STPP and bicarbonate injected into pork loin (to 110%)** | Bicarbonate-treated pork had an unusual porous structure, probably from carbon dioxide released in cooking, which may have helped reduce toughness | [11] |
 | **Low or high marinade pH (beef)** | Both increased water-binding and moisture and cut cook loss; changes were faster at low pH | [9] |
-| **Grape vinegar marinades on 9-year-old cow meat** | Lowered pH and cooking loss; proposed as a natural tenderiser | [9] |
+| **Fruit vinegar (black chokeberry, grape, hawthorn) marinades on 9-year-old cow meat** | Lowered pH and cooking loss; proposed as a natural tenderiser | [9] |
 | **Yoghurt acid whey (pH about 4.5)** | Improved tenderness of pork after 10–15 h, but not of chicken | [10] |
 
 #### E2. Controlling enzymes: tender, not mushy
@@ -141,7 +141,7 @@ The components behind tenderness are connective tissue, sarcomere length, post-m
 #### E4. Calcium chloride
 
 - **Mechanism.** Calcium activates the calpains, the meat's own tenderising enzymes [8].
-- **Dose.** Studies used 200 mM calcium chloride injected at 5% of meat weight. Higher strength (300 mM) gave bitter and metallic off-flavours [8].
+- **Dose.** Studies used 200 mM calcium chloride injected at 5% of meat weight. Earlier work at 300 mM gave bitter and metallic off-flavours [8]; compare the calcium delivered (concentration × injection level), not concentration alone.
 - **Timing.** Injection at day 14 after slaughter reduced shear force as effectively as at day 2 [8].
 - **Best fit.** Tough beef cuts and older animals, where it reduces variation in tenderness [8].
 - **Legal status in Malaysia** must be checked for each product category (H1).
@@ -160,8 +160,10 @@ The components behind tenderness are connective tissue, sarcomere length, post-m
 | **Spent hen, culled cows, buffalo, goat** | Enzymes (papain, bromelain, zingibain, papaya leaf) or calcium chloride | High connective tissue (I3) [6, 12] |
 | **Beef for stir-fry or satay strips** | Bicarbonate or starch "velveting" (Module 3), mild enzyme | Thin pieces, fast cooking |
 | **Slow-cooked curries and rendang** | Usually no enzyme; long moist cooking softens collagen | An enzyme adds to a long cook and can over-tenderise |
-| **Cooked, chilled or retorted products** | Avoid heat-stable papain | It can keep working during reheating [4] |
-| **Seafood** | Rarely tenderised; acids "cook" the surface | Fish and shellfish have little connective tissue |
+| **Cooked and chilled (reheated) products** | Avoid heat-stable papain | It can keep working during reheating [4] |
+| **Retorted products** | Trial papain doses carefully | The retort destroys papain, but it can over-soften meat during the slow heat-up |
+| **Fin fish** | Rarely tenderised; acids "cook" the surface | Little connective tissue |
+| **Squid, octopus, cuttlefish, abalone** | Often tenderised (alkaline soaks or enzymes) | Collagen-rich; trial carefully to avoid mushiness |
 
 ---
 
@@ -183,7 +185,7 @@ The components behind tenderness are connective tissue, sarcomere length, post-m
 | Spent hen curry chunks are tough | Papaya leaf powder, ginger or a mild enzyme in the marinade, plus enough cooking time | Connective tissue is the issue [6, 12] | Over-tenderising if cooking is also long; trial at the real cook |
 | Tough beef from older cattle, cut into steaks | Calcium chloride (200 mM at 5%) or zingibain | Calpain activation; collagen activity [6, 8] | Off-flavour above 200 mM; category permission (H1) |
 | Customer wants a "natural" tenderiser | Pineapple, papaya, kiwifruit or ginger as food ingredients | Recognisable on the label [12] | Variable activity between lots; standardise and test each lot |
-| Cooked, chilled product turns mushy after reheating | Remove papain; use actinidin or a heat-labile enzyme, or no enzyme | Papain survives cooking [4, 5] | Re-check tenderness without it |
+| Cooked, chilled product turns mushy after reheating | Remove papain; use actinidin or a heat-labile enzyme, or no enzyme | Papain survives cooking [4] | Actinidin can also stay active in meat at 60–65 °C [5]; re-check tenderness after the customer's reheating |
 | Raw marinated chicken turns soft by end of shelf life | Lower or remove the enzyme | Enzymes keep working in the pack (E2) | Test at the end of shelf life |
 | Customer wants an acid marinade for tenderness | Strong enough acid to take the meat well below pH 5, or none | Around pH 5, meat toughens on cooking [9] | Surface softening; sour taste; halal source of vinegar |
 | Stir-fry beef strips | Bicarbonate or starch velveting (Module 3) | Bicarbonate reduced toughness in injected pork [11]; thin pieces need only a short treatment | Soapy taste; pH and colour |
@@ -275,13 +277,13 @@ Halal production must be kept separate from non-halal products and free of najs 
 | Brine for 100 kg beef at 5% | 100 × 0.05 | 5 kg (about 5 L) |
 | CaCl₂ in that brine (anhydrous basis) | 5 × 22.2 | 111 g |
 | CaCl₂ in product | 111 g ÷ 105 kg | **about 0.11%** |
-| Calcium added per 100 g product | 0.11 g × 40.08 ÷ 110.98 | **about 38 mg** |
+| Calcium added per 100 g product | 0.106 g × 40.08 ÷ 110.98 | **about 38 mg** |
 | At 300 mM (the off-flavour level [8]) | 0.300 × 110.98 | 33.3 g per litre |
 
 **Lessons:**
 
-1. **Check the form.** Using the dihydrate weight for an anhydrous recipe, or the reverse, changes the dose by about a third.
-2. **Small margin to off-flavour.** 300 mM is only 1.5 times the studied level, so weigh accurately.
+1. **Check the form.** Using the dihydrate weight for an anhydrous recipe, or the reverse, overdoses by about a third (dihydrate weight of anhydrous salt) or underdoses by about a quarter (the reverse).
+2. **Watch the margin to off-flavour.** 300 mM is 1.5 times the studied concentration; the earlier off-flavour work also injected more brine, so compare total calcium delivered and weigh accurately.
 3. **Legality first** (H1). **Verify in trial.**
 
 #### I2. Dosing an enzyme by activity
@@ -293,7 +295,7 @@ Halal production must be kept separate from non-halal products and free of najs 
 | Target dose | Middle of 10–20 | 15 units per 100 g meat |
 | Powder needed per 100 g meat | 15 ÷ 1,500 | 0.01 g (0.01% of meat) |
 | Powder per 1,000 kg meat | 1,000,000 g × 0.0001 | **100 g** |
-| Powder in the marinade | 0.01 × (100 + 12) ÷ 12 | **about 0.093%** |
+| Powder in the marinade | 0.01 × 100 ÷ 12 (the dose is per raw meat, so divide by the pick-up only) | **about 0.083%** (check: 0.083% of 120 kg marinade = 100 g) |
 
 **Lessons:**
 
@@ -323,10 +325,10 @@ Halal production must be kept separate from non-halal products and free of najs 
 #### Key takeaways
 
 1. Toughness comes from the contractile proteins and from connective tissue. Choose a tenderiser that attacks the main cause.
-2. Papain and bromelain are powerful and hard to control. Actinidin acts mainly on myofibrillar proteins and zingibain on connective tissue.
+2. Papain and bromelain are powerful and hard to control. In vitro, actinidin acts mainly on myofibrillar proteins and zingibain on connective tissue.
 3. Enzymes work faster as meat heats and keep working in the pack. Papain can survive normal cooking. Set doses for the end of shelf life and the customer's real cooking.
 4. Acid tenderises only when it takes meat well below pH 5. Meat near pH 5 can cook up tougher.
-5. Calcium chloride at 200 mM injected at 5% tenderises beef through the calpains; 300 mM gave bitter, metallic flavours.
+5. Calcium chloride at 200 mM injected at 5% tenderises beef through the calpains; earlier work at 300 mM gave bitter, metallic flavours.
 6. Bicarbonate and phosphate raise pH and can reduce toughness, especially in thin pieces.
 7. Blade and needle tenderising carry surface bacteria inside. The US requires "mechanically tenderized" labels and validated cooking instructions.
 8. In Malaysia, Regulation 147 lists natural lactic acid and transglutaminase but no protease, calcium chloride or bicarbonate. Fruit, ginger and vinegar are foods. Confirm each with FSQD.
@@ -377,7 +379,7 @@ Halal production must be kept separate from non-halal products and free of najs 
 
 **Answer:** D) 300 mM
 
-**Explanation:** Studies used 200 mM at 5% of meat weight; 300 mM gave bitter and metallic off-flavours [8].
+**Explanation:** Studies used 200 mM at 5% of meat weight; earlier work at 300 mM gave bitter and metallic off-flavours [8].
 
 **Q5. What does the US require for raw needle- or blade-tenderised beef sold to households or restaurants?**
 
@@ -449,15 +451,15 @@ Halal production must be kept separate from non-halal products and free of najs 
 
 ### References
 
-1. Review of exogenous plant proteases in meat tenderization (2023): papain, bromelain and ficin most used; actinidin, zingibain and cucumin also studied; factors in tenderness; role of calpains in ageing. PubMed Central PMC10047955 (PMID 36981262), https://pmc.ncbi.nlm.nih.gov/articles/PMC10047955/.
+1. Application of plant proteases in meat tenderization: recent trends and future prospects (2023) *Foods* 12(6): 1336: papain, bromelain and ficin most used; actinidin, zingibain and cucumin also studied; factors in tenderness; role of calpains in ageing. PubMed Central PMC10047955 (PMID 36981262), https://pmc.ncbi.nlm.nih.gov/articles/PMC10047955/.
 2. Ha M., Bekhit A.E.-D.A., Carne A., Hopkins D.L. (2012) Characterisation of commercial papain, bromelain, actinidin and zingibain protease preparations and their activities toward meat proteins (results depend on the assay; actinidin most effective on myofibrils, zingibain on connective tissue; papain and bromelain most active), FAO AGRIS https://agris.fao.org/search/en/records/65df28630f3e94b9e5d5a3fe; Ha M., Bekhit A.E.-D., Carne A. (2014) Effects of L- and iso-ascorbic acid on meat protein hydrolyzing activity of four commercial plant and three microbial protease preparations, FAO AGRIS https://agris.fao.org/search/en/records/65de725663b8185d9ca8887c; Meat & Livestock Australia, report A.MPT.0021 (injection of commercial proteases into beef), https://www.mla.com.au/contentassets/2f5113f46b6943b4ae30b3d41ad535db/a.mpt.0021_final_report.pdf.
-3. Review of exogenous proteases for meat tenderisation (2016), *Cogent Food & Agriculture*, doi:10.1080/23311932.2016.1261780 (papain, bromelain, ficin and *Aspergillus oryzae* and *Bacillus subtilis* proteases approved as GRAS for meat use).
+3. Arshad M.S. et al. (2016) Plant and bacterial proteases: a key towards improving meat tenderization, a mini review. *Cogent Food & Agriculture* 2, doi:10.1080/23311932.2016.1261780 (papain, bromelain, ficin and *Aspergillus oryzae* and *Bacillus subtilis* proteases approved as GRAS for meat use).
 4. Enzyme control patents: US Patent 4,066,790, Canned meat products of improved tenderness (papain active at about 120–170 °F and inactivated only by prolonged boiling), https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4066790; US Patent 6,149,950, Meat tenderization (papain relatively heat-stable, allowing uncontrolled texture deterioration), https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6149950; US Patent 6,849,284, Meat tenderization with a thermolabile protease (broad-specificity enzymes give over-tenderised, mushy product), https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6849284; US Patent 7,250,184, Composition and method for tenderizing meat (blends of bromelain, ficin, papain and actinidin), https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7250184.
 5. Actinidin treatment and sous vide cooking: thermal inactivation of actinidin in kiwifruit extract (under 5 minutes at 60–65 °C alone; up to 24 hours in meat mixtures). Thesis, Massey University, https://mro.massey.ac.nz/bitstreams/006c3c41-8f24-428b-b402-88c1b4247c20/download.
 6. Ginger (zingibain) studies: characterisation of ginger rhizome protease (optimum pH about 5.0 and 60 °C on albumin; rapid denaturation at 70 °C; salt up to 10% reduced activity on collagen by about 20%), CiNii record https://cir.nii.ac.jp/crid/1361981470936276352; Naveena B.M., Mendiratta S.K., Anjaneyulu A.S.R. (2004) Tenderization of buffalo meat using plant proteases from *Cucumis trigonus* Roxb (kachri) and *Zingiber officinale* Roscoe (ginger rhizome), FAO AGRIS https://agris.fao.org/search/en/records/65dfb06a7c7033e84beebad4; Improving tenderness and quality of M. biceps femoris from older cows through concentrate feeding, zingibain protease and sous vide cooking (2021) *Meat Science* 180: 108563, doi:10.1016/j.meatsci.2021.108563, PubMed 34044229; ginger extract, bromelain and papain on beef brisket (collagen solubility and cooking loss increased), PubMed Central PMC5932962.
 7. Papain, bromelain and papain/bromelain (50:50) tenderisation of beef M. semitendinosus steaks for older consumers. University College Cork, https://cora.ucc.ie/bitstream/10468/4996/1/4153.pdf.
-8. Calcium chloride: Wheeler T.L., Koohmaraie M., Lansdell J.L., Siragusa G.R., Miller M.F. (1993) Effects of postmortem injection time, injection level, and concentration of calcium chloride on beef quality traits. *Journal of Animal Science* 71(11): 2965–2974 (cites earlier work in which 300 mM gave bitter and metallic off-flavours), https://www.ars.usda.gov/ARSUserFiles/30400510/1993712965.pdf; Lansdell J.L., Miller M.F., Wheeler T.L., Koohmaraie M., Ramsey C.B. Postmortem injection of calcium chloride effects on beef quality traits (200 mM at 5%; no off-flavour); Wheeler T.L., Koohmaraie M., Shackelford S.D. (1997) Effect of postmortem injection time and postinjection aging time on the calcium-activated tenderization process in beef. *Journal of Animal Science* 75: 2652–2660 (200 mM at 5%; day 14 injection as effective as day 2).
-9. Acid marination: Oreskovich D.C., Bechtel P.J., McKeith F.K., Novakofski J., Basgall E.J. (1992) Marinade pH affects textural properties of beef. *Journal of Food Science* 57: 305–311, doi:10.1111/j.1365-2621.1992.tb05482.x; Rao M.V., Gault N.F.S. (1990) Acetic acid marinading: the rheological characteristics of some raw and cooked beef muscles which contribute to changes in meat tenderness. *Journal of Texture Studies* 21: 455–477; grape vinegar marinades on meat from 9-year-old Holstein cows, PubMed Central PMC10563726; Effect of verjuice (*Vitis vinifera* L.) on physicochemical and textural properties of beef M. biceps femoris, PubMed 39139932.
+8. Calcium chloride: Wheeler T.L., Koohmaraie M., Lansdell J.L., Siragusa G.R., Miller M.F. (1993) Effects of postmortem injection time, injection level, and concentration of calcium chloride on beef quality traits. *Journal of Animal Science* 71(11): 2965–2974 (cites earlier work in which 300 mM gave bitter and metallic off-flavours), https://www.ars.usda.gov/ARSUserFiles/30400510/1993712965.pdf; Lansdell J.L., Miller M.F., Wheeler T.L., Koohmaraie M., Ramsey C.B. (1995) Postmortem injection of calcium chloride effects on beef quality traits. *Journal of Animal Science* 73: 1735–1740 (200 mM at 5%; no off-flavour); Wheeler T.L., Koohmaraie M., Shackelford S.D. (1997) Effect of postmortem injection time and postinjection aging time on the calcium-activated tenderization process in beef. *Journal of Animal Science* 75: 2652–2660 (200 mM at 5%; day 14 injection as effective as day 2).
+9. Acid marination: Oreskovich D.C., Bechtel P.J., McKeith F.K., Novakofski J., Basgall E.J. (1992) Marinade pH affects textural properties of beef. *Journal of Food Science* 57: 305–311, doi:10.1111/j.1365-2621.1992.tb05482.x; Rao M.V., Gault N.F.S. (1990) Acetic acid marinading: the rheological characteristics of some raw and cooked beef muscles which contribute to changes in meat tenderness. *Journal of Texture Studies* 21: 455–477; Improving the textural and microstructural quality of cow meat by black chokeberry, grape, and hawthorn vinegar-based marination (2023) *Food Science & Nutrition*, PubMed Central PMC10563726; Effect of verjuice (*Vitis vinifera* L.) on physicochemical and textural properties of beef M. biceps femoris, PubMed 39139932.
 10. Yoghurt acid whey: Simitzis P. et al. (2021) A note on the effects of yoghurt acid whey marination on the tenderness and oxidative stability of different meat types. *Foods* 10(11): 2557, doi:10.3390/foods10112557; Karageorgou A. et al. (2023) The effects of yoghurt acid whey marination on quality parameters of pork and chicken meat. *Foods* 12(12): 2360, doi:10.3390/foods12122360; Karageorgou A. et al. (2025) Yoghurt acid whey marination – the case of lamb and beef meat. *Journal of the Hellenic Veterinary Medical Society* 75(4).
 11. Sheard P.R., Tali A. (2004) Injection of salt, tripolyphosphate and bicarbonate marinade solutions to improve the yield and tenderness of cooked pork loin. *Meat Science* 68(2): 305–311, doi:10.1016/j.meatsci.2004.03.012.
 12. Local and fruit tenderisers: Aghwan Z.A., Roslan N.F., Ab Aziz M.F., Sazili A.Q. (2019) Meat quality and sensory attributes of Pectoralis major muscle in spent chicken subjected to different marination methods (papaya leaves; Universiti Putra Malaysia), FAO AGRIS https://agris.fao.org/search/en/records/647480e42d3f560f80b18da5; Tenderness and physicochemical characteristics of meat treated by recombinant bromelain of MD2 pineapple (Universiti Malaysia Sabah), https://eprints.ums.edu.my/id/eprint/38140/1/ABSTRACT.pdf; Physicochemical properties and tenderness analysis of bovine meat using proteolytic enzymes extracted from pineapple and jackfruit by-products (Universiti Malaysia Pahang), https://core.ac.uk/download/528254682.pdf; marinated culled dairy goat meat with pineapple and ginger juices, PubMed Central PMC7813963.

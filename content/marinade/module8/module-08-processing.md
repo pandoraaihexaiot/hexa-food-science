@@ -121,7 +121,7 @@ Injection and tumbling are in Module 1; binders in Module 3; HACCP in Module 9.
 - **Instant lethality.** Under the 1999 guideline for cooked beef products, the required lethality is achieved instantly when the internal temperature reaches 158 °F (70 °C) or above [8]. For consumers, a US expert committee recommended a single endpoint of 165 °F (74 °C) for poultry, with no time requirement [8].
 - **Humidity matters.** Dry heat can dry the surface before bacteria are killed; FSIS guidance includes humidity provisions for cooking poultry [8].
 - **Malaysia.** Malaysian rules do not publish equivalent time–temperature tables; customers base cooking on their HACCP plans and validation (Module 9). **Verify** the customer's validated process.
-- **Par-fried is not ready-to-eat.** A par-fried, frozen product must be fully cooked by the user. It needs clear, validated cooking instructions (Module 4, H2).
+- **Par-fried only is not ready-to-eat.** A product that is only par-fried, and not fully cooked in the plant, must be fully cooked by the user. It needs clear, validated cooking instructions (Module 4, H2).
 
 #### E3. Frying
 
@@ -135,7 +135,7 @@ Injection and tumbling are in Module 1; binders in Module 3; HACCP in Module 9.
 - **US stabilisation guideline (1999 Appendix B).** The product's maximum internal temperature should not stay between 130 °F (54.4 °C) and 80 °F (26.7 °C) for more than 1.5 hours, nor between 80 °F and 40 °F (4.4 °C) for more than 5 hours [8]. The concern is growth of *Clostridium perfringens*. FSIS revised this guideline in 2021, so customers should check the current version [8].
 - **Canada** lists the same parameters as options [9].
 - **Crispness after cooling.** Vacuum cooling kept pre-fried chicken nuggets crisper than air cooling, even after frozen storage and microwave reheating [6].
-- **Freezing.** Freeze quickly and keep frozen products at −18 °C or colder (Codex fish sticks standard; Malaysian Regulation 143 for frozen meat) [11, 12].
+- **Freezing.** Freeze quickly. Codex requires −18 °C or colder at the thermal centre for breaded fish products [11], and Malaysian Regulation 143 requires frozen meat to be kept below −18 °C [12].
 
 #### E5. Formed products
 
@@ -187,7 +187,7 @@ Injection and tumbling are in Module 1; binders in Module 3; HACCP in Module 9.
 | Blisters or air pockets under the coating | Surface moisture turning to steam; batter too thin | Drain; adjust batter viscosity; check predust |
 | Dark coating, undercooked centre | Too much sugar; fryer too hot | Cut sugar; lower temperature; lengthen cook |
 | Pale coating | Fryer too cool; low sugar; old oil changed | Check fryer temperature and oil; add reducing sugar to batter |
-| High oil content | Low fry temperature with long time; batter recipe; degraded oil [6, 7] | Optimise time and temperature; hydrocolloids; change oil |
+| High oil content | Fry time too long; temperature not optimised (in one nugget study, higher temperature raised coating fat [6]); batter recipe; degraded oil [6, 7] | Optimise time and temperature; hydrocolloids; change oil |
 | Batter viscosity drifts during the run | Marinade drip; warming; settling | Monitor viscosity; cool batter; refresh batches |
 | Coating pick-up varies | Viscosity changes; uneven predust; belt speed | Standardise and record settings |
 | Formed product crumbles | Too little protein extraction; warm meat | Longer mixing at cold temperature; check salt (E5) |
@@ -208,8 +208,8 @@ Injection and tumbling are in Module 1; binders in Module 3; HACCP in Module 9.
 
 #### H2. Export and customer standards
 
-- **United States.** 7.0-log *Salmonella* lethality for cooked poultry and 6.5-log for cooked beef; stabilisation (cooling) guidance; both revised in 2021 [8].
-- **Codex.** The standard for quick-frozen breaded or battered fish sticks, portions and fillets requires the product to reach −18 °C or colder at the thermal centre and to stay deep-frozen [11]. Codex hygiene codes for meat apply to all products (CXC 58-2005) [14].
+- **United States.** 7.0-log *Salmonella* lethality for cooked poultry and 6.5-log for cooked beef (performance standards set in 1999); FSIS reissued its cooking (Appendix A) and stabilisation (Appendix B) guidelines in December 2021 [8].
+- **Codex.** The standard for quick-frozen breaded or battered fish sticks, portions and fillets requires the product to reach −18 °C or colder at the thermal centre and to stay deep-frozen [11]. Codex hygiene codes also apply: the Code of Hygienic Practice for Meat (CXC 58-2005) for meat and poultry products, and the Code of Practice for Fish and Fishery Products (CXC 52-2003) for coated seafood [14].
 - **Frying oil.** Several countries limit total polar compounds in used frying oil (about 25–27%) [7]. **Verify** any Malaysian or customer limit.
 
 #### H3. Halal and allergens
@@ -263,7 +263,7 @@ Injection and tumbling are in Module 1; binders in Module 3; HACCP in Module 9.
 
 #### I3. Meat content of a formed, coated nugget
 
-**Situation:** a nugget mix contains 70% chicken meat, 1.5% salt, 0.3% STPP, 2% soy protein, 3% starch, 1% seasoning and 22.2% water. The formed nuggets then take a 25% coating pick-up. Levels are illustrative.
+**Situation:** a nugget mix contains 70% chicken meat, 1.5% salt, 0.3% STPP, 2% soy protein, 3% starch, 1% seasoning and 22.2% water. The formed nuggets then take a 25% coating pick-up, measured on the uncoated weight. Levels are illustrative.
 
 | Step | Calculation | Result |
 |---|---|---|
@@ -274,7 +274,7 @@ Injection and tumbling are in Module 1; binders in Module 3; HACCP in Module 9.
 
 **Lessons:**
 
-1. **Coating can take a product below 65% meat.** Ask FSQD whether the limit applies to the coated product. **Verify.**
+1. **Coating can take a product below 65% meat.** Ask FSQD whether the limit applies to the coated product. **Verify.** Also confirm how the customer states pick-up: 25% on the uncoated weight gives 56% meat, but a coating that is 25% of the finished weight gives 52.5% (70 × 0.75).
 2. **Phosphate.** Check total phosphorus against the 0.3% P₂O₅ limit, including natural phosphorus (Module 2).
 3. **Allergens.** Soy in the mix, and usually wheat, egg or milk in the coating (H3).
 
@@ -385,7 +385,7 @@ Injection and tumbling are in Module 1; binders in Module 3; HACCP in Module 9.
 
 **Explanation:** Sugar speeds browning in hot oil (Module 6).
 
-**Q9. A nugget mix contains 70% meat and then takes a 25% coating pick-up. What is the meat content of the coated product?**
+**Q9. A nugget mix contains 70% meat and then takes a 25% coating pick-up (on the uncoated weight). What is the meat content of the coated product?**
 
 - A) 70%
 - B) 65%
@@ -417,11 +417,11 @@ Injection and tumbling are in Module 1; binders in Module 3; HACCP in Module 9.
 4. Labropoulos A.E., Varzakas T., Anestis S., Kostas T., Panagiotou P. (2013) Preparation, storage and distribution of coated and uncoated chicken meat products (protein-enriched batters crisper with better adhesion; modified corn starches improved yield), FAO AGRIS https://agris.fao.org/search/ru/records/65df69900f3e94b9e5d84922.
 5. Corey M.L., Gerdes D.L., Grodner R.M. (1987) Influence of frozen storage and phosphate predips on coating adhesion in breaded fish portions. *Journal of Food Science* 52: 297–299 (cited in [3]; not read for this module).
 6. Frying and coated products: The effect of different frying temperature on moisture and fat content of fried coated chicken nuggets (2006). *Sains Malaysiana* 35(1): 89–93, https://www.ukm.my/jsm/english_journals/vol35num1_2006/vol35num1_06page89-93.html; WATTPoultry, Increasing yield and improving quality in fried poultry products (batter viscosity, par-fry time and temperature, oil management), https://www.wattagnet.com/articles/8498-increasing-yield-and-improving-quality-in-fried-poultry-products; Oloruntoba D. (2020) Development of crispiness in batter coated chicken nuggets during post frying holding. MSc thesis, McGill University (hydrocolloids reduced fat uptake), https://escholarship.mcgill.ca/downloads/vd66w462f; Song X., Luan Y., Wang Y., Song Z., Liu B. (2022) Vacuum cooling treatment can improve the texture properties of frozen pre-fried chicken nuggets compared with air cooling, FAO AGRIS https://agris.fao.org/search/en/records/65df5c7863b8185d9cac69d4.
-7. Frying oil: Regulation of used frying fats and validity of quick tests for discarding the fats. *Grasas y Aceites* (polar compound limits: France 27%, Germany, Italy and Spain 25%), https://grasasyaceites.revistas.csic.es/index.php/grasasyaceites/article/download/735/748/748; Food Safety and Standards Authority of India, Repurpose Used Cooking Oil (total polar compounds limit 25%), https://www.fssai.gov.in/ruco; study of frying oil management in catering services (175 °C maximum recommended frying temperature), https://core.ac.uk/download/499993807.pdf.
+7. Frying oil: Regulation of used frying fats and validity of quick tests for discarding the fats. *Grasas y Aceites* (Table I, polar compound limits: Belgium, France, Italy and Spain 25%; Germany 24%; Austria 27%), https://grasasyaceites.revistas.csic.es/index.php/grasasyaceites/article/download/735/748/748; Food Safety and Standards Authority of India, Repurpose Used Cooking Oil (total polar compounds limit 25%), https://www.fssai.gov.in/ruco; study of frying oil management in catering services (175 °C maximum recommended frying temperature), https://core.ac.uk/download/499993807.pdf.
 8. US FSIS cooking and cooling: Performance standards for the production of certain meat and poultry products, final rule, *Federal Register* 64(3), 6 January 1999 (7-log *Salmonella* lethality for cooked poultry; 6.5-log for cooked beef), https://www.govinfo.gov/content/pkg/FR-1999-01-06/html/99-32.htm; Appendix A to compliance guidelines (1999) (lethality achieved instantly at 158 °F or above), https://www.canr.msu.edu/smprv/uploads/files/Appendix_A_and_Compliance_Guidelines.pdf; Appendix B, Compliance guidelines for cooling heat-treated meat and poultry products (1999), https://cybercemetery.unt.edu/archive/oilspill/20130213202602/http:/www.fsis.usda.gov/PDF/95-033F_Appendix_B.pdf; FSIS Cooking Guideline (Revised Appendix A) and Stabilization Guideline (Revised Appendix B), December 2021, https://www.fsis.usda.gov/sites/default/files/media_file/2021-12/Appendix-A.pdf and https://www.fsis.usda.gov/sites/default/files/media_file/2021-12/Appendix-B.pdf; FSIS *Salmonella* compliance guidelines for small and very small establishments (use of humidity for poultry products), https://www.fsis.usda.gov/sites/default/files/import/Salmonella-Compliance-Guideline-SVSP-RTE-Appendix-A.pdf; National Advisory Committee on Microbiological Criteria for Foods (2006) Consumer guidelines for the safe cooking of poultry products (165 °F endpoint), https://webarchive.library.unt.edu/web/20130220141024/http:/www.fsis.usda.gov/PDF/NACMCF_Report_Safe_Cooking_Poultry_032406.pdf.
 9. Canadian Food Inspection Agency. Preventive control recommendations for cooling heat processed meat products, https://inspection.canada.ca/en/preventive-controls/meat/cooling-heat-processed.
 10. Formed products: Thesis, Michigan State University, on factors affecting meat binding: mechanical action, ionic strength, pH, temperature, vacuum and preblending (binding ability reached a maximum at 8 minutes of mixing in one cited study), https://d.lib.msu.edu/etd/18156/FULL_TEXT/view; US Patent 4,332,823, Fabricated meat and meat by-products and process (salt-extracted protein coats particles and binds them), https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4332823; Effects of ultrasound on chicken breast meat batters with 1–2% salt, PubMed Central PMC4397282.
-11. Coated seafood: Codex Alimentarius. Standard for quick frozen fish sticks (fish fingers), fish portions and fish fillets – breaded or in batter, CODEX STAN 166-1989 (−18 °C or colder at the thermal centre), https://alimentosargentinos.magyp.gob.ar/contenido/marco/Codex_Alimentarius/normativa/fao/cx_166e.pdf; Prakasan S. (2023) Battered and breaded fish products. In *Treatise on Fisheries Harvest and Post-Harvest Technologies*, ICAR, https://krishi.icar.gov.in/jspui/bitstream/123456789/83225/1/11.%20Battered%20and%20Breaded%20Fish%20Products.pdf.
+11. Coated seafood: Codex Alimentarius. Standard for quick frozen fish sticks (fish fingers), fish portions and fish fillets – breaded or in batter, CXS 166-1989, as amended (−18 °C or colder at the thermal centre), https://www.fao.org/input/download/standards/112/CXS_166e_2014.pdf; check the latest version on the Codex site; Prakasan S. (2023) Battered and breaded fish products. In *Treatise on Fisheries Harvest and Post-Harvest Technologies*, ICAR, https://krishi.icar.gov.in/jspui/bitstream/123456789/83225/1/11.%20Battered%20and%20Breaded%20Fish%20Products.pdf.
 12. Malaysia. Food Regulations 1985 [P.U.(A) 437/85], as amended: Regulations 11(1)(ea), 11(5), 143 and 147, https://www.importlicensing.wto.org/sites/default/files/members/91/Regulation%20No.437%20-%20Food%201985_01.01.2014.pdf; Food Hygiene Regulations 2009 [P.U.(A) 95/2009], https://faolex.fao.org/docs/pdf/mal91581.pdf. Confirm against the official FSQD text.
 13. Department of Standards Malaysia. MS 1500:2019 Halal food – General requirements; JAKIM. Manual Procedure for Malaysia Halal Certification (Domestic) 2020.
-14. Codex Alimentarius. Code of hygienic practice for meat, CXC 58-2005.
+14. Codex Alimentarius. Code of hygienic practice for meat, CXC 58-2005; Code of practice for fish and fishery products, CXC 52-2003.

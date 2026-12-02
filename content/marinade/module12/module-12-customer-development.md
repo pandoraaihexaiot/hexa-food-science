@@ -29,15 +29,15 @@
 |---|---|
 | **Chicken available for consumption** | 54.4 kg per person per year in 2025 (DOSM) [1] |
 | **Poultry meat consumption (OECD estimate)** | 32.22 kg per person in 2025; the OECD and DOSM measure differently, so use one source consistently [1] |
-| **Chicken self-sufficiency** | About 91% to 93%; the National Agrofood Policy 2.0 targets 140% poultry self-sufficiency by 2030 [1] |
+| **Chicken self-sufficiency** | About 91% to 93% (DOSM: 91.8% in 2025); the National Agrofood Policy 2.0 targets 140% poultry self-sufficiency by 2030 [1] |
 | **Feed dependence** | Maize self-sufficiency is about 0.2%; soybean and soybean meal are effectively all imported [1] |
-| **Chicken prices** | Subsidies and price controls on chicken ended on 1 November 2023; the ceiling had been RM9.40 per kg [2] |
+| **Chicken prices** | Subsidies and price controls on chicken ended on 1 November 2023; the ceiling for standard chicken had been RM9.40 per kg [2] |
 
 **What this means for HEXA:**
 
 - **Chicken is the main volume.** Most marinade demand will be for chicken, followed by seafood, beef and lamb.
 - **Raw material costs move with feed prices.** Customers care about yield and cost per kilogram of finished product, not just the price of the marinade.
-- **Prices are now market-driven.** Since controls ended, processors compete more on value-added products.
+- **Prices are now market-driven.** Value-added products earn processors better margins (A2), and analysts see them as a growth area [1, 3].
 
 #### A2. Types of customer
 
@@ -88,7 +88,7 @@ Product development usually runs as a **stage-gate** process: work in stages, wi
 | **Cooking** | Raw for consumer cooking, or cooked in the plant (oven, fryer, grill, smokehouse); cooking temperature and core temperature |
 | **Storage and packaging** | Chilled or frozen; vacuum, MAP or tray; shelf-life target (Module 7) |
 | **Flavour** | Target profile; benchmark product; heat level; colour |
-| **Claims and restrictions** | Halal (required); no added MSG; reduced sodium; no phosphates; "natural" or clean label; allergens to avoid |
+| **Claims and restrictions** | Halal (expected by almost all Malaysian customers; legally voluntary but protected once claimed, Module 10); no added MSG; reduced sodium; no phosphates; "natural" or clean label; allergens to avoid |
 | **Regulatory** | Product category (Regulation 141, 147 or 160); export markets (Module 10) |
 | **Commercial** | Target cost per kilogram of finished product; volumes; launch date; pack size for the marinade |
 | **Equipment** | Injector type and needle size; tumbler capacity; mixer for brine; filter mesh |
@@ -128,7 +128,7 @@ Customers' QA and halal teams approve a new marinade only when the documentation
 | **Nutrition data** | Per 100 g of marinade, including sodium, so the customer can calculate their panel |
 | **Food safety certificates** | For example HACCP, MeSTI, ISO 22000 or FSSC 22000, as held |
 | **Country of origin and GMO status** | Where customers or export markets ask |
-| **Change notification commitment** | HEXA will notify the customer before changing the formula, a key supplier or the site (E6) |
+| **Change notification commitment** | HEXA will notify the customer before changing the formula, a key supplier, the halal status of an input or the site (E6) |
 
 **Keep it current:** track expiry dates of halal and food safety certificates, and send renewals before customers ask.
 
@@ -181,10 +181,10 @@ Customers' QA and halal teams approve a new marinade only when the documentation
 
 | Trend | Evidence | What HEXA can offer |
 |---|---|---|
-| **Salt reduction** | Malaysia's Salt Reduction Strategy 2021–2025 aims for an average salt intake of 6.0 g a day by 2025, and works through monitoring, awareness and product reformulation [5] | Reduced-sodium marinades (Module 5); sodium data at the stated pick-up |
+| **Salt reduction** | Malaysia's Salt Reduction Strategy 2021–2025 aimed for an average salt intake of 6.0 g a day by 2025, working through monitoring, awareness and product reformulation [5]. **Verify** whether a successor policy now applies | Reduced-sodium marinades (Module 5); sodium data at the stated pick-up |
 | **Value and affordability** | Malaysian consumers are prioritising affordability, flavour and health in 2026 [6] | Yield-improving systems; cost-in-use (E1) |
 | **Local flavours** | Launches that reflect local culinary heritage are driving innovation in Malaysian cooking products [6] | Rendang, berempah, satay, percik and other local profiles |
-| **Spicy and citrus** | Mintel data cited by Kerry show spicy-citrus combinations growing at 42% a year in Southeast Asia (2023–2025) [6] | Chilli-lime, sambal-calamansi, lemongrass-chilli profiles |
+| **Spicy and citrus** | A 2026 Kerry Southeast Asia press release, citing Mintel data, says spicy-citrus combinations growing at 42% a year in Southeast Asia (2023–2025) [6] | Chilli-lime, sambal-calamansi, lemongrass-chilli profiles |
 | **Korean flavours** | Euromonitor flags Korean flavours as worth watching in 2026 [6], though in Malaysia Korean fried chicken no longer feels new [6] | Soy-garlic and gochujang-style profiles as part of a range, not the whole range |
 | **Convenience** | Busy lifestyles keep demand steady for convenient foods such as ready meals and sauces [6] | Marinades for raw marinated and cooked ready-to-eat products |
 
@@ -233,7 +233,7 @@ Customers' QA and halal teams approve a new marinade only when the documentation
 | Customer focuses on marinade price | Cost-in-use per kg of finished product (E1) | Shows the value of yield | Use the customer's own meat cost and measured yields |
 | Bench samples approved | Plant trial with a control and agreed success criteria (B3) | Scale effects appear only on the line | Run at full operating conditions |
 | Customer's QA asks for documents | Send the full documentation pack (C) | Approval is often the slowest step | Check certificate expiry dates |
-| Customer wants a reduced-sodium product | Reduced-sodium system with sodium data at the stated pick-up (E3) | Supports the national salt reduction strategy | Check flavour with a triangle test (Module 11) |
+| Customer wants a reduced-sodium product | Reduced-sodium system with sodium data at the stated pick-up (E3) | Supports national salt reduction policy | Check flavour with a triangle test (Module 11) |
 | HEXA must change a raw material | Formal change notification before the change (E6) | Customers may need to re-approve | Include halal and allergen status of the new material |
 | Complaint received | Structured investigation (E6) | Finds the real cause and keeps trust | Check the customer's process as well as HEXA's lot |
 
@@ -260,7 +260,8 @@ Customers' QA and halal teams approve a new marinade only when the documentation
 
 | Area | Customer | HEXA |
 |---|---|---|
-| **Finished product label** | Legally responsible for the label and product category | Provides accurate ingredient, allergen, additive and nutrition data |
+| **Finished product label** | Primarily responsible for its own label and product category | Provides accurate ingredient, allergen, additive and nutrition data |
+| **HEXA's own product** | Checks incoming labels and certificates | Legally responsible for its own marinade labels and any halal description it uses (Module 10) |
 | **Additive limits** | Ensures the finished product complies at its actual pick-up | Provides levels at the stated pick-up (Module 10, I1) |
 | **Halal** | Holds certification for its product and site | Supplies halal-certified marinades and inputs; notifies changes |
 | **Food safety** | Runs HACCP for the finished product (Module 9) | Supplies safe marinades with COAs; supports validation |
@@ -286,7 +287,7 @@ Customers' QA and halal teams approve a new marinade only when the documentation
 | Marinade cost per kg raw meat | RM0.108 | RM0.196 |
 | Input cost per kg raw meat | RM13.108 | RM13.196 |
 | Overall yield (cooked kg per kg raw meat) | 0.98 | 1.03 |
-| **Cost per kg cooked product** | **RM13.38** | **RM12.81** |
+| **Cost per kg cooked product** | **RM13.376** | **RM12.812** |
 
 **Results:**
 
@@ -311,7 +312,7 @@ Customers' QA and halal teams approve a new marinade only when the documentation
 
 | Trial plan item | Content |
 |---|---|
-| Success criteria | Pick-up 10% ± 1%; drip after thawing at most 3%; flavour matches the approved bench sample in a triangle test (Module 11) |
+| Success criteria | Pick-up 10% ± 1%; drip after thawing at most 3%; no detectable difference from the approved bench sample in a triangle similarity test (Module 11, E6) |
 | Control | Current product, same raw drumsticks |
 | Tests | Pick-up, thaw drip, fried colour, sensory, salt and sodium |
 | Next gate | Shelf-life study at −18 °C; label check |
@@ -424,7 +425,7 @@ Customers' QA and halal teams approve a new marinade only when the documentation
 
 **Answer:** A) The customer (the manufacturer of the finished product)
 
-**Explanation:** HEXA supplies accurate data; the customer owns the label (H).
+**Explanation:** The customer is primarily responsible for its finished product label; HEXA supplies accurate data and remains responsible for its own marinade labels and halal claims (H).
 
 **Q8. What is the first step of a complaint investigation?**
 
@@ -446,7 +447,7 @@ Customers' QA and halal teams approve a new marinade only when the documentation
 
 **Answer:** B) Customer QA and halal approval is often the slowest step
 
-**Explanation:** Early documents prevent delays at launch (C).
+**Explanation:** Approval is often the slowest step, so sending documents early prevents delays at launch (C, F).
 
 **Q10. What should HEXA do before receiving a customer's formulas and launch plans?**
 
@@ -465,9 +466,9 @@ Customers' QA and halal teams approve a new marinade only when the documentation
 
 1. Malaysian market: Department of Statistics Malaysia (2026) Supply and utilization accounts, selected agricultural commodities, Malaysia 2025 (chicken availability 54.4 kg per person), https://www.dosm.gov.my/portal-main/release-content/supply-and-utilization-accounts-selected-agricultural-commodities-malaysia-2025; Statista, citing OECD (2025), Per capita consumption of poultry meat in Malaysia, https://statista.com/statistics/757983/malaysia-poultry-consumption-per-capita; The Star (21 October 2026) Malaysia's poultry sector to stay resilient on steady demand, domestic production base – MBSB IB, https://www.thestar.com.my/business/business-news/2026/10/21/malaysia039s-poultry-sector-to-stay-resilient-on-steady-demand-domestic-production-base--mbsb-ib; The Star (22 October 2026) Poultry outlook hinges on imported feed costs, https://www.thestar.com.my/business/business-news/2026/10/22/poultry-outlook-hinges-on-imported-feed-costs.
 2. Chicken price controls: Malaysia Competition Commission (2 November 2023) MyCC monitors chicken industry, https://www.mycc.gov.my/announcement/mycc-monitors-chicken-industry; Malay Mail (30 October 2023) Chicken subsidy to be discontinued on November 1, https://www.malaymail.com/news/malaysia/2023/10/30/mat-sabu-chicken-subsidy-to-be-discontinued-on-november-1-will-sustain-local-industry/99149.
-3. Industry: Leong Hup International, Livestock production (brands for sausages, nuggets and marinated meat), https://leonghup.listedcompany.com/business_livestock.html; The Edge Malaysia, Poultry firms count on nuggets and sausages, feed sales for growth, https://theedgemalaysia.com/article/poultry-firms-count-nuggets-and-sausages-feed-sales-growth; Ken Research, Malaysia poultry producers market (vertically integrated groups), https://www.kenresearch.com/competition-benchmarking/malaysia-poultry-producers-market.
+3. Industry: Leong Hup International, Livestock production (brands for sausages, nuggets and marinated meat), https://leonghup.listedcompany.com/business_livestock.html; The Edge Financial Daily (13 April 2020) Poultry firms count on nuggets and sausages to feed sales growth, https://theedgemalaysia.com/article/poultry-firms-count-nuggets-and-sausages-feed-sales-growth; Ken Research, Malaysia poultry producers market (vertically integrated groups), https://www.kenresearch.com/competition-benchmarking/malaysia-poultry-producers-market.
 4. Product development: Iowa State University, Food product development, Chapter 1 (stage and gate), https://iastate.pressbooks.pub/foodproductdevelopment/chapter/chapter-1/; Institute of Food Technologists, Formulating for new product scale-up, https://www.ift.org/food-technology-magazine/formulating-for-new-product-scale-up.
 5. Salt reduction: Harun, Z. et al. (2024) Salt reduction policy for out of home sectors: a supplementary document for the salt reduction strategy to prevent and control NCDs in Malaysia 2021–2025, Health Research Policy and Systems 22:49, https://health-policy-systems.biomedcentral.com/articles/10.1186/s12961-024-01124-8; Malay Mail (12 May 2022) Health Ministry launches strategy to get Malaysians to eat less salt, https://www.malaymail.com/news/malaysia/2022/05/12/health-ministry-launches-strategy-to-get-malaysians-to-eat-less-salt-by202/2058538.
-6. Trends: Innova Market Insights (2026) Food market trends in Malaysia, https://www.innovamarketinsights.com/?p=66430; Euromonitor (November 2026) Cooking ingredients and meals in Malaysia, https://www.euromonitor.com/cooking-ingredients-and-meals-in-malaysia/report; Euromonitor (April 2026) Top five trends shaping the cooking ingredients and meals industry in 2026, https://www.euromonitor.com/article/top-five-trends-shaping-the-cooking-ingredients-and-meals-industry-in-2026; theSun (2026) Exploring the 2020s Malaysian food trends that fizzled out, https://thesun.my/lifestyle/food-beverage/2020s-malaysian-food-trends/; Utusan Malaysia / PR Newswire (2026) citrus and spice flavour pairings (Mintel GNPD data), https://www.utusan.com.my/?p=1273945.
+6. Trends: Innova Market Insights (2026) Food market trends in Malaysia, https://www.innovamarketinsights.com/?p=66430; Euromonitor (November 2026) Cooking ingredients and meals in Malaysia, https://www.euromonitor.com/cooking-ingredients-and-meals-in-malaysia/report; Euromonitor (April 2026) Top five trends shaping the cooking ingredients and meals industry in 2026, https://www.euromonitor.com/article/top-five-trends-shaping-the-cooking-ingredients-and-meals-industry-in-2026; theSun (2026) Exploring the 2020s Malaysian food trends that fizzled out, https://thesun.my/lifestyle/food-beverage/2020s-malaysian-food-trends/; Kerry Southeast Asia (2026) press release on citrus and spice flavour pairings, citing Mintel GNPD data, via Utusan Malaysia / PR Newswire, https://www.utusan.com.my/?p=1273945.
 7. Malaysia. Food Regulations 1985, as amended (WTO-hosted consolidation to January 2014), https://www.importlicensing.wto.org/sites/default/files/members/91/Regulation%20No.437%20-%20Food%201985_01.01.2014.pdf.
 8. Department of Standards Malaysia. MS 1500:2019 Halal food – General requirements.
