@@ -1,0 +1,311 @@
+{
+  "modules": [
+    {
+      "id": "preservation",
+      "number": 7,
+      "title": "Module 7: Preservation, Antioxidants and Shelf Life",
+      "version": "2026-12-02",
+      "intro_markdown": "**Scope:** how marinated meat and seafood spoil, and how marinade ingredients, packaging and temperature change shelf life. It covers:\n\n- **Spoilage:** which bacteria spoil marinated products, and how a marinade shifts them.\n- **Antimicrobial ingredients:** organic acid salts, buffered vinegar, and \"natural\" marinades based on fruit juice and essential oils.\n- **Antioxidants:** rosemary, ascorbates, phosphate and fruit juices against rancidity and warmed-over flavour.\n- **Packaging, temperature and freezing.**\n- **Shelf-life studies:** how to design one and set a date.\n- **HEXA's own liquid marinades:** keeping the product itself stable.\n- **Malaysian rules on preservatives and antioxidants, and halal points.**\n\nFood safety hazards and HACCP are in Module 9; the preservative and antioxidant ingredients are covered in the seasoning study (Modules 10 and 11) [9].\n\n**What you will be able to do after this module:**\n\n- Predict how a marinade will change spoilage of a raw or cooked product.\n- Choose antimicrobial and antioxidant systems that are legal for the product category.\n- Plan a shelf-life study with clear end-points and temperature abuse.\n- Design a liquid marinade that is stable on its own.\n- Explain what a marinade can and cannot do for food safety.\n\n**Before you start:** Modules 0–2 and 6. **Verify** and **Verify in trial** as before. Shelf-life and safety decisions must be validated by the customer's QA team.",
+      "sections": [
+        {
+          "key": "A",
+          "heading": "What it is",
+          "markdown": "#### A1. How marinated meat spoils\n\n| Packaging | Main spoilage bacteria | Signs |\n|---|---|---|\n| **Air (overwrap, tray)** | *Pseudomonas* and other aerobic bacteria [3] | Off-odour, slime |\n| **Modified atmosphere (raised CO₂) or vacuum** | Lactic acid bacteria (LAB) and *Brochothrix thermosphacta*; high CO₂ suppresses *Pseudomonas* [3] | Off-odour and off-taste, gas, slime, discolouration [2] |\n| **Marinated, modified atmosphere** | *Leuconostoc* and *Lactobacillus* species dominate [1, 2] | Sour odour, gas and bulging packs [1, 2] |\n\n- **Marination changes the bacteria.** In broiler fillet strips, marination raised the maximum level of LAB and increased CO₂ production and acidification during chilled storage. The combination of carbohydrates and acetic acid in the marinade favoured *Leuconostoc* and *Lactobacillus* [1].\n- **Where they come from.** Spoilage LAB in one study came mainly from the processing environment, including the air, rather than from incoming birds [2].\n- **Seafood** spoils faster than meat and needs its own shelf-life data. **Verify.**\n\n#### A2. Typical shelf-life figures\n\nThese figures show the range; every product needs its own study.\n\n| Product | Figure | Source |\n|---|---|---|\n| Raw chicken in aerobic packs | Typically 5–6 days | [3] |\n| Retail marinated broiler strips in modified atmosphere (Finland) | Producer shelf life 7–9 days at 6 °C | [2] |\n| Spoilage threshold often used | Total viable count (TVC) around 7 log CFU/g; in one study sensory rejection came at 6.79 log CFU/g | [3] |\n\n- **Counts are a guide; sensory decides.** In a consumer study of chicken breasts, the time before bacteria started growing (lag time) explained shelf-life differences better than the starting count [3].\n\n#### A3. Oxidation and warmed-over flavour\n\n- **Rancidity.** Fats and pigments oxidise during chilled and frozen storage, giving rancid flavours and colour loss.\n- **Warmed-over flavour (WOF).** Cooked meat that is chilled and reheated develops a stale, cardboard flavour quickly. Cooked, chilled marinated products are most at risk.\n- **Marinade effects.** Salt speeds oxidation; phosphate slows it (Module 6, E1); rosemary and other antioxidants slow it (E3).\n\n#### A4. The hurdle approach\n\nPreservation works best by combining several mild hurdles: low temperature, salt, acid, preservatives, antioxidants and packaging (seasoning study, Module 10) [9]. A marinade adds some hurdles, but chilled raw meat still depends mainly on temperature and hygiene."
+        },
+        {
+          "key": "B",
+          "heading": "How made",
+          "markdown": "| Ingredient | Source | Notes |\n|---|---|---|\n| **Sodium and potassium lactate** | Neutralised lactic acid from fermentation | Often blended with diacetate for *Listeria* control in cooked products [5] |\n| **Sodium diacetate, acetates** | Acetic acid and its salts | Add acidity and vinegar notes |\n| **Buffered vinegar (liquid or dry)** | Vinegar partly neutralised, then dried or concentrated | Sold as a \"clean label\" antimicrobial [4] |\n| **Rosemary extract** | Extracted from rosemary leaves; oil-soluble or water-dispersible forms | Antioxidant; can add herbal flavour [7] |\n| **Ascorbates and erythorbates** | Synthesised | Antioxidants and colour aids; listed conditioners in Regulation 147 (H1) |\n| **Essential oils** (thyme, oregano, lemongrass) | Distilled from plants | Antimicrobial in studies, but strong flavour [6] |\n| **Fruit juices** (lemon, lime, mango, pineapple) | Pressed fruit | Acids and natural antioxidants [6, 8] |"
+        },
+        {
+          "key": "C",
+          "heading": "Specs/QC",
+          "markdown": "**Purchase specifications:**\n\n| Item | Key points |\n|---|---|\n| **Organic acid salts and buffered vinegar** | Assay (% active), pH, sodium or potassium content, form |\n| **Rosemary extract** | Active compounds (for example carnosic acid), carrier, solvent residues, flavour strength |\n| **Essential oils and juices** | Composition, microbiology, halal (alcohol in extracts) |\n\n**Shelf-life study end-points:**\n\n| Measure | What it shows |\n|---|---|\n| **TVC, LAB, *Enterobacteriaceae*** | Spoilage progress [3] |\n| ***Listeria monocytogenes*** (cooked, ready-to-eat products) | Safety; challenge tests where required (Module 9) |\n| **pH** | Acidification by LAB |\n| **Odour, appearance, slime, pack swelling** | Consumer rejection |\n| **TBARS or hexanal; rancid and WOF sensory** | Oxidation |\n| **Colour** | Display life (Module 6) |"
+        },
+        {
+          "key": "D",
+          "heading": "Storage/handling",
+          "markdown": "| Item | Practice | Why |\n|---|---|---|\n| **Cold chain** | Keep marinated meat at the specified chilled temperature from packing to sale | Temperature abuse shortens shelf life [3] |\n| **Marinade preparation** | Clean tanks and lines; make brine to order; filter and replace recirculated brine (Module 1) | Brine builds up bacteria |\n| **Rosemary and other oil-soluble antioxidants** | Disperse well; store sealed | Uneven protection; oxidation of the antioxidant itself |\n| **HEXA liquid marinades** | Store as labelled; after opening, follow the label | Once opened, the product can spoil |\n| **Used marinade** | Never reuse marinade that has touched raw meat | Contaminated with meat bacteria (Module 9) |"
+        },
+        {
+          "key": "E",
+          "heading": "Application in marinated meat products",
+          "markdown": "#### E1. What a marinade does to spoilage\n\n- **Sugar and acid feed the \"wrong\" bacteria.** Carbohydrates plus acetic acid in a marinade favoured *Leuconostoc* and *Lactobacillus*, which produce gas and acid [1]. In modified-atmosphere packs this can cause bulging before the use-by date [1, 2].\n- **Keep sugar modest in raw MAP products.** Put sweetness in a glaze or sauce for cooking where possible, and test pack swelling in shelf-life studies. **Verify in trial.**\n- **The marinade can add bacteria.** Recirculated brine (Module 1), untreated spices (Module 5) and poor hygiene in marinade preparation all add to the starting load.\n- **Salt and acid levels in typical marinades are too low to preserve raw meat on their own.** Temperature and hygiene remain the main controls.\n\n#### E2. Antimicrobial ingredients and what they can do\n\n| Approach | Evidence | Practical meaning |\n|---|---|---|\n| **Buffered vinegar in cooked marinated chicken** | In cooked, marinated chicken breast inoculated with *Listeria monocytogenes*, buffered vinegar treatments had fewer *L. monocytogenes* than the control from day 35 to day 60; 0.8% dry and 1.5% liquid vinegar kept counts at 2.0 log CFU/g or less after 60 days [4] | Useful for cooked, ready-to-eat products with long chilled life |\n| **Lactate and diacetate** | Combinations such as 2% sodium lactate with 0.25% sodium diacetate are studied for *Listeria* control in cooked meats; a potassium lactate–diacetate blend was tested in MAP sliced chicken [5] | Common in cooked RTE products in some markets; check Malaysian status (H1) |\n| **Acid wash plus MAP on raw chicken** | A lactic acid–lactate buffer wash (pH 3.0) followed by 90% CO₂ and 10% O₂ packaging extended the shelf life of raw chicken legs from 6 to 17 days; the wash alone gave 10 days [5] | Shows the power of combined hurdles |\n| **\"Natural\" marinades with citrus and essential oils** | Lemon juice with thyme oil and black pepper, or lime juice with lemongrass oil and chilli, reduced pathogens on chicken from 6 to 2 log CFU/g and extended chilled shelf life from 2 to 7 days, but recipes needed optimising for consumer acceptance [6] | Promising, but flavour is strong; validate on the real product |\n| **Lemon juice alone** | Reduced *Salmonella* on raw chicken by only about 1.1 log after 8 hours at 22 °C; thyme oil increased the kill [6] | Acid marinades are not a kill step |\n\n**The key message for customers:** a marinade can slow spoilage and reduce pathogen numbers, but it is not a kill step. Raw marinated products must still be cooked properly, and any safety claim must be validated (Module 9).\n\n#### E3. Antioxidants and warmed-over flavour\n\n| Antioxidant | Evidence | Notes |\n|---|---|---|\n| **Rosemary extract** | In cooked turkey meatballs, oil-soluble rosemary extract was the most effective antioxidant tested, alone or with sodium erythorbate, and retarded warmed-over flavour [7]. A rosemary extract inhibited lipid oxidation in chicken burgers by about 48% after 21 days [7]. | Herbal flavour at high doses; check Malaysian status (H1) |\n| **Sodium erythorbate and ascorbate** | Used with rosemary in the meatball study [7] | Listed food conditioners in Regulation 147 (H1) |\n| **Phosphate (STPP)** | Protected cooked restructured beef against warmed-over flavour during chilled storage [7]; counters salt's pro-oxidant effect (Module 6) | Within the phosphate limit (Module 2) |\n| **Fruit juices** | Chicken wings marinated in mango juice had the lowest oxidation (TBARS) in vacuum-packed frozen storage over 4 weeks [8] | Flavour and colour effects |\n| **Vacuum packaging** | Vacuum was more effective than MAP at preventing oxidation in cooked turkey meatballs [7] | Oxygen drives oxidation |\n\n#### E4. Packaging and temperature\n\n- **Modified atmosphere.** Raised CO₂ suppresses aerobic spoilage bacteria such as *Pseudomonas* and favours LAB and *Brochothrix* [3]. It extends shelf life but changes the spoilage pattern (A1).\n- **Vacuum and skin packs.** Remove oxygen, so they slow oxidation [7]; red meat looks purple until opened (Module 6).\n- **Temperature.** Temperature abuse at retail or at home shortens shelf life; studies include an abuse step (for example a shift to 8 °C) to reflect reality [3].\n- **Malaysian definitions.** Regulation 142 defines chilled meat by its storage temperature, and Regulation 143 requires frozen meat to be kept below −18 °C (H1).\n\n#### E5. Frozen marinated products\n\n- **Oxidation continues in the freezer.** In chicken, frozen and refrigerated storage produced more oxidation than cooking did [8]. Salt in the marinade speeds it (Module 6).\n- **Vacuum packaging helps.** Vacuum slowed oxidation of cooked chicken during frozen storage [8].\n- **Thaw drip.** Binders and phosphate reduce drip (Modules 2 and 3).\n- **Set frozen shelf life by sensory rancidity**, not just by microbiology.\n\n#### E6. HEXA's own marinade products\n\n| Product form | Stability approach |\n|---|---|\n| **Dry seasoning blends** | Low water activity; protect from moisture and caking (seasoning study, Module 8) [9] |\n| **Liquid and paste marinades** | Design pH, water activity and heat treatment first. Acidified sauces are designed with a finished pH at or below 4.6, with a margin; above that, a validated process or chilled storage with a short life is needed (seasoning study, Module 10) [9]. |\n| **Preservatives in sauces** | Only within the Sixth Schedule limits, for example 750 mg/kg benzoic or sorbic acid in \"sauce not otherwise specified\", with the combination rule (I1) [9] |\n| **After opening** | Give clear storage instructions and an \"after opening\" life |\n\n**Carry-over into meat.** A preservative that is legal in HEXA's marinade may not be legal in the customer's meat product (H1, I1)."
+        },
+        {
+          "key": "F",
+          "heading": "Choosing + decision table",
+          "markdown": "#### F1. Questions to ask\n\n1. **Raw or cooked? Chilled or frozen? Target shelf life?**\n2. **Packaging?** Air, MAP or vacuum change the spoilage bacteria.\n3. **Is *Listeria* control needed?** Cooked, ready-to-eat products with long chilled life need it.\n4. **Product category under Malaysian rules?** This decides which preservatives and antioxidants are allowed (H1).\n5. **Label goals?** \"No preservatives\", \"clean label\".\n6. **Is the product cooked and reheated?** Then warmed-over flavour matters.\n\n#### Decision table\n\n| Situation | Choose | Why | Watch out |\n|---|---|---|---|\n| Raw marinated chicken in MAP blows (bulging packs) | Less sugar in the marinade; tighter hygiene in marinade preparation | Carbohydrates and acetic acid favour gas-producing LAB [1] | Flavour balance; test at end of shelf life |\n| Cooked RTE marinated chicken needs long chilled life | Buffered vinegar or lactate–diacetate, plus validated cooking and post-cook hygiene | *Listeria* control [4, 5] | Malaysian status (H1); flavour |\n| Cooked, sliced chicken tastes stale after reheating | Rosemary extract plus ascorbate; phosphate; vacuum packaging | Warmed-over flavour control [7] | Rosemary flavour at high dose |\n| Customer wants \"no preservatives\" | Hurdles: cold chain, hygiene, MAP, fruit juice and spice antioxidants | Natural options [6, 8] | Do not claim safety benefits without validation |\n| Frozen marinated product turns rancid | Less salt if possible; antioxidants; vacuum packaging | Salt speeds oxidation; vacuum slows it [8] | Sensory testing over the full frozen life |\n| HEXA liquid marinade must be shelf-stable | pH well below 4.6, hot-fill, preservative within limits | Seasoning study, Module 10 [9] | Carry-over into the meat (I1) |"
+        },
+        {
+          "key": "G",
+          "heading": "Troubleshooting table",
+          "markdown": "#### Troubleshooting\n\n| Symptom | Likely cause | Fix |\n|---|---|---|\n| Bulging MAP packs before use-by | Gas-producing LAB such as *Leuconostoc* [1, 2] | Reduce sugar; improve hygiene and air quality in processing [2]; check temperature |\n| Sour odour, slime | LAB or *Pseudomonas* growth | Check cold chain, starting counts and brine hygiene; shorten shelf life |\n| Short shelf life after a recipe change | New ingredient adds bacteria (untreated spice, fresh paste) | Use treated spices (Module 5); make pastes hygienically |\n| Rancid or cardboard taste in cooked product | Lipid oxidation; warmed-over flavour | Antioxidants; vacuum packaging; less salt (E3) |\n| Rancidity in frozen product | Oxidation during frozen storage [8] | Vacuum packaging; antioxidants; shorter frozen life |\n| HEXA liquid marinade spoils or swells | pH too high; process failure; contamination after opening | Treat as a possible safety incident; check pH and process; escalate to QA (seasoning study, Module 10) [9] |\n| Customer reports *Listeria* positive in a cooked product | Post-cook contamination | Investigate sanitation; consider antimicrobials; Module 9 |\n| Off-flavour from antimicrobial | Vinegar, essential oil or rosemary dose too high | Reduce dose; combine hurdles at lower levels |"
+        },
+        {
+          "key": "H",
+          "heading": "Regulatory",
+          "markdown": "#### H1. Malaysia: Food Regulations 1985\n\n**General rules** (seasoning study, Modules 10 and 11) [9, 10]:\n\n- **Preservatives (Regulation 20; Sixth Schedule).** Only listed preservatives may be used, only in the foods listed, within the limits given. When two or more are used together, the percentages of their limits must not add up to more than 100.\n- **Unstandardised foods.** Preservatives in foods not elsewhere standardised need the Director's prior approval (Regulation 395(3A)).\n- **Antioxidants (Regulation 24; Tenth Schedule).** Antioxidants may be added only to the foods listed in the Tenth Schedule.\n\n**Meat and fish standards** [10]:\n\n| Regulation | Product | Preservation rules |\n|---|---|---|\n| **141** | Meat or fresh meat | No preservative listed |\n| **142** | Chilled meat | Kept between −1 °C and 10 °C; frozen meat thawed at not more than 10 °C also counts as chilled |\n| **143** | Frozen meat | Kept below −18 °C in one continuous period from preparation for sale; not thawed before sale |\n| **147** | Manufactured meat | May contain salt, sugar, vinegar, sorbitol, spice, edible fat or oil and other food. Nitrite and nitrate only in corned, cured, pickled or salted meat, up to 200 ppm total as sodium nitrite. \"Permitted preservative\" in uncooked manufactured meat other than meatburger. Food conditioners listed include ascorbates, isoascorbates and natural lactic acid (Module 3, H1). |\n| **156, 160** | Fish; prepared fish | No preservative mentioned |\n\n**Points to resolve with your regulatory team:**\n\n1. **Which preservatives, at what limits, for uncooked manufactured meat?** Check the Sixth Schedule entry. **Verify.**\n2. **Lactates, acetates, diacetate and buffered vinegar.** These are additives (acid salts). Regulation 147 lists natural lactic acid but not lactate or acetate salts, and vinegar is named only as a food. Confirm their status before offering them. **Verify.**\n3. **Rosemary extract and other antioxidants.** Regulation 147 does not list antioxidants as a class; ascorbates and isoascorbates are listed as food conditioners. Confirm whether rosemary extract may be used, and in what role (for example as a flavouring). **Verify.**\n4. **Carry-over.** A preservative legal in a HEXA sauce may not be allowed in the meat it is used on (I1). **Verify.**\n5. **Cooked products.** The rule for preservatives in cooked manufactured meat differs from uncooked; check each product. **Verify.**\n\n#### H2. Shelf-life claims and dates\n\n- **Safety claims.** Do not claim that a marinade controls pathogens unless the claim is validated for the customer's product and process (Module 9).\n- **Date marking.** Follow the date-marking rules in the Food Regulations for the product type, and the customer's policy. **Verify.**\n\n#### H3. Halal\n\n| Item | Halal question | Control |\n|---|---|---|\n| **Vinegar and buffered vinegar** | Source (for example wine vinegar) and process | Halal certificate |\n| **Rosemary and other plant extracts** | Extraction solvent (ethanol) and residual alcohol; carriers | Halal certificate; check the alcohol rule for extracts (seasoning study, Module 1) [9] |\n| **Lactates, acetates** | Fermentation media and processing aids | Halal certificate |\n| **Essential oils** | Carriers and solvents | Halal certificate |\n\nHalal production must be kept separate from non-halal products and free of najs (MS 1500); check its clauses on dedicated lines and ritual cleansing (sertu) with the halal executive [11]."
+        },
+        {
+          "key": "I",
+          "heading": "Worked examples",
+          "markdown": "#### I1. Preservatives in a HEXA liquid marinade, and carry-over\n\n**Situation:** a liquid marinade classed as \"sauce not otherwise specified\" contains 500 mg/kg sodium benzoate and 300 mg/kg potassium sorbate. The Sixth Schedule limits for that category are 750 mg/kg benzoic acid and 750 mg/kg sorbic acid (seasoning study, Module 10) [9]. The customer tumbles it onto raw chicken at 10% pick-up. Levels are illustrative.\n\n| Step | Calculation | Result |\n|---|---|---|\n| Benzoic acid from sodium benzoate (molar masses 122.12 and 144.11) | 500 × 122.12 ÷ 144.11 | 424 mg/kg |\n| Sorbic acid from potassium sorbate (molar masses 112.13 and 150.22) | 300 × 112.13 ÷ 150.22 | 224 mg/kg |\n| Benzoic acid as % of its limit | 424 ÷ 750 × 100 | 56.5% |\n| Sorbic acid as % of its limit | 224 ÷ 750 × 100 | 29.9% |\n| Combined | 56.5 + 29.9 | **86.4%, within 100%** |\n| Benzoic acid carried into the meat at 10% pick-up | 424 × 10 ÷ 110 | **about 39 mg/kg** |\n\n**Lessons:**\n\n1. **Convert salts to acids** before comparing with the limits; the limits are written as the acid.\n2. **The marinade can be legal while the meat is not.** About 39 mg/kg of benzoic acid ends up in the raw chicken. Raw meat (Regulation 141) lists no preservative; check the Sixth Schedule for manufactured meat (H1). **Verify.**\n3. **Check the category of the marinade itself** (\"sauce not otherwise specified\" or another entry). **Verify.**\n\n#### I2. Planning a shelf-life study\n\n**Situation:** a customer wants a 7-day shelf life for raw marinated chicken in modified atmosphere packs.\n\n| Element | Plan |\n|---|---|\n| **Batches** | 3 production batches |\n| **Temperatures** | 4 °C throughout; and an abuse condition, 4 °C then 8 °C from day 3 [3] |\n| **Time points** | Day 0, then days 3, 5, 7, 9 and 10 (past the target) |\n| **Packs** | 3 per time point, temperature and batch |\n| **Pack count** | Day 0: 3 batches × 3 packs = 9. Later points: 5 × 2 temperatures × 3 batches × 3 packs = 90. **Total 99 packs.** |\n| **Measures** | TVC, LAB, *Enterobacteriaceae*, pH, odour, appearance, pack swelling; cooked sensory |\n| **End point** | The first day on which any criterion fails (sensory rejection, swelling, or counts above the customer's limit) |\n| **Setting the date** | The last passing day at the realistic condition, minus the customer's safety margin |\n\n**Verify in trial** with the customer's QA team.\n\n#### I3. Buffered vinegar in a cooked chicken brine\n\n**Situation:** a cooked, marinated chicken product needs *Listeria* control. In the study cited, 0.4–0.8% dry buffered vinegar was used with 1.0% salt and 0.4% STPP, all on a total raw product basis (meat plus marinade) [4]. The plan uses 0.6% dry buffered vinegar at an illustrative 15% pick-up.\n\n| Ingredient | Target (raw product basis) | Brine strength at 15% pick-up |\n|---|---|---|\n| Dry buffered vinegar | 0.6% | 0.6 × 115 ÷ 15 = **4.6%** |\n| Salt | 1.0% | 1.0 × 115 ÷ 15 = **7.7%** |\n| STPP | 0.4% | 0.4 × 115 ÷ 15 = **3.1%** |\n\n**Lessons:**\n\n1. **High solids.** The brine carries over 15% solids; check that everything dissolves (phosphate first, Module 1) and that the brine can be injected.\n2. **Sodium.** Buffered vinegar often adds sodium; include it in the sodium budget (Module 5).\n3. **Legality and halal** (H1, H3). **Verify.**"
+        },
+        {
+          "key": "J",
+          "heading": "Key takeaways and quiz",
+          "markdown": "#### Key takeaways\n\n1. Air-packed meat spoils mainly through *Pseudomonas*; MAP and vacuum shift spoilage to lactic acid bacteria and *Brochothrix*.\n2. Sugar plus acetic acid in a marinade favour gas-producing *Leuconostoc* and *Lactobacillus*, which can blow MAP packs before the use-by date.\n3. Typical marinades do not preserve raw meat on their own; temperature and hygiene remain the main controls.\n4. Buffered vinegar and lactate–diacetate help control *Listeria* in cooked, ready-to-eat products; acid and essential-oil marinades reduce pathogens but are not a kill step.\n5. Rosemary extract, ascorbates, phosphate and vacuum packaging slow oxidation and warmed-over flavour.\n6. Oxidation continues in frozen storage; salt speeds it and vacuum packaging slows it.\n7. Design HEXA's liquid marinades for stability with pH (at or below 4.6 with a margin), water activity, heat treatment and preservatives within the Sixth Schedule.\n8. In Malaysia, chilled meat is kept between −1 °C and 10 °C and frozen meat below −18 °C. Regulation 147 allows nitrite only in cured products (200 ppm) and permitted preservatives only in uncooked manufactured meat other than meatburger. Confirm lactates, buffered vinegar and rosemary with FSQD.\n9. Watch carry-over: a preservative legal in the marinade may not be legal in the meat.\n10. Base shelf life on a study with several batches, a temperature-abuse condition and sensory end-points."
+        }
+      ],
+      "decision_table": [
+        {
+          "situation": "Raw marinated chicken in MAP blows (bulging packs)",
+          "choose": "Less sugar in the marinade; tighter hygiene in marinade preparation",
+          "why": "Carbohydrates and acetic acid favour gas-producing LAB [1]",
+          "watch_out": "Flavour balance; test at end of shelf life"
+        },
+        {
+          "situation": "Cooked RTE marinated chicken needs long chilled life",
+          "choose": "Buffered vinegar or lactate–diacetate, plus validated cooking and post-cook hygiene",
+          "why": "*Listeria* control [4, 5]",
+          "watch_out": "Malaysian status (H1); flavour"
+        },
+        {
+          "situation": "Cooked, sliced chicken tastes stale after reheating",
+          "choose": "Rosemary extract plus ascorbate; phosphate; vacuum packaging",
+          "why": "Warmed-over flavour control [7]",
+          "watch_out": "Rosemary flavour at high dose"
+        },
+        {
+          "situation": "Customer wants \"no preservatives\"",
+          "choose": "Hurdles: cold chain, hygiene, MAP, fruit juice and spice antioxidants",
+          "why": "Natural options [6, 8]",
+          "watch_out": "Do not claim safety benefits without validation"
+        },
+        {
+          "situation": "Frozen marinated product turns rancid",
+          "choose": "Less salt if possible; antioxidants; vacuum packaging",
+          "why": "Salt speeds oxidation; vacuum slows it [8]",
+          "watch_out": "Sensory testing over the full frozen life"
+        },
+        {
+          "situation": "HEXA liquid marinade must be shelf-stable",
+          "choose": "pH well below 4.6, hot-fill, preservative within limits",
+          "why": "Seasoning study, Module 10 [9]",
+          "watch_out": "Carry-over into the meat (I1)"
+        }
+      ],
+      "troubleshooting": [
+        {
+          "symptom": "Bulging MAP packs before use-by",
+          "likely_cause": "Gas-producing LAB such as *Leuconostoc* [1, 2]",
+          "fix": "Reduce sugar; improve hygiene and air quality in processing [2]; check temperature"
+        },
+        {
+          "symptom": "Sour odour, slime",
+          "likely_cause": "LAB or *Pseudomonas* growth",
+          "fix": "Check cold chain, starting counts and brine hygiene; shorten shelf life"
+        },
+        {
+          "symptom": "Short shelf life after a recipe change",
+          "likely_cause": "New ingredient adds bacteria (untreated spice, fresh paste)",
+          "fix": "Use treated spices (Module 5); make pastes hygienically"
+        },
+        {
+          "symptom": "Rancid or cardboard taste in cooked product",
+          "likely_cause": "Lipid oxidation; warmed-over flavour",
+          "fix": "Antioxidants; vacuum packaging; less salt (E3)"
+        },
+        {
+          "symptom": "Rancidity in frozen product",
+          "likely_cause": "Oxidation during frozen storage [8]",
+          "fix": "Vacuum packaging; antioxidants; shorter frozen life"
+        },
+        {
+          "symptom": "HEXA liquid marinade spoils or swells",
+          "likely_cause": "pH too high; process failure; contamination after opening",
+          "fix": "Treat as a possible safety incident; check pH and process; escalate to QA (seasoning study, Module 10) [9]"
+        },
+        {
+          "symptom": "Customer reports *Listeria* positive in a cooked product",
+          "likely_cause": "Post-cook contamination",
+          "fix": "Investigate sanitation; consider antimicrobials; Module 9"
+        },
+        {
+          "symptom": "Off-flavour from antimicrobial",
+          "likely_cause": "Vinegar, essential oil or rosemary dose too high",
+          "fix": "Reduce dose; combine hurdles at lower levels"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which bacteria dominated spoiled marinated broiler strips in modified atmosphere packs?",
+          "options": [
+            "*Pseudomonas*",
+            "*Leuconostoc* and *Lactobacillus*",
+            "*Clostridium botulinum*",
+            "Moulds"
+          ],
+          "answer": "*Leuconostoc* and *Lactobacillus*",
+          "answer_index": 1,
+          "explanation": "Marination favoured these lactic acid bacteria, which produce gas and acid [1, 2]."
+        },
+        {
+          "q": "Which marinade components favoured these bacteria?",
+          "options": [
+            "Salt alone",
+            "Phosphate",
+            "Oil",
+            "Carbohydrates together with acetic acid"
+          ],
+          "answer": "Carbohydrates together with acetic acid",
+          "answer_index": 3,
+          "explanation": "The combined effect of carbohydrates and acetic acid favoured *Leuconostoc* and *Lactobacillus* [1]."
+        },
+        {
+          "q": "What did buffered vinegar do in cooked, marinated chicken inoculated with *Listeria monocytogenes*?",
+          "options": [
+            "Reduced *Listeria* counts compared with the control from day 35 to day 60",
+            "Increased *Listeria* growth",
+            "Had no effect at any time",
+            "Sterilised the product"
+          ],
+          "answer": "Reduced *Listeria* counts compared with the control from day 35 to day 60",
+          "answer_index": 0,
+          "explanation": "Buffered vinegar treatments had fewer *L. monocytogenes* than the control from day 35 to 60 [4]."
+        },
+        {
+          "q": "Is an acid marinade such as lemon juice a kill step for *Salmonella* on raw chicken?",
+          "options": [
+            "Yes, it removes all *Salmonella* within an hour",
+            "Yes, if left overnight",
+            "No; lemon juice alone reduced *Salmonella* by only about 1.1 log after 8 hours",
+            "No, because acid makes *Salmonella* grow faster"
+          ],
+          "answer": "No; lemon juice alone reduced *Salmonella* by only about 1.1 log after 8 hours",
+          "answer_index": 2,
+          "explanation": "Marinades can reduce numbers, but the product must still be cooked properly [6]."
+        },
+        {
+          "q": "In cooked turkey meatballs, which antioxidant was most effective?",
+          "options": [
+            "Oil-soluble rosemary extract",
+            "Salt",
+            "Sugar",
+            "Water"
+          ],
+          "answer": "Oil-soluble rosemary extract",
+          "answer_index": 0,
+          "explanation": "Rosemary extract, alone or with sodium erythorbate, was most effective and retarded warmed-over flavour [7]."
+        },
+        {
+          "q": "Under Regulation 147, where may a \"permitted preservative\" (other than nitrite) be used?",
+          "options": [
+            "In all manufactured meat",
+            "In uncooked manufactured meat other than meatburger",
+            "Only in meatburger",
+            "Nowhere"
+          ],
+          "answer": "In uncooked manufactured meat other than meatburger",
+          "answer_index": 1,
+          "explanation": "Regulation 147(7)(b) allows permitted preservative in uncooked manufactured meat, except meatburger [10]."
+        },
+        {
+          "q": "A sauce contains 424 mg/kg benzoic acid and 224 mg/kg sorbic acid; each limit is 750 mg/kg. What is the combined use of the limits?",
+          "options": [
+            "43%",
+            "100%",
+            "About 86%",
+            "173%"
+          ],
+          "answer": "About 86%",
+          "answer_index": 2,
+          "explanation": "424 ÷ 750 = 56.5% and 224 ÷ 750 = 29.9%; the total, 86.4%, is within 100% [9]."
+        },
+        {
+          "q": "What finished pH are acidified liquid marinades designed to be at or below, with a margin?",
+          "options": [
+            "7.0",
+            "6.0",
+            "5.5",
+            "4.6"
+          ],
+          "answer": "4.6",
+          "answer_index": 3,
+          "explanation": "pH 4.6 is the boundary used for acidified foods; design well below it (seasoning study, Module 10) [9]."
+        },
+        {
+          "q": "What does raised CO₂ in modified atmosphere packs suppress?",
+          "options": [
+            "Aerobic spoilage bacteria such as *Pseudomonas*",
+            "Lactic acid bacteria",
+            "All bacteria completely",
+            "Lipid oxidation only"
+          ],
+          "answer": "Aerobic spoilage bacteria such as *Pseudomonas*",
+          "answer_index": 0,
+          "explanation": "Raised CO₂ suppresses *Pseudomonas* and favours lactic acid bacteria and *Brochothrix* [3]."
+        },
+        {
+          "q": "What total viable count is often used as a guide to spoilage in chicken?",
+          "options": [
+            "About 3 log CFU/g",
+            "About 7 log CFU/g",
+            "About 12 log CFU/g",
+            "Any detectable count"
+          ],
+          "answer": "About 7 log CFU/g",
+          "answer_index": 1,
+          "explanation": "About 7 log CFU/g is a common guide, but sensory rejection decides; in one study it came at 6.79 log CFU/g [3]."
+        }
+      ],
+      "references": [
+        {
+          "n": 1,
+          "text": "Nieminen T.T., Välitalo H., Säde E., Paloranta A., Koskinen K., Björkroth J. (2012) The effect of marination on lactic acid bacteria communities in raw broiler fillet strips. *Frontiers in Microbiology* 3: 376, doi:10.3389/fmicb.2012.00376, PubMed Central PMC3475127."
+        },
+        {
+          "n": 2,
+          "text": "Spoilage lactic acid bacteria in marinated poultry: Susiluoto T., Korkeala H., Björkroth J. *Leuconostoc gasicomitatum* is the dominating lactic acid bacterium in retail modified-atmosphere-packaged marinated broiler meat strips on sell-by day (producer shelf life 7–9 days at 6 °C), https://helda.helsinki.fi/server/api/core/bitstreams/7a572fb4-5d7d-4970-a8ec-6aaa1cfbd1c6/content; Characterization of *Leuconostoc gasicomitatum* sp. nov., associated with spoiled raw tomato-marinated broiler meat strips packaged under modified-atmosphere conditions, PubMed Central PMC92218; study of sources of psychrotrophic spoilage LAB in broiler processing (processing environment and air, not incoming birds; spoilage signs), PubMed Central PMC1828681."
+        },
+        {
+          "n": 3,
+          "text": "Shelf life of chicken: Langsrud S. et al. Using consumer acceptance to guide microbial thresholds for the shelf life of fresh chicken breasts (aerobic shelf life typically 5–6 days; MAP suppresses *Pseudomonas* and favours LAB and *Brochothrix*; lag time explained shelf-life variation; 4 °C with or without a shift to 8 °C), https://repositorio.ucp.pt/bitstreams/11393878-47ba-4d31-976e-500740c7a4d6/download and https://repositorio.ucp.pt/bitstreams/bd07fb61-7855-45c4-98b6-8e6a0af93c0a/download; Patsias A., Chouliara I., Badeka A., Savvaidis I.N., Kontominas M.G. (2006) Shelf-life of a chilled precooked chicken product stored in air and under modified atmospheres (TVC 7 log CFU/g used as a limit), FAO AGRIS https://agris.fao.org/search/ru/records/65deb3467c7033e84beb7996; *Foods* 15(12): 2162 (sensory rejection on day 13 at TVC 6.79 log CFU/g), https://www.mdpi.com/2304-8158/15/12/2162."
+        },
+        {
+          "n": 4,
+          "text": "Butler J.L., Dhowlaghar N., Kim T., Smith B.S., Campano S.G., Schilling M.W. (2018) Utilization of buffered vinegar to inhibit the growth of *Listeria monocytogenes* on marinated and cooked chicken breast. *Meat and Muscle Biology* 2(1): 214–220, https://iastatedigitalpress.com/mmb/article/id/9057."
+        },
+        {
+          "n": 5,
+          "text": "Organic acid salts: Food Research Institute, University of Wisconsin. *Listeria* control brief (lactic acid–lactate buffer wash and 90% CO₂ / 10% O₂ packaging extended raw chicken leg shelf life from 6 to 17 days; 10 days without MAP), https://fri.wisc.edu/files/Briefs_File/listeria.pdf; Bowers J. (2009) The effect of acid marinades on *Listeria monocytogenes*, shelf-life, meat quality, and consumer acceptability of beef frankfurters. PhD dissertation, Auburn University (2% sodium lactate with 0.25% sodium diacetate among treatments), https://etd.auburn.edu/handle/10415/1884; Meat & Livestock Australia, report A.MFS.0071 (potassium lactate–diacetate blend in MAP sliced ham and shaved chicken), https://www.mla.com.au/contentassets/549301c4d23549c3b3f0ad1022b3d4ec/a.mfs.0071_final_report.pdf."
+        },
+        {
+          "n": 6,
+          "text": "Antimicrobial marinades: Marmion M., Soro A.B., Whyte P., Scannell A.G.M. (2023) Green label marinades: a solution to *Salmonella* and *Campylobacter* in chicken products? *Heliyon* 9(7): e17655, doi:10.1016/j.heliyon.2023.e17655, PubMed Central PMC10362192; Kiprotich S. et al. (2021) Thyme oil enhances the inactivation of *Salmonella enterica* on raw chicken breast meat during marination in lemon juice with added *Yucca schidigera* extract. *Frontiers in Nutrition*, PubMed Central PMC7904691."
+        },
+        {
+          "n": 7,
+          "text": "Antioxidants: Effect of oil-soluble rosemary extract, sodium erythorbate and packaging method on the quality of cooked turkey meatballs, PubMed Central PMC3602552; Rosemary as natural antioxidant to prevent oxidation in chicken burgers. *Food Science and Technology* (Campinas), doi:10.1590/1678-457x.31816; Stoick S.M. Thesis, Michigan State University (oleoresin rosemary in restructured beef; STPP protected against warmed-over flavour in cooked steaks), https://d.lib.msu.edu/etd/21581/OBJ/download."
+        },
+        {
+          "n": 8,
+          "text": "Frozen storage and oxidation: Rupasinghe R.A., Alahakoon A.U., Alakolanga A.W., Jayasena D.D., Jo C. Oxidative stability of vacuum-packed chicken wings marinated with fruit juices during frozen storage, PubMed Central PMC8728511; Oxidation products in chicken meat after frozen storage, microwave and convection oven cooking, refrigerated storage, and reheating (1985). *Poultry Science* 64(1): 93–100, doi:10.3382/ps.0640093; Intensity of lipid oxidation and formation of cholesterol oxidation products during frozen storage of raw and cooked chicken (2004; vacuum slowed oxidation of cooked samples), https://cir.nii.ac.jp/crid/1362544419036485760."
+        },
+        {
+          "n": 9,
+          "text": "HEXA Food seasoning study (internal training material): Module 1 Flavours (alcohol in flavourings and extracts for halal); Module 8 Base ingredients and carriers; Module 10 Thickeners, emulsifiers, preservatives and humectants (pH 4.6 and water activity 0.85 design boundaries; Sixth Schedule sauce limits; combination rule; Regulation 395(3A)); Module 11 Oils, fats and antioxidants (Tenth Schedule)."
+        },
+        {
+          "n": 10,
+          "text": "Malaysia. Food Regulations 1985 [P.U.(A) 437/85], as amended: Regulations 20, 24, 141, 142, 143, 147, 156, 160 and 395; Sixth and Tenth Schedules. Read from the WTO-hosted consolidation to January 2014, https://www.importlicensing.wto.org/sites/default/files/members/91/Regulation%20No.437%20-%20Food%201985_01.01.2014.pdf. Confirm against the official FSQD text."
+        },
+        {
+          "n": 11,
+          "text": "Department of Standards Malaysia. MS 1500:2019 Halal food – General requirements; JAKIM. Manual Procedure for Malaysia Halal Certification (Domestic) 2020."
+        }
+      ]
+    }
+  ]
+}

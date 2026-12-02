@@ -47,9 +47,9 @@
         "preservation": "Nitrite, lactate, acetate, vinegar and antioxidants: shelf life and spoilage control.",
         "processing": "Cooking, frying, roasting and grilling, freezing, packaging, and the marinade and coating interface.",
         "food-safety": "Salmonella, Listeria, Campylobacter, cook validation, injection hygiene and allergen control.",
-        "regulation-halal": "Malaysian meat and fish standards, DVS and VHM, JAKIM halal for meat, labelling and Codex.",
-        "testing-qc": "Pick-up, retention, cook loss, shear force, salt, colour, sensory and microbiology methods.",
-        "customer-development": "Customer briefs, cost per kg of meat, plant trials, scale-up, and choosing dry premix, liquid or injection brine."
+        "regulation-halal": "Product categories under the Food Regulations, an additive permission matrix, label particulars, JAKIM halal law, imported meat and export checks.",
+        "testing-qc": "Methods for salt, phosphorus and nitrogen, meat content, halal PCR, shear force, sensory tests, control charts and accredited laboratories.",
+        "customer-development": "The Malaysian market, customer briefs, plant trials, the documentation pack, cost-in-use per kg of finished product, trends and complaints."
       }
     }
   ];

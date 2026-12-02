@@ -1,0 +1,322 @@
+{
+  "modules": [
+    {
+      "id": "colour-browning",
+      "number": 6,
+      "title": "Module 6: Colour and Browning",
+      "version": "2026-12-02",
+      "intro_markdown": "**Scope:** how marinades change the colour of raw and cooked meat, and how to get the browning and colour customers want without defects. It covers:\n\n- **Raw colour:** myoglobin, and how salt, phosphate and acid in a marinade affect it.\n- **Cooked colour defects:** pink colour in cooked poultry, and premature browning in beef.\n- **Browning:** the Maillard reaction and caramelisation on the grill, in the fryer and in the oven.\n- **Colourants:** turmeric, paprika, chilli, caramel, carmine, synthetic dyes and browning agents.\n- **Colour measurement, Malaysian rules and halal.**\n\nThe colour ingredients themselves are covered in depth in the seasoning study (Module 9, Colours; Module 5, Smoke) [8]. Heterocyclic amines from grilling are in this study's Module 5 (Flavour).\n\n**What you will be able to do after this module:**\n\n- Explain the three raw colours of meat and what a marinade does to them.\n- Diagnose pink cooked poultry and know why colour is not a safe guide to doneness.\n- Control browning with sugar type, pH and moisture.\n- Choose a colourant that is stable in the marinade and legal for the product.\n- Measure colour objectively and set colour standards with customers.\n\n**Before you start:** Modules 0–2. **Verify** and **Verify in trial** as before.",
+      "sections": [
+        {
+          "key": "A",
+          "heading": "What it is",
+          "markdown": "#### A1. Raw meat colour\n\nRaw meat colour comes mainly from myoglobin, which appears in three forms [1]:\n\n| Form | Colour | When it appears |\n|---|---|---|\n| **Deoxymyoglobin** | Purple-red | No oxygen, for example inside the meat or in vacuum packs |\n| **Oxymyoglobin** | Bright red | Surface exposed to oxygen |\n| **Metmyoglobin** | Brown | Oxidised pigment; builds up with time, warmth, light and pro-oxidants |\n\n- **Species and muscle.** Chicken breast has little myoglobin and is pale; thigh, beef and mutton have more.\n- **Brown is a balance.** The rate at which metmyoglobin forms depends on the balance between the meat's oxidising and reducing systems [1]. Colder storage helps keep the surface bright red [1].\n\n#### A2. Cooked meat colour\n\n- **Normal change.** Heat denatures myoglobin, and the meat turns from red or pink to grey-brown (or white in chicken breast).\n- **Pink defect.** Fully cooked, uncured poultry sometimes stays pink. Causes include high meat pH, strongly reducing conditions, nitrite or nitrate from feed, water or ingredients, and carbon monoxide or nitric oxide from gas ovens and exhaust fumes [3].\n- **Premature browning.** Beef can look brown inside before it reaches a safe temperature (E2) [2].\n\n#### A3. Browning reactions\n\n| Reaction | What reacts | Favoured by | Result |\n|---|---|---|---|\n| **Maillard reaction** | Reducing sugars with amino groups of proteins and amino acids | Heat, a drying surface, alkaline pH [6] | Brown colour and roast flavour |\n| **Caramelisation** | Sugars on their own | Higher heat; acid or alkaline conditions [6] | Brown to black; bitter if overdone |\n| **Smoke browning** | Carbonyls in smoke react with protein | Smoke flavour grades high in carbonyls (seasoning study, Module 5) [8] | Golden-brown surface |\n\n#### A4. Colourants used in marinades\n\n| Colourant | Colour | Key behaviour | Typical use |\n|---|---|---|---|\n| **Turmeric and curcumin** | Bright yellow | Fades in light; shifts above about pH 7.5 and turns red-brown in alkaline conditions (seasoning study, Module 9) [8] | Satay, ayam goreng kunyit, seafood |\n| **Paprika and chilli (as spices)** | Orange-red | Fade with light and oxygen [8] | Tandoori, BBQ, piri-piri |\n| **Paprika extract** | Orange-red | Not named in Malaysia's permitted colour list (H1) [8] | Check before use |\n| **Annatto** | Yellow to orange | Bixin is oil-soluble; norbixin water-soluble, can precipitate in acid [8] | Golden roast colour |\n| **Caramel (classes I–IV)** | Light to dark brown | Class decides charge and stability; classes III and IV contain 4-MEI, controlled in specifications [8] | Soy, BBQ and roast styles |\n| **Carmine** | Red to pink | Generally stable; can shift in acid; insect origin (H3) [8] | Char siew-style red |\n| **Synthetic dyes** (for example Allura Red, Ponceau 4R, Sunset Yellow) | Red, orange | Strong and stable | Char siew and tandoori reds where the category allows (H1) |\n| **Browning agents** | Golden-brown | Reducing sugars, smoke browning grades, caramel | Oven-roasted look on cooked products |"
+        },
+        {
+          "key": "B",
+          "heading": "How made",
+          "markdown": "Colour ingredients are made by extraction (turmeric, paprika, annatto), controlled heating of carbohydrates (caramel), extraction and precipitation from cochineal insects (carmine) or chemical synthesis (synthetic dyes). See the seasoning study, Module 9, for processes, forms and specifications [8].\n\nFor marinades, the form matters most:\n\n| Form | Dissolves in | Fit |\n|---|---|---|\n| **Ground spice** (turmeric, paprika, chilli) | Neither; disperses as particles | Tumbling and rubs; blocks injectors |\n| **Oil-soluble extract** (oleoresin, bixin) | Oil | Oil-based marinades and rubs |\n| **Water-soluble or water-dispersible colour** (norbixin, caramel, synthetic dyes, dispersible curcumin) | Water | Brines and liquid marinades |\n| **Sugars for browning** (dextrose, glucose syrup, honey) | Water | Brines, glazes |"
+        },
+        {
+          "key": "C",
+          "heading": "Specs/QC",
+          "markdown": "**Purchase specifications:**\n\n| Item | Key points | Why |\n|---|---|---|\n| **Colour strength** | Colour value or pigment content | Dose consistency |\n| **Stability data** | Light, heat, pH and oxidation in a meat system | Colour must survive cooking and display |\n| **Purity** | Metals; 4-MEI and sulphur dioxide for caramel; illegal dye screening for chilli and paprika [8] | Safety and legality |\n| **Carrier and halal** | Diluents, emulsifiers, gelatin, ethanol | Legality (H1) and halal (H3) |\n\n**Measuring colour:**\n\n- **Colorimeter.** Measure L\\* (lightness), a\\* (red–green) and b\\* (yellow–blue) against an agreed standard [8].\n- **Pink threshold.** One study judged cooked chicken breast pink at a\\* of 3.8 or above [3]. Agree a threshold with each customer.\n- **Light box and photographs.** For visual standards under controlled light.\n- **Timing.** Measure raw colour at packing and at the end of display life, and cooked colour after the customer's cooking.\n- **Doneness.** Always check doneness with a thermometer, never by colour (E2) [2]."
+        },
+        {
+          "key": "D",
+          "heading": "Storage/handling",
+          "markdown": "| Item | Practice | Why |\n|---|---|---|\n| **Colours** | Store sealed, cool and dark | Light, heat and oxygen fade natural colours |\n| **Turmeric and synthetic dyes** | Dedicated scoops; clean spills at once | Strong staining and cross-contact |\n| **Liquid marinades with sugar** | Make to order or keep chilled | Microbial growth |\n| **Marinated product on display** | Limit light exposure; suitable packaging | Turmeric and paprika fade under display lights; fat and pigment oxidise |\n| **Water and vegetable ingredients** | Know their nitrite and nitrate content | Sources of pink defect in cooked poultry (E2, I2) |"
+        },
+        {
+          "key": "E",
+          "heading": "Application in marinated meat products",
+          "markdown": "#### E1. What a marinade does to raw colour\n\n- **Salt is a pro-oxidant.** In minced chicken and beef, 6% salt (a level above normal product salt) gave the highest lipid oxidation during storage [7]. Oxidation of fat and pigment go together, so salty marinades can speed browning of raw red meat.\n- **Phosphate helps.** In a turkey muscle model, salt increased lipid oxidation driven by haemoglobin, while STPP inhibited it and weakened salt's pro-oxidant effect. The authors linked this to higher pH, binding of free iron and less formation of the oxidised pigment [7].\n- **pH changes appearance.** Alkaline marinades (phosphate, bicarbonate) raise pH and tend to make raw meat look darker; acid marinades lighten the surface and can make it look greyish (Module 4).\n- **Colourants hide the meat's own colour.** A yellow or red marinade can mask the brown of oxidised meat. Malaysian rules restrict colour in raw meat (H1), and colour must never be used to hide poor freshness.\n\n#### E2. Cooked colour defects\n\n**Pink colour in cooked poultry**\n\n- **It is a quality defect, not in itself a safety problem.** Consumers read pink as undercooked, so it causes complaints and returns [3].\n- **Causes linked to marinades:**\n  - higher salt and higher pH in the marinade increased the persistence of pink colour in cooked chicken [4];\n  - nitrite: 1 ppm or more of sodium nitrite in raw chicken breast produced significant pinking [3]. Possible sources include water, vegetable-based ingredients, and cross-contact from cured-meat lines;\n  - carbon monoxide and nitric oxide from gas ovens or exhaust fumes [3].\n- **Remedies tested:**\n  - adding salt and STPP to the meat, storing, then cooking at a fast rate may inhibit pinking in ground chicken [3];\n  - 2–3% citric acid and 1% sodium citrate reduced pink colour caused by nitrite or nicotinamide in ground turkey rolls, but not in intact turkey breasts [3]. These are study levels, not a recommended dose; they are very sour, and citric acid and citrate are not in the Regulation 147 conditioner list (H1). **Verify;**\n  - in high-pH beef patties, adding glucose, lysine or both reduced the cooked redness by boosting browning reactions (a beef study, not tested in poultry) [5].\n- **Always confirm temperature.** Pink meat may be safe and brown meat may not; check with a thermometer.\n\n**Premature browning in beef**\n\n- **The risk.** Ground beef can turn brown inside before it reaches a safe temperature. In one study, patties cooked to 135 °F (57 °C) and rested about four minutes looked the same as patties cooked to 160 °F (71 °C) [2].\n- **How common.** In ground beef bought at retail and cooked by household methods, the incidence of premature browning averaged 47% [2].\n- **What it means for HEXA.** On-pack cooking instructions for marinated products should give a core temperature, not a colour. USDA advises using a thermometer rather than colour [2].\n\n#### E3. Browning on cooking\n\n- **Reducing sugars brown fastest.** Dextrose (glucose), fructose and honey take part in the Maillard reaction directly; sucrose must first break down into glucose and fructose.\n- **pH.** The Maillard reaction is favoured by alkaline conditions [6], so alkaline phosphate and bicarbonate marinades brown faster; acid marinades brown more slowly.\n- **Surface water slows browning.** The surface must dry before it browns, so wet, high-pick-up products brown more slowly. Pat dry, use a thicker marinade, or add browning agents.\n- **Too much sugar burns.** On grills and in fryers, high sugar levels char, taste bitter and increase harmful compounds (Module 5). Satay, char siew and teriyaki styles are most at risk.\n- **Weak browning in oven, steam and sous vide products.** Use reducing sugars, caramel colour or smoke browning grades (seasoning study, Module 5) [8].\n- **Sugar type matters in reaction flavours too.** In a heated chicken hydrolysate, pentose sugars (xylose, arabinose) browned more strongly than hexoses (glucose, fructose) [6].\n\n#### E4. Using colours in marinades\n\n| Colour | In a marinade | Watch out |\n|---|---|---|\n| **Turmeric** | Ground turmeric for tumbling and rubs; dispersible curcumin for brines | In bicarbonate or high-phosphate marinades the yellow can turn orange-brown (above about pH 7.5) [8]; fades under display lights |\n| **Paprika and chilli** | Ground spice gives colour and flavour together | Paprika extract is not named in the Malaysian permitted colour list [8] |\n| **Caramel** | Soy, BBQ and roast colour in brines | Choose a class compatible with salt and pH; 4-MEI in classes III and IV [8] |\n| **Carmine** | Strong red for char siew style | Can shift in acid marinades; insect origin (H3) |\n| **Synthetic reds** | Bright, stable red for char siew and tandoori styles | Only where the product category allows colour (H1); labelling |\n| **Any colour** | Colour can bleed into purge and pack | Check purge colour; customers may read red purge as blood |"
+        },
+        {
+          "key": "F",
+          "heading": "Choosing + decision table",
+          "markdown": "#### F1. Questions to ask\n\n1. **Raw or cooked colour?** Raw display colour and cooked appearance need different tools.\n2. **How will it be cooked?** Grill and fryer brown strongly; oven, steam and sous vide brown weakly.\n3. **What colour does the customer expect?** Agree a physical or colorimeter standard.\n4. **Product category under Malaysian rules?** This decides whether added colour is allowed (H1).\n5. **Halal?** Carmine, colour emulsions, gelatin beadlets and ethanol carriers need checking (H3).\n6. **Pack and display?** Light exposure and packaging affect fading.\n\n#### Decision table\n\n| Situation | Choose | Why | Watch out |\n|---|---|---|---|\n| Grilled satay burns before it is cooked | Less sugar, or part sucrose instead of dextrose or honey; lower heat | Reducing sugars brown fastest | Sweetness balance; check the customer's grill |\n| Oven-roasted chicken looks pale | Dextrose in the brine, a caramel or smoke browning agent on the surface | Browning needs reducing sugar and a dry surface [6, 8] | Category permission for colours (H1) |\n| Cooked chicken breast stays pink | Check nitrite sources, oven gases and pH; lower marinade pH and salt if possible | Sodium nitrite at 1 ppm or more, and high pH, can cause pinking [3, 4] | Confirm temperature with a thermometer |\n| Turmeric marinade turns orange-brown | Lower the pH (less bicarbonate or alkaline phosphate) | Curcumin shifts in alkaline conditions [8] | Yield may fall; rebalance with binders (Module 3) |\n| Customer wants a red char siew colour | Permitted colour where the category allows; otherwise red from spices and caramel | Legal colour use (H1) | Halal status of carmine; labelling |\n| Raw beef marinade browns on display | Add phosphate where the product category allows it (Module 2, H1; **Verify**); reduce salt if possible; antioxidants; limit light | Phosphate counters salt's pro-oxidant effect [7] | Module 7 for antioxidants |\n| Writing cooking instructions for marinated beef | Give a core temperature, not a colour | Premature browning [2] | Validate the instructions |"
+        },
+        {
+          "key": "G",
+          "heading": "Troubleshooting table",
+          "markdown": "#### Troubleshooting\n\n| Symptom | Likely cause | Fix |\n|---|---|---|\n| Pink cooked chicken | Nitrite contamination; gas-oven gases; high pH; high salt [3, 4] | Test water and vegetable ingredients for nitrite and nitrate; check ovens; lower pH; cook faster |\n| Burnt, black, bitter crust | Too much reducing sugar; heat too high | Cut sugar or swap to sucrose; lower heat; apply glaze late |\n| Pale, unappealing cooked surface | No reducing sugar; wet surface; low cooking temperature | Add dextrose or browning agent; drain or dry the surface |\n| Yellow turns orange or brown | Turmeric at high pH [8] | Lower pH; change colour source |\n| Colour fades in the display cabinet | Light-sensitive natural colours; oxidation | Light-protective packaging; antioxidants; more stable colour |\n| Brown raw red meat soon after marinating | Salt speeding oxidation [7]; warm storage | Phosphate where the category allows it (Module 2, H1); antioxidants (Module 7); colder chain |\n| Red or orange purge in the pack | Water-soluble colour leaching | Oil-soluble or less soluble colour; binders to cut purge (Module 3) |\n| Colour specks | Undispersed powder colour | Pre-disperse; finer grade; dispersible form |\n| Customer reports brown burgers undercooked | Premature browning [2] | Cooking instructions by core temperature |"
+        },
+        {
+          "key": "H",
+          "heading": "Regulatory",
+          "markdown": "#### H1. Malaysia: Food Regulations 1985\n\n**General colour rules** (seasoning study, Module 9) [8, 9]:\n\n- **Permitted list.** Only colouring substances in Tables I and II of the Seventh Schedule are permitted (Regulation 21). Table I lists 14 synthetic dyes, including Allura Red, Ponceau 4R and Sunset Yellow FCF. Table II includes carmine, caramel, annatto, beet red, carotene, chlorophyll, saffron and turmeric.\n- **Not named.** Paprika extract, capsanthin and capsorubin are not named in Table II; nor is red yeast rice (monascus). Paprika and chilli used as spices are foods. **Verify** before using any of these as a colour.\n- **Colour only where permitted.** Regulation 21(3) prohibits adding colour except where the Regulations allow it.\n\n**Colour in the meat and fish standards** [9]:\n\n| Regulation | Product | Colour |\n|---|---|---|\n| **141** | Meat or fresh meat | Colouring substance only for grading or identification purposes |\n| **147** | Manufactured meat | Permitted colouring substance; the casing may also be coloured |\n| **152** | Meat extract or essence | Caramel only (seasoning study, Module 9) [8] |\n| **156** | Fish | Colouring only for grading |\n| **160** | Prepared fish | Not listed |\n\n**Points to resolve with your regulatory team:**\n\n1. **Coloured raw marinades.** A red or yellow marinade on a raw cut sold as meat (Regulation 141) may not be allowed. Confirm the category (Module 2, H1). **Verify.**\n2. **Colour in prepared seafood.** Regulation 160 does not list colour. Turmeric as a spice is a food; turmeric extract or curcumin added as a colour may not be allowed. **Verify.**\n3. **Colour forms.** Many dispersible natural colours contain carriers or emulsifiers that are not permitted colour diluents (seasoning study, Module 9) [8]. **Verify.**\n\n**Labelling:** declare colours by functional class and name or INS number, for example \"colour (Ponceau 4R)\" (Regulation 11(1)(g) and (ga), as amended by P.U.(A) 209/2020) [9].\n\n#### H2. Food safety and consumer information\n\n- **Do not use colour as a doneness cue.** USDA advises using a thermometer, not meat colour, to judge doneness [2]. Cooking instructions on marinated products should give core temperatures.\n- **Illegal dyes.** Non-permitted dyes such as Sudan dyes have been found in chilli and spice products; buy from approved suppliers and test where the risk is high (seasoning study, Module 9) [8].\n- **Codex and JECFA.** ADIs for common colours (for example Ponceau 4R, Sunset Yellow, Allura Red, caramel classes) are summarised in the seasoning study, Module 9 [8]. Check Codex additive provisions for meat categories before exporting. **Verify.**\n\n#### H3. Halal\n\n| Colour or carrier | Halal question | Current position |\n|---|---|---|\n| **Carmine (cochineal)** | Insect origin | The Malaysian National Fatwa Committee and Indonesia's MUI have ruled cochineal colour permissible (halal); Brunei's Mufti Department and some Indonesian bodies (for example a Nahdlatul Ulama East Java forum, as reported in the press) take a stricter view [10]. Customers exporting to Brunei or with stricter policies may refuse it. Require a halal certificate and **Verify** the current JAKIM position. |\n| **Colour solutions with ethanol** | Alcohol content | The Federal Territories Mufti's office has applied the 0.5% limit to the colouring itself, and judged a colouring containing 20% alcohol prohibited [10]. This is advisory guidance from one office; confirm the current JAKIM position on where the 0.5% applies. **Verify.** |\n| **Beadlets and emulsions** | Gelatin in beadlet walls; emulsifier sources | Halal-certified or plant-based forms (seasoning study, Module 9) [8] |\n| **Caramel, plant colours, synthetic dyes** | Carriers and processing aids | Usually low risk; still require certificates |\n\nHalal production must be kept separate from non-halal products and free of najs (MS 1500); check its clauses on dedicated lines and ritual cleansing (sertu) with the halal executive [11]."
+        },
+        {
+          "key": "I",
+          "heading": "Worked examples",
+          "markdown": "#### I1. Replacing ground turmeric with curcumin in a brine\n\n**Situation:** a tumbled recipe uses 0.5% ground turmeric for colour. The customer now wants an injected product. Assume the turmeric contains 3% curcumin, and the supplier offers a water-dispersible curcumin with 10% curcumin. Pick-up is 15%. Curcumin contents are illustrative; use the supplier's figures.\n\n| Step | Calculation | Result |\n|---|---|---|\n| Curcumin from 0.5% turmeric | 0.5 × 0.03 | 0.015% of product (150 mg/kg) |\n| Dispersible curcumin (10%) needed | 0.015 ÷ 0.10 | **0.15% of product** |\n| In the brine at 15% pick-up | 0.15 × 115 ÷ 15 | **1.15%** |\n\n**Lessons:**\n\n1. **Injected colour sits inside, not on the surface.** Most visual colour comes from the surface, so the injected product may look paler. Add some colour to a surface rub.\n2. **pH check.** If the brine contains bicarbonate or alkaline phosphate, test the colour for an orange-brown shift [8].\n3. **Category check.** Curcumin added as a colour must be allowed in the product category (H1). **Verify.**\n\n#### I2. Could the water cause pink chicken?\n\n**Situation:** cooked marinated chicken breast is sometimes pink. One study found that 1 ppm or more of sodium nitrite in raw breast produced significant pinking [3]. How much nitrite would the brine water need to deliver 1 ppm at 15% pick-up? Assume the brine is mostly water.\n\n| Step | Calculation | Result |\n|---|---|---|\n| Product from 1 kg meat | 1 + 0.15 | 1.15 kg |\n| Sodium nitrite needed for 1 ppm (1 mg/kg) in the product | 1 mg/kg × 1.15 kg | 1.15 mg |\n| Brine taken up | 0.15 kg (about 0.15 L) | 0.15 L |\n| Sodium nitrite needed in the brine water | 1.15 mg ÷ 0.15 L | **about 7.7 mg/L** (about 5 mg/L as nitrite ion) |\n\n**Lessons:**\n\n1. **Water alone would need a lot of nitrite** (on a raw-meat basis the figure is about 6.7 mg/L; 7.7 mg/L is the product-basis figure) to cause pinking at this pick-up, so also check vegetable powders, cross-contact from cured-meat lines, and gas oven fumes [3].\n2. **Higher pick-up means more risk** from the same water.\n3. **Test, don't guess.** Analyse water and ingredients for nitrite and nitrate, and record oven conditions on pink batches. **Verify.**\n\n#### I3. A grill browning trial\n\n**Situation:** a satay customer reports burnt skewers. Design a trial to find a sugar system that browns without burning. Levels are illustrative.\n\n| Step | Plan |\n|---|---|\n| 1. Variables | Sugar type (sucrose, dextrose, honey) × level (2%, 4%, 6% of marinade) |\n| 2. Controls | The current recipe; a no-sugar marinade |\n| 3. Cooking | The customer's grill, at its normal heat and time |\n| 4. Measures | Surface colour (L\\*, a\\*), visible charring, core temperature, sensory sweetness and bitterness |\n| 5. Decision | Choose the system that reaches the colour standard without char at the target core temperature |\n\n**Verify in trial.**"
+        },
+        {
+          "key": "J",
+          "heading": "Key takeaways and quiz",
+          "markdown": "#### Key takeaways\n\n1. Raw meat colour depends on myoglobin: purple-red without oxygen, bright red with oxygen, brown when oxidised.\n2. Salt speeds oxidation of raw meat; phosphate counters it. Alkaline marinades darken raw meat; acid marinades lighten it.\n3. Pink cooked poultry can come from nitrite (1 ppm sodium nitrite can be enough), gas-oven fumes, high pH and high salt. It is a quality defect, but check temperature, not colour.\n4. Ground beef can brown before it is safe; on-pack instructions should give core temperatures.\n5. Reducing sugars, alkaline pH and a dry surface speed browning. Too much sugar burns on the grill.\n6. Turmeric fades in light and turns orange-brown at high pH; paprika extract is not named in Malaysia's permitted colour list.\n7. Regulation 141 allows colour in raw meat only for grading or identification; Regulation 147 allows permitted colours in manufactured meat; Regulation 160 lists none.\n8. Malaysia's National Fatwa Committee has ruled carmine permissible, but some markets and customers refuse it. Ethanol-containing colours must meet the 0.5% rule.\n9. Measure colour with a colorimeter against an agreed standard, at packing, at end of shelf life and after cooking."
+        }
+      ],
+      "decision_table": [
+        {
+          "situation": "Grilled satay burns before it is cooked",
+          "choose": "Less sugar, or part sucrose instead of dextrose or honey; lower heat",
+          "why": "Reducing sugars brown fastest",
+          "watch_out": "Sweetness balance; check the customer's grill"
+        },
+        {
+          "situation": "Oven-roasted chicken looks pale",
+          "choose": "Dextrose in the brine, a caramel or smoke browning agent on the surface",
+          "why": "Browning needs reducing sugar and a dry surface [6, 8]",
+          "watch_out": "Category permission for colours (H1)"
+        },
+        {
+          "situation": "Cooked chicken breast stays pink",
+          "choose": "Check nitrite sources, oven gases and pH; lower marinade pH and salt if possible",
+          "why": "Sodium nitrite at 1 ppm or more, and high pH, can cause pinking [3, 4]",
+          "watch_out": "Confirm temperature with a thermometer"
+        },
+        {
+          "situation": "Turmeric marinade turns orange-brown",
+          "choose": "Lower the pH (less bicarbonate or alkaline phosphate)",
+          "why": "Curcumin shifts in alkaline conditions [8]",
+          "watch_out": "Yield may fall; rebalance with binders (Module 3)"
+        },
+        {
+          "situation": "Customer wants a red char siew colour",
+          "choose": "Permitted colour where the category allows; otherwise red from spices and caramel",
+          "why": "Legal colour use (H1)",
+          "watch_out": "Halal status of carmine; labelling"
+        },
+        {
+          "situation": "Raw beef marinade browns on display",
+          "choose": "Add phosphate where the product category allows it (Module 2, H1; **Verify**); reduce salt if possible; antioxidants; limit light",
+          "why": "Phosphate counters salt's pro-oxidant effect [7]",
+          "watch_out": "Module 7 for antioxidants"
+        },
+        {
+          "situation": "Writing cooking instructions for marinated beef",
+          "choose": "Give a core temperature, not a colour",
+          "why": "Premature browning [2]",
+          "watch_out": "Validate the instructions"
+        }
+      ],
+      "troubleshooting": [
+        {
+          "symptom": "Pink cooked chicken",
+          "likely_cause": "Nitrite contamination; gas-oven gases; high pH; high salt [3, 4]",
+          "fix": "Test water and vegetable ingredients for nitrite and nitrate; check ovens; lower pH; cook faster"
+        },
+        {
+          "symptom": "Burnt, black, bitter crust",
+          "likely_cause": "Too much reducing sugar; heat too high",
+          "fix": "Cut sugar or swap to sucrose; lower heat; apply glaze late"
+        },
+        {
+          "symptom": "Pale, unappealing cooked surface",
+          "likely_cause": "No reducing sugar; wet surface; low cooking temperature",
+          "fix": "Add dextrose or browning agent; drain or dry the surface"
+        },
+        {
+          "symptom": "Yellow turns orange or brown",
+          "likely_cause": "Turmeric at high pH [8]",
+          "fix": "Lower pH; change colour source"
+        },
+        {
+          "symptom": "Colour fades in the display cabinet",
+          "likely_cause": "Light-sensitive natural colours; oxidation",
+          "fix": "Light-protective packaging; antioxidants; more stable colour"
+        },
+        {
+          "symptom": "Brown raw red meat soon after marinating",
+          "likely_cause": "Salt speeding oxidation [7]; warm storage",
+          "fix": "Phosphate where the category allows it (Module 2, H1); antioxidants (Module 7); colder chain"
+        },
+        {
+          "symptom": "Red or orange purge in the pack",
+          "likely_cause": "Water-soluble colour leaching",
+          "fix": "Oil-soluble or less soluble colour; binders to cut purge (Module 3)"
+        },
+        {
+          "symptom": "Colour specks",
+          "likely_cause": "Undispersed powder colour",
+          "fix": "Pre-disperse; finer grade; dispersible form"
+        },
+        {
+          "symptom": "Customer reports brown burgers undercooked",
+          "likely_cause": "Premature browning [2]",
+          "fix": "Cooking instructions by core temperature"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which form of myoglobin makes raw meat look brown?",
+          "options": [
+            "Deoxymyoglobin",
+            "Oxymyoglobin",
+            "Metmyoglobin",
+            "Nitrosylmyoglobin"
+          ],
+          "answer": "Metmyoglobin",
+          "answer_index": 2,
+          "explanation": "Metmyoglobin is the oxidised, brown form; oxymyoglobin is bright red and deoxymyoglobin purple-red [1]."
+        },
+        {
+          "q": "What should cooking instructions on marinated beef use to show the product is cooked?",
+          "options": [
+            "A core temperature measured with a thermometer",
+            "The colour of the centre",
+            "The colour of the juices",
+            "The cooking time only"
+          ],
+          "answer": "A core temperature measured with a thermometer",
+          "answer_index": 0,
+          "explanation": "Ground beef can brown inside before it reaches a safe temperature (premature browning) [2]."
+        },
+        {
+          "q": "In one study, what level of sodium nitrite in raw chicken breast produced significant pinking after cooking?",
+          "options": [
+            "100 ppm or more",
+            "50 ppm or more",
+            "10 ppm or more",
+            "1 ppm or more"
+          ],
+          "answer": "1 ppm or more",
+          "answer_index": 3,
+          "explanation": "Even 1 ppm sodium nitrite in raw meat produced significant pinking [3]."
+        },
+        {
+          "q": "How did STPP affect the pro-oxidant effect of salt in a turkey muscle model?",
+          "options": [
+            "It doubled it",
+            "It inhibited oxidation and weakened salt's pro-oxidant effect",
+            "It had no effect",
+            "It turned the meat green"
+          ],
+          "answer": "It inhibited oxidation and weakened salt's pro-oxidant effect",
+          "answer_index": 1,
+          "explanation": "The authors attributed this to higher pH, iron binding and less formation of the oxidised pigment [7]."
+        },
+        {
+          "q": "Which sugar browns fastest in the Maillard reaction?",
+          "options": [
+            "Dextrose (glucose)",
+            "Sucrose",
+            "They are all the same",
+            "None of them brown"
+          ],
+          "answer": "Dextrose (glucose)",
+          "answer_index": 0,
+          "explanation": "Dextrose is a reducing sugar and reacts directly; sucrose must first break down into glucose and fructose."
+        },
+        {
+          "q": "A turmeric marinade with sodium bicarbonate turns orange-brown. Why?",
+          "options": [
+            "Turmeric is heat-stable",
+            "Bicarbonate bleaches colours",
+            "Curcumin shifts to red-brown at high pH",
+            "The meat contains too little myoglobin"
+          ],
+          "answer": "Curcumin shifts to red-brown at high pH",
+          "answer_index": 2,
+          "explanation": "Curcumin starts to shift above about pH 7.5 and turns red-brown in alkaline conditions [8]."
+        },
+        {
+          "q": "What is the status of paprika extract as a colour in Malaysia's Seventh Schedule?",
+          "options": [
+            "It is listed in Table I",
+            "It is the only permitted red",
+            "It is banned in all foods",
+            "It is not named in the permitted list, so confirm with FSQD"
+          ],
+          "answer": "It is not named in the permitted list, so confirm with FSQD",
+          "answer_index": 3,
+          "explanation": "Paprika, capsanthin and capsorubin are not named in Table II [8]."
+        },
+        {
+          "q": "Under Regulation 141, when may colouring be used on meat or fresh meat?",
+          "options": [
+            "Freely",
+            "Only for grading or identification purposes",
+            "Only red colours",
+            "Only in marinades"
+          ],
+          "answer": "Only for grading or identification purposes",
+          "answer_index": 1,
+          "explanation": "Regulation 141 limits colour on raw meat to grading or identification [9]."
+        },
+        {
+          "q": "What has Malaysia's National Fatwa Committee ruled on cochineal (carmine) colour?",
+          "options": [
+            "It is haram in all cases",
+            "It is permissible (halal)",
+            "It is allowed only in drinks",
+            "It has never been considered"
+          ],
+          "answer": "It is permissible (halal)",
+          "answer_index": 1,
+          "explanation": "Malaysia's National Fatwa Committee and Indonesia's MUI have ruled it permissible; Brunei and some other bodies take a stricter view, so check each customer's market [10]."
+        },
+        {
+          "q": "At 15% pick-up, roughly how much sodium nitrite would the brine water need to deliver 1 ppm in the product?",
+          "options": [
+            "0.1 mg/L",
+            "1 mg/L",
+            "About 7.7 mg/L",
+            "About 100 mg/L"
+          ],
+          "answer": "About 7.7 mg/L",
+          "answer_index": 2,
+          "explanation": "1 mg/kg × 1.15 kg = 1.15 mg, carried in about 0.15 L of brine: 1.15 ÷ 0.15 ≈ 7.7 mg/L."
+        }
+      ],
+      "references": [
+        {
+          "n": 1,
+          "text": "CSIRO (2000, reprinted 2006) Meat technology update 00/2: Prevention of fresh meat colour defects (formation of meat pigments; metmyoglobin formation depends on the balance of oxidising and reducing systems; colour brighter at low storage temperatures), https://meatupdate.csiro.au/data/MEAT_TECHNOLOGY_UPDATE_00-2.pdf."
+        },
+        {
+          "n": 2,
+          "text": "Premature browning and cooked colour: USDA FSIS, Color of cooked ground beef as it relates to doneness, https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-fish/color-cooked-ground-beef-it-relates; USDA Agricultural Research Service (2001) news release on premature browning (135 °F patties held about four minutes looked like 160 °F patties), https://www.ars.usda.gov/is/pr/2001/010202.htm; Hunt M.C., Killinger K.M., Campbell R.E. Incidence of premature browning during cooking in ground beef purchased at retail (average 47%), Kansas State University, https://journals.newprairiepress.org/kaesrr/article/9854/galley/9760/download/."
+        },
+        {
+          "n": 3,
+          "text": "Pink colour defect: US Patent Application 2006/0257537, Method to reduce pink color in light colored, cooked, uncured meats (causes), https://patents.justia.com/patent/20060257537; Holownia K., Chinnan M.S., Reynolds A.E., Koehler P.E. (2003) Evaluation of induced color changes in chicken breast meat during simulation of pink color defect (pink threshold a\\* = 3.8), FAO AGRIS https://agris.fao.org/search/en/records/65df4de04c5aef494fe19a50; Relating induced in situ conditions of raw chicken breast meat to pinking (probably Holownia et al.; **Verify**) (1 ppm sodium nitrite or more produced significant pinking), FAO AGRIS https://agris.fao.org/search/ru/records/65de3a467c7033e84bea1fec; Bae S.M., Cho M.G., Jeong J.Y. (2020) The effects of addition timing of NaCl and sodium tripolyphosphate and cooking rate on pink color in cooked ground chicken breasts. *Food Science of Animal Resources* (Sammel and Claus 2003, on citric acid and sodium citrate, is cited here through this paper), PubMed Central PMC7057032; Korean study introduction stating that pink colour is a quality, not a food safety, issue (2023; authors and title to be completed), https://koreascience.kr/article/JAKO202310353937037.page?lang=ko."
+        },
+        {
+          "n": 4,
+          "text": "Palang E.Y. (2004) The role of ingredients and processing conditions on marinade penetration, retention and color defects in cooked marinated chicken breast meat. PhD thesis, University of Georgia (higher marinade salt and pH increased persistence of pink colour), https://getd.libs.uga.edu/pdfs/palang_edwin_y_200405_phd.pdf."
+        },
+        {
+          "n": 5,
+          "text": "Effects of enhancing non-enzymatic browning with lysine and glucose on the cooked colour of high-pH beef. *Meat and Muscle Biology*, https://www.iastatedigitalpress.com/mmb/article/id/20164/."
+        },
+        {
+          "n": 6,
+          "text": "Browning chemistry: Eskin N.A.M., Ho C.-T., Shahidi F. (2013) Browning reactions in foods. In Eskin N.A.M., Shahidi F. (eds) *Biochemistry of Foods*, 3rd edition, Academic Press, chapter 6 (Maillard reaction favoured by alkaline pH; caramelisation under acid or alkaline conditions; authors **Verify**); Zhang X., Liu S.-Q. (2024) Effects of reducing sugars on colour, amino acids, and volatile flavour compounds in thermally treated minced chicken carcass hydrolysate. *Foods* 13(7): 991 (pentoses browned more than hexoses), PubMed Central PMC11011280."
+        },
+        {
+          "n": 7,
+          "text": "Salt, phosphate and oxidation: Gheisari H.R., Møller J.K.S., Adamsen C.E., Skibsted L.H. (2010) Sodium chloride or heme protein induced lipid oxidation in raw, minced chicken meat and beef. *Czech Journal of Food Sciences* 28(5): 364–375, doi:10.17221/182/2009-CJFS; FAO AGRIS https://agris.fao.org/search/en/records/65df3aca4c5aef494fe113ee; Wu H., Park S.Y., Richards M.P. (2022) Effects of sodium chloride and sodium tripolyphosphate on the prooxidant properties of hemoglobin in washed turkey muscle system. *Food Chemistry: X*, PubMed Central PMC9583034."
+        },
+        {
+          "n": 8,
+          "text": "HEXA Food seasoning study (internal training material): Module 9 Colours (colour behaviour, forms, specifications, Malaysian permitted list, colouring preparations, halal, JECFA ADIs, illegal dyes); Module 5 Smoke flavour (carbonyls and browning grades)."
+        },
+        {
+          "n": 9,
+          "text": "Malaysia. Food Regulations 1985 [P.U.(A) 437/85], as amended: Regulations 11 (including 11(1)(g) and (ga) as amended by P.U.(A) 209/2020), 21, 141, 147, 152, 156 and 160 (Regulation 141(3): colour for grading or identification only). Regulations read from the WTO-hosted consolidation to January 2014; the Seventh Schedule from the seasoning study's source, a consolidated 2020 text (see [8]), https://www.importlicensing.wto.org/sites/default/files/members/91/Regulation%20No.437%20-%20Food%201985_01.01.2014.pdf. Confirm against the official FSQD text."
+        },
+        {
+          "n": 10,
+          "text": "Halal and colours: Mohd Salleh M.M., Ahmad N.M., Ahmad Fadzillah N. (2020; authors and issue details **Verify**) Cochineal food coloring from halal perspective: a fatwa analysis in several ASEAN countries. *Journal of Fatwa Management and Research* 19(1): 1–14, https://jfatwa.usim.edu.my/index.php/jfatwa/article/download/248/212; Federal Territories Mufti's Office, Irsyad al-Fatwa series 290: the ruling of food colouring containing 20% alcohol, https://muftiwp.gov.my/en/artikel/irsyad-fatwa/irsyad-fatwa-umum-cat/3097-irsyad-al-fatwa-series-290-the-ruling-of-food-coloring-containing-20-alcohol; press report of a Nahdlatul Ulama East Java Bahtsul Masail ruling against carmine yoghurt, detik.com, https://www.detik.com/jatim/berita/d-6953075/ini-alasan-bahtsul-masail-nu-jatim-haramkan-yoghurt-berbahan-karmin."
+        },
+        {
+          "n": 11,
+          "text": "Department of Standards Malaysia. MS 1500:2019 Halal food – General requirements; JAKIM. Manual Procedure for Malaysia Halal Certification (Domestic) 2020."
+        }
+      ]
+    }
+  ]
+}
